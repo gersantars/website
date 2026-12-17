@@ -25,7 +25,7 @@ const SITE = {
     { en: "research-based practice",  es: "práctica basada en investigación" },
     { en: "art & science",            es: "arte y ciencia" },
     { en: "more than human narratives",     es: "narrativas más que humanas" },
-    { en: "matter and agency", es: "materia and agencia" },
+    { en: "matter and agency", es: "materia y agencia" },
     { en: "pollution & toxicity",    es: "contaminación y toxicidad" },
     { en: "DIY & material experimentation", es: "DIY y experimentación material" },
     { en: "fiction as method",        es: "ficción como método" },
