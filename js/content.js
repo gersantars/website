@@ -22,14 +22,14 @@ const SITE = {
      desaparece.
      --------------------------------------------------------- */
   news: [
-    {
-      en: "Upcoming — Group exhibition at SIGN projectspace, Groningen (NL), 2027",
-      es: "Próximamente — Exposición colectiva en SIGN projectspace, Groningen (NL), 2027"
-    },
-    {
-      en: "EKP Excellence in Research Award 2026 — AKV|St. Joost",
-      es: "Premio EKP Excellence in Research 2026 — AKV|St. Joost"
-    }
+    { en: "research-based practice",  es: "práctica basada en investigación" },
+    { en: "art & science",            es: "arte y ciencia" },
+    { en: "non-human narratives",     es: "narrativas no humanas" },
+    { en: "materials as political beings", es: "materiales como seres políticos" },
+    { en: "extraction & toxicity",    es: "extracción y toxicidad" },
+    { en: "DIY & material experimentation", es: "DIY y experimentación material" },
+    { en: "fiction as method",        es: "la ficción como método" },
+    { en: "interspecies empathy",     es: "empatía entre especies" }
   ],
 
   /* ---------------------------------------------------------
