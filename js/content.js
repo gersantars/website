@@ -24,7 +24,7 @@ const SITE = {
   news: [
     { en: "research-based practice",  es: "práctica basada en investigación" },
     { en: "art & science",            es: "arte y ciencia" },
-    { en: "non-human narratives",     es: "narrativas no humanas" },
+    { en: "more than human narratives",     es: "narrativas más que humanas" },
     { en: "matter and agency", es: "materia and agencia" },
     { en: "pollution & toxicity",    es: "contaminación y toxicidad" },
     { en: "DIY & material experimentation", es: "DIY y experimentación material" },
