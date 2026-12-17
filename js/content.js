@@ -25,11 +25,11 @@ const SITE = {
     { en: "research-based practice",  es: "práctica basada en investigación" },
     { en: "art & science",            es: "arte y ciencia" },
     { en: "non-human narratives",     es: "narrativas no humanas" },
-    { en: "materials as political beings", es: "materiales como seres políticos" },
-    { en: "extraction & toxicity",    es: "extracción y toxicidad" },
+    { en: "matter and agency", es: "materia and agencia" },
+    { en: "pollution & toxicity",    es: "contaminación y toxicidad" },
     { en: "DIY & material experimentation", es: "DIY y experimentación material" },
-    { en: "fiction as method",        es: "la ficción como método" },
-    { en: "interspecies empathy",     es: "empatía entre especies" }
+    { en: "fiction as method",        es: "ficción como método" },
+    { en: "interspecies relations",     es: "relaciones interespecie" }
   ],
 
   /* ---------------------------------------------------------
