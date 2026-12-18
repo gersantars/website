@@ -40,6 +40,17 @@ Copia uno de los bloques de `projects: [ ... ]` (desde `{` hasta `},`) y cambia:
 - `long`: texto largo de la ventana "See more". Para separar párrafos deja una línea en blanco (`\n\n`).
 - `credits`: ficha técnica (medio, lugar, colaboradores, nota).
 
+### Piezas dentro de un proyecto
+
+Si un proyecto tiene varias obras, cada una va en `pieces: [ ... ]` con su propio
+`title`, `year`, `medium`, `text`, `videos` e `images`. Arriba del proyecto se muestra
+un índice numerado (01, 02…) que lleva a cada pieza. Si no tiene piezas: `pieces: []`.
+
+### Tipografía
+
+Toda la web usa Inter. Para cambiarla, edita `--font-display` y `--font-body` al inicio
+de `css/style.css` y el enlace de Google Fonts en `index.html`.
+
 ### Imágenes
 
 Usa `.webp` o `.jpg` de máximo ~1800 px de lado y menos de 500 KB.
@@ -49,7 +60,7 @@ Puedes convertir y reducir en https://squoosh.app
 
 - `#bio`, `#cv`, `#contact`
 - `#projects`, `#archive`
-- `#p/orquidarium` (abre directamente un proyecto)
+- `#p/orquidarium` (abre directamente un proyecto desplegado)
 
 ## Idioma
 

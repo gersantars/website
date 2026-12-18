@@ -10,7 +10,7 @@ const UI = {
     year: "Year", title: "Title", keywords: "Keywords", type: "Type",
     all: "All", individual: "Individual", collective: "Collective", mediation: "Mediation",
     publication: "Publication", diagram: "Diagram", notes: "Notes",
-    seeMore: "See more →", open: "Open →", empty: "Coming soon.",
+    open: "Open →", empty: "Coming soon.",
     medium: "Medium", place: "Place", team: "With", note: "Note",
     exhibited: "Exhibited", photo: "Photography", links: "Links",
     downloadCv: "Download CV (PDF) ↓", close: "Close"
@@ -21,7 +21,7 @@ const UI = {
     year: "Año", title: "Título", keywords: "Palabras clave", type: "Tipo",
     all: "Todo", individual: "Individual", collective: "Colectivo", mediation: "Mediación",
     publication: "Publicación", diagram: "Diagrama", notes: "Notas",
-    seeMore: "Ver más →", open: "Abrir →", empty: "Próximamente.",
+    open: "Abrir →", empty: "Próximamente.",
     medium: "Medio", place: "Lugar", team: "Con", note: "Nota",
     exhibited: "Exhibido en", photo: "Fotografía", links: "Enlaces",
     downloadCv: "Descargar CV (PDF) ↓", close: "Cerrar"
@@ -62,12 +62,10 @@ function setLang(l) {
 /* ---------- render ---------- */
 function renderAll() {
   $$("[data-i18n]").forEach(el => (el.textContent = t(el.dataset.i18n)));
-  $(".modal-close").setAttribute("aria-label", t("close"));
   renderNews();
   renderAbout();
   renderProjects();
   renderArchive();
-  if (state.modalId) renderModal(state.modalId);
 }
 
 function renderNews() {
@@ -127,6 +125,55 @@ function countBy(list, key) {
   return list.reduce((acc, x) => ((acc[x[key]] = (acc[x[key]] || 0) + 1), acc), {});
 }
 
+function mediaHtml(images, videos, fallbackTitle) {
+  const v = (videos || []).map(x => {
+    const src = embedUrl(x.url);
+    return src ? `<figure class="video"><div class="video-frame"><iframe src="${esc(src)}" title="${esc(tx(x.title) || fallbackTitle)}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>${tx(x.title) ? `<figcaption>${esc(tx(x.title))}</figcaption>` : ""}</figure>` : "";
+  }).join("");
+  const i = (images || []).map(im => `<figure><img src="${esc(im.src)}" alt="${esc(tx(im.alt))}" loading="lazy">${tx(im.caption) ? `<figcaption>${esc(tx(im.caption))}</figcaption>` : ""}</figure>`).join("");
+  return v + i;
+}
+
+function paragraphs(text) {
+  return text ? text.split(/\n\s*\n/).map(s => `<p>${esc(s)}</p>`).join("") : "";
+}
+
+function projectHtml(p) {
+  const credits = Object.entries(p.credits || {})
+    .filter(([, v]) => tx(v))
+    .map(([k, v]) => `<div><dt>${t(k)}</dt><dd>${esc(tx(v))}</dd></div>`).join("");
+  const links = (p.links || []).map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(tx(l.label))} ↗</a></li>`).join("");
+  const side = credits + (links ? `<div><dt>${t("links")}</dt><dd><ul class="links">${links}</ul></dd></div>` : "");
+  const pieces = p.pieces || [];
+  const num = n => String(n + 1).padStart(2, "0");
+
+  const intro = `
+    <section class="pj-block">
+      <aside class="pj-side">
+        <p class="pj-label">${esc(p.year)} · ${t(p.category)}</p>
+        ${side ? `<dl class="credits">${side}</dl>` : ""}
+      </aside>
+      <div class="pj-main">
+        <div class="pj-text">${paragraphs(tx(p.long) || tx(p.short))}</div>
+        ${pieces.length > 1 ? `<ol class="pj-index">${pieces.map((pc, n) => `<li><button data-piece="${esc(p.id)}-${n}"><span>${num(n)}</span> ${esc(tx(pc.title))}</button></li>`).join("")}</ol>` : ""}
+        <div class="pj-media">${mediaHtml(p.images, p.videos, tx(p.title))}</div>
+      </div>
+    </section>`;
+
+  const blocks = pieces.map((pc, n) => `
+    <section class="pj-block pj-piece" id="piece-${esc(p.id)}-${n}">
+      <aside class="pj-side">
+        <p class="pj-label">${num(n)}</p>
+        <h4 class="pj-piece-title">${esc(tx(pc.title))}</h4>
+        <p class="pj-meta">${[pc.year, tx(pc.medium)].filter(Boolean).map(esc).join(" · ")}</p>
+        ${tx(pc.text) ? `<div class="pj-piece-text">${paragraphs(tx(pc.text))}</div>` : ""}
+      </aside>
+      <div class="pj-main"><div class="pj-media">${mediaHtml(pc.images, pc.videos, tx(pc.title))}</div></div>
+    </section>`).join("");
+
+  return `<div class="project">${intro}${blocks}<button class="pj-close" data-close-project>${t("close")} ↑</button></div>`;
+}
+
 function renderProjects() {
   const list = SITE.projects || [];
   renderFilter($("#projects-filter"), $("#projects-sub"), PROJECT_CATS, state.projectFilter, f => {
@@ -135,36 +182,53 @@ function renderProjects() {
 
   const visible = list.filter(p => state.projectFilter === "all" || p.category === state.projectFilter);
   $("#projects-list").innerHTML = visible.length ? visible.map(p => {
-    const img = p.images && p.images[0];
     const open = state.openProject === p.id;
     return `
-    <article class="entry ${open ? "open" : ""}" data-id="${esc(p.id)}">
+    <article class="entry project-entry ${open ? "open" : ""}" data-id="${esc(p.id)}">
       <button class="table-row" aria-expanded="${open}">
         <span class="col-year">${esc(p.year)}</span>
         <span class="col-title">${esc(tx(p.title))}</span>
         <span class="col-meta">+ ${esc(tx(p.keywords))}</span>
       </button>
-      <div class="entry-details">
-        <div class="entry-grid ${img ? "" : "no-image"}">
-          ${img ? `<div class="entry-image"><img src="${esc(img.src)}" alt="${esc(tx(img.alt))}" loading="lazy"></div>` : ""}
-          <div class="entry-text">
-            <p>${esc(tx(p.short))}</p>
-            <a class="see-more" href="#p/${esc(p.id)}">${t("seeMore")}</a>
-          </div>
-        </div>
-      </div>
+      <div class="entry-details"><div>${open ? projectHtml(p) : ""}</div></div>
     </article>`;
   }).join("") : `<p class="empty">${t("empty")}</p>`;
+  $("#projects-list").classList.toggle("has-open", !!state.openProject);
 
   $$("#projects-list .entry > .table-row").forEach(row => row.addEventListener("click", () => {
     const id = row.parentElement.dataset.id;
-    state.openProject = state.openProject === id ? null : id;
-    $$("#projects-list .entry").forEach(e => {
-      const isOpen = e.dataset.id === state.openProject;
-      e.classList.toggle("open", isOpen);
-      $(".table-row", e).setAttribute("aria-expanded", isOpen);
-    });
+    if (state.openProject === id) closeProject();
+    else history.replaceState(null, "", "#p/" + id), openProject(id);
   }));
+  $$("#projects-list [data-close-project]").forEach(b => b.addEventListener("click", closeProject));
+  $$("#projects-list [data-piece]").forEach(b => b.addEventListener("click", () => {
+    const el = document.getElementById("piece-" + b.dataset.piece);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }));
+}
+
+function scrollToProject(id, smooth = true) {
+  const el = $(`#projects-list .entry[data-id="${CSS.escape(id)}"]`);
+  const box = $("#projects .item-content");
+  if (!el || !box) return;
+  box.scrollTo({ top: el.offsetTop - 8, behavior: smooth ? "smooth" : "auto" });
+}
+
+function openProject(id) {
+  if (!(SITE.projects || []).some(p => p.id === id)) return;
+  const p = SITE.projects.find(x => x.id === id);
+  if (state.projectFilter !== "all" && p.category !== state.projectFilter) state.projectFilter = "all";
+  state.openProject = id;
+  renderProjects();
+  requestAnimationFrame(() => scrollToProject(id));
+}
+
+function closeProject() {
+  const id = state.openProject;
+  state.openProject = null;
+  history.replaceState(null, "", "#projects");
+  renderProjects();
+  if (id) scrollToProject(id);
 }
 
 function renderArchive() {
@@ -205,7 +269,7 @@ function renderArchive() {
   }));
 }
 
-/* ---------- modal ---------- */
+/* ---------- video ---------- */
 // Convierte un enlace de Vimeo o YouTube en un reproductor
 function embedUrl(url) {
   let m = String(url).match(/vimeo\.com\/(?:video\/)?(\d+)/);
@@ -214,55 +278,6 @@ function embedUrl(url) {
   if (m) return `https://www.youtube-nocookie.com/embed/${m[1]}`;
   return "";
 }
-function renderModal(id) {
-  const p = (SITE.projects || []).find(x => x.id === id);
-  if (!p) return false;
-  const long = tx(p.long);
-  const text = long ? long.split(/\n\s*\n/).map(s => `<p>${esc(s)}</p>`).join("") : `<p>${esc(tx(p.short))}</p>`;
-  const credits = Object.entries(p.credits || {})
-    .filter(([, v]) => tx(v))
-    .map(([k, v]) => `<div><dt>${t(k)}</dt><dd>${esc(tx(v))}</dd></div>`).join("");
-  const imgs = (p.images || []).map(i => `<figure><img src="${esc(i.src)}" alt="${esc(tx(i.alt))}" loading="lazy">${tx(i.caption) ? `<figcaption>${esc(tx(i.caption))}</figcaption>` : ""}</figure>`).join("");
-  const videos = (p.videos || []).map(v => {
-    const src = embedUrl(v.url);
-    return src ? `<figure class="video"><div class="video-frame"><iframe src="${esc(src)}" title="${esc(tx(v.title) || tx(p.title))}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>${tx(v.title) ? `<figcaption>${esc(tx(v.title))}</figcaption>` : ""}</figure>` : "";
-  }).join("");
-  const links = (p.links || []).map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(tx(l.label))} ↗</a></li>`).join("");
-  const side = credits + (links ? `<div><dt>${t("links")}</dt><dd><ul class="links">${links}</ul></dd></div>` : "");
-
-  $("#modal-content").innerHTML = `
-    <p class="modal-year">${esc(p.year)} · ${t(p.category)}</p>
-    <h2 id="modal-title">${esc(tx(p.title))}</h2>
-    <p class="modal-keywords">+ ${esc(tx(p.keywords))}</p>
-    <div class="modal-body ${side ? "" : "no-credits"}">
-      <div class="modal-text">${text}</div>
-      ${side ? `<dl class="credits">${side}</dl>` : ""}
-    </div>
-    ${videos || imgs ? `<div class="gallery">${videos}${imgs}</div>` : ""}`;
-  return true;
-}
-
-function openModal(id) {
-  if (!renderModal(id)) return;
-  state.modalId = id;
-  const m = $("#modal");
-  m.hidden = false;
-  document.body.classList.add("modal-open");
-  $(".modal-content", m).scrollTop = 0;
-  $(".modal-close", m).focus();
-}
-
-function closeModal(updateHash = true) {
-  if ($("#modal").hidden) return;
-  $("#modal").hidden = true;
-  state.modalId = null;
-  document.body.classList.remove("modal-open");
-  if (updateHash) history.replaceState(null, "", "#projects");
-}
-
-$$("#modal [data-close]").forEach(el => el.addEventListener("click", () => closeModal()));
-document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
-
 /* ---------- sections & routing ---------- */
 function openSection(name) {
   $$(".item").forEach(it => it.classList.toggle("active", it.dataset.section === name));
@@ -282,13 +297,10 @@ function goTo(name) {
 function route() {
   const h = decodeURIComponent(location.hash.replace(/^#/, "")) || "about";
   if (h.startsWith("p/")) {
-    const id = h.slice(2);
     openSection("projects");
-    state.openProject = id; renderProjects();
-    openModal(id);
+    openProject(h.slice(2));
     return;
   }
-  closeModal(false);
   if (["bio", "cv", "contact", "about"].includes(h)) {
     openSection("about");
     showPanel(h === "about" ? "bio" : h);
@@ -304,6 +316,7 @@ $$(".item-title").forEach(b => b.addEventListener("click", () => {
   const item = b.closest(".item");
   // al hacer clic en la barra abierta, se cierra y se abre About (como portada)
   if (item.classList.contains("active") && name !== "about") return goTo("about");
+  if (name === "projects") state.openProject = null;
   goTo(name === "about" ? "bio" : name);
 }));
 

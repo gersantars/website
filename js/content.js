@@ -152,11 +152,16 @@ const SITE = {
 
   /* ---------------------------------------------------------
      PROJECTS
+     Al hacer clic en un proyecto, se despliega en la misma página:
+     arriba el texto general (long), la ficha (credits), los enlaces
+     y las imágenes/videos generales; abajo cada pieza (pieces).
+
      category: "individual", "collective" o "mediation"
-     images: la primera es la que aparece en la tabla
-     long: texto largo de "See more" (párrafos separados con \n\n)
+     long: texto general (párrafos separados con \n\n)
      videos: enlaces de Vimeo o YouTube (se muestran como reproductor)
-     links: otros enlaces
+     pieces: lista de obras dentro del proyecto. Cada pieza tiene
+             title, year, medium, text, videos e images.
+             Si el proyecto no tiene piezas, deja  pieces: []
      --------------------------------------------------------- */
   projects: [
     {
@@ -165,10 +170,6 @@ const SITE = {
       category: "individual",
       title: { en: "Interspecies Reproductive Technologies: Pill and Fish", es: "Interspecies Reproductive Technologies: Pill and Fish" },
       keywords: { en: "Estradiol // Zebrafish // Reproduction", es: "Estradiol // Pez cebra // Reproducción" },
-      short: {
-        en: "The project takes birth control pills as its object of study, approaching them as a technological device that connects two bodies through estradiol: my body and the zebrafish.",
-        es: "El proyecto toma la píldora anticonceptiva como objeto de estudio y la aborda como un dispositivo tecnológico que conecta dos cuerpos a través del estradiol: mi cuerpo y el pez cebra."
-      },
       long: {
         en: "The project takes birth control pills as its object of study, approaching them as a technological device that connects two bodies through estradiol: my body and the zebrafish. It engages with the case of zebrafish exposed to hormonal residues from birth control pills that are excreted in urine and circulate through aquatic systems. Ethinylestradiol in particular has been associated with alterations in fish reproductive development, and has already led to the formation of eggs within their testes.\n\nThis encounter is the point of departure for investigating how the scientific and medical infrastructures that sustain hormonal contraception have produced a fixed reproductive temporality in which different species become entangled, but also an escape route to imagine other ways of reproduction.\n\nThe installation is composed of a video, two side tables, a speculative birth control pill dispenser, speculative gonads, a medical leaflet and a chair.",
         es: "El proyecto toma la píldora anticonceptiva como objeto de estudio y la aborda como un dispositivo tecnológico que conecta dos cuerpos a través del estradiol: mi cuerpo y el pez cebra. Parte del caso de los peces cebra expuestos a residuos hormonales de anticonceptivos que se excretan en la orina y circulan por los sistemas acuáticos. En particular, el etinilestradiol se ha asociado con alteraciones en el desarrollo reproductivo de los peces, y ya ha llevado a la formación de óvulos dentro de sus testículos.\n\nEste encuentro es el punto de partida para investigar cómo las infraestructuras científicas y médicas que sostienen la anticoncepción hormonal han producido una temporalidad reproductiva fija en la que distintas especies se enredan, pero también una vía de escape para imaginar otras formas de reproducción.\n\nLa instalación está compuesta por un video, dos mesas auxiliares, un dispensador especulativo de píldoras anticonceptivas, gónadas especulativas, un prospecto médico y una silla."
@@ -176,21 +177,57 @@ const SITE = {
       credits: {
         medium:    { en: "Installation. Latex, glass, ceramics, steel, video", es: "Instalación. Látex, vidrio, cerámica, acero, video" },
         exhibited: { en: "St. Joost Graduation Show, Breda (NL), 2026", es: "St. Joost Graduation Show, Breda (NL), 2026" },
-        note:      { en: "EKP Excellence in Research Award 2026. Video voiceover by Kristina Suryani", es: "EKP Excellence in Research Award 2026. Voz en off del video: Kristina Suryani" },
+        note:      { en: "EKP Excellence in Research Award 2026", es: "EKP Excellence in Research Award 2026" },
         photo:     { en: "Yixi Tian", es: "Yixi Tian" }
       },
-      videos: [
-        { url: "https://vimeo.com/1251772347", title: { en: "Introducing bodies (2026). Video", es: "Introducing bodies (2026). Video" } }
-      ],
       links: [],
+      videos: [],
       images: [
         { src: "projectsimages/pillandfish1.webp", alt: { en: "Installation view with video, side tables and metal chair", es: "Vista de la instalación con video, mesas auxiliares y silla metálica" } },
-        { src: "projectsimages/pillandfish2.webp", alt: { en: "Installation view", es: "Vista de la instalación" } },
-        { src: "projectsimages/pillandfish3.webp", alt: { en: "Speculative gonads in latex on a steel tray", es: "Gónadas especulativas de látex sobre bandeja de acero" }, caption: { en: "Hand-engraved kidney dishes and speculative gonads. Latex, glass, ceramics, steel", es: "Riñoneras grabadas a mano y gónadas especulativas. Látex, vidrio, cerámica, acero" } },
-        { src: "projectsimages/pillandfish4.webp", alt: { en: "Hand-engraved kidney dish with a fish", es: "Riñonera grabada a mano con un pez" } },
-        { src: "projectsimages/pillandfish5.webp", alt: { en: "Speculative birth control pill dispenser", es: "Dispensador especulativo de píldoras anticonceptivas" }, caption: { en: "Hand-engraved kidney dish, speculative pill dispenser and thesis as a pill leaflet", es: "Riñonera grabada a mano, dispensador especulativo y la tesis como prospecto de la píldora" } },
-        { src: "projectsimages/pillandfish6.webp", alt: { en: "Metal chair based on gynecological chairs", es: "Silla metálica basada en sillas ginecológicas" }, caption: { en: "Metal chair based on gynecological chairs", es: "Silla metálica basada en sillas ginecológicas" } },
-        { src: "projectsimages/pillandfish7.webp", alt: { en: "Still from the video Introducing bodies", es: "Fotograma del video Introducing bodies" }, caption: { en: "Still from Introducing bodies (2026)", es: "Fotograma de Introducing bodies (2026)" } }
+        { src: "projectsimages/pillandfish2.webp", alt: { en: "Installation view", es: "Vista de la instalación" } }
+      ],
+      pieces: [
+        {
+          title: { en: "Introducing bodies", es: "Introducing bodies" },
+          year: "2026",
+          medium: { en: "Video. Voiceover by Kristina Suryani", es: "Video. Voz en off: Kristina Suryani" },
+          text: { en: "", es: "" },
+          videos: [ { url: "https://vimeo.com/1251772347" } ],
+          images: [
+            { src: "projectsimages/pillandfish7.webp", alt: { en: "Still from Introducing bodies", es: "Fotograma de Introducing bodies" } }
+          ]
+        },
+        {
+          title: { en: "Kidney dishes and speculative gonads", es: "Riñoneras y gónadas especulativas" },
+          year: "2026",
+          medium: { en: "Hand-engraved kidney dishes, latex, glass, ceramics, steel", es: "Riñoneras grabadas a mano, látex, vidrio, cerámica, acero" },
+          text: { en: "", es: "" },
+          videos: [],
+          images: [
+            { src: "projectsimages/pillandfish3.webp", alt: { en: "Speculative gonads in latex on a steel tray", es: "Gónadas especulativas de látex sobre bandeja de acero" } },
+            { src: "projectsimages/pillandfish4.webp", alt: { en: "Hand-engraved kidney dish with a fish", es: "Riñonera grabada a mano con un pez" } }
+          ]
+        },
+        {
+          title: { en: "Speculative pill dispenser and leaflet", es: "Dispensador especulativo y prospecto" },
+          year: "2026",
+          medium: { en: "Hand-engraved kidney dish, speculative birth control pill dispenser, thesis research as a pill leaflet", es: "Riñonera grabada a mano, dispensador especulativo de píldoras, la tesis como prospecto de la píldora" },
+          text: { en: "", es: "" },
+          videos: [],
+          images: [
+            { src: "projectsimages/pillandfish5.webp", alt: { en: "Speculative birth control pill dispenser and leaflet", es: "Dispensador especulativo de píldoras y prospecto" } }
+          ]
+        },
+        {
+          title: { en: "Chair", es: "Silla" },
+          year: "2026",
+          medium: { en: "Metal chair based on gynecological chairs", es: "Silla metálica basada en sillas ginecológicas" },
+          text: { en: "", es: "" },
+          videos: [],
+          images: [
+            { src: "projectsimages/pillandfish6.webp", alt: { en: "Metal chair based on gynecological chairs", es: "Silla metálica basada en sillas ginecológicas" } }
+          ]
+        }
       ]
     },
     {
@@ -199,10 +236,6 @@ const SITE = {
       category: "collective",
       title: { en: "Open Disc Wormhole", es: "Open Disc Wormhole" },
       keywords: { en: "Slime mold // Obsolescence // Performance", es: "Moho mucilaginoso // Obsolescencia // Performance" },
-      short: {
-        en: "A video that interweaves two performance processes recorded in Peru and the Netherlands: the ritual disassembly of a laptop and a slime mold colonizing a motherboard.",
-        es: "Un video que entrelaza dos procesos performativos registrados en el Perú y los Países Bajos: el desmontaje ritual de una laptop y un moho mucilaginoso colonizando una placa madre."
-      },
       long: {
         en: "Open Disc Wormhole interweaves two performance processes recorded in Peru and the Netherlands. One channel shows the ritual disassembly of a laptop in parallel with the advance of a slime mold colonizing a motherboard, challenging what we have normalized over these 25 years of intimate coexistence with technology.",
         es: "Open Disc Wormhole entrelaza dos procesos performativos registrados en el Perú y los Países Bajos. Un canal muestra el desmontaje ritual de una laptop en paralelo con el avance de un moho mucilaginoso que coloniza una placa madre, cuestionando lo que hemos normalizado en estos 25 años de convivencia íntima con la tecnología."
@@ -212,16 +245,15 @@ const SITE = {
         team:      { en: "Geraldine Santillana Armas and Diego Orihuela (Softcore Hardware)", es: "Geraldine Santillana Armas y Diego Orihuela (Softcore Hardware)" },
         exhibited: { en: "6th International Biennial of Andorra: L’AndArt25, 2025", es: "6ta Bienal Internacional de Andorra: L’AndArt25, 2025" }
       },
-      videos: [
-        { url: "https://www.youtube.com/watch?v=CLp-N1f2rlk", title: { en: "Open Disc Wormhole (2025)", es: "Open Disc Wormhole (2025)" } }
-      ],
       links: [],
+      videos: [ { url: "https://www.youtube.com/watch?v=CLp-N1f2rlk" } ],
       images: [
         { src: "projectsimages/opendisc1.webp", alt: { en: "Still from Open Disc Wormhole", es: "Fotograma de Open Disc Wormhole" } },
         { src: "projectsimages/opendisc2.webp", alt: { en: "Still from Open Disc Wormhole", es: "Fotograma de Open Disc Wormhole" } },
         { src: "projectsimages/opendisc3.webp", alt: { en: "Still from Open Disc Wormhole", es: "Fotograma de Open Disc Wormhole" } },
         { src: "projectsimages/opendisc4.webp", alt: { en: "Still from Open Disc Wormhole", es: "Fotograma de Open Disc Wormhole" } }
-      ]
+      ],
+      pieces: []
     },
     {
       id: "speculative-greenhouse",
@@ -229,27 +261,41 @@ const SITE = {
       category: "individual",
       title: { en: "Model of a speculative greenhouse for fossil plants", es: "Modelo especulativo de un invernadero para plantas fósiles" },
       keywords: { en: "Glass // Lomas // Extinction", es: "Vidrio // Lomas // Extinción" },
-      short: {
-        en: "Model of a speculative greenhouse for fossilized species, bringing together eight glass engravings of plant species from the Lomas de Carabayllo in Lima, Peru.",
-        es: "Maqueta de un invernadero especulativo para especies fosilizadas, que reúne ocho grabados en vidrio de especies vegetales de las Lomas de Carabayllo en Lima, Perú."
-      },
       long: {
         en: "Model of a speculative greenhouse for fossilized species. The piece brings together eight glass engravings of plant species that inhabit the Lomas de Carabayllo in Lima, Peru. Each of them appears on the walls of the model as the only remnant of species that could disappear from their territory at any time.",
         es: "Maqueta de un invernadero especulativo para especies fosilizadas. La pieza reúne ocho grabados en vidrio de especies vegetales que habitan las Lomas de Carabayllo en Lima, Perú. Cada una aparece en las paredes de la maqueta como el único vestigio de especies que podrían desaparecer de su territorio en cualquier momento."
       },
       credits: {
-        medium:    { en: "Installation. Hand-engraved glass", es: "Instalación. Vidrio grabado a mano" },
         place:     { en: "Beca Cobertizo, Cobertizo Art Residency, Jilotepec (MX)", es: "Beca Cobertizo, Residencia de Arte Cobertizo, Jilotepec (MX)" },
         exhibited: { en: "Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios, Lima (PE), 2026", es: "Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios, Lima (PE), 2026" }
       },
-      videos: [],
       links: [],
-      images: [
-        { src: "projectsimages/greenhouse1.webp", alt: { en: "Glass greenhouse model among plants", es: "Maqueta de invernadero de vidrio entre plantas" } },
-        { src: "projectsimages/greenhouse2.webp", alt: { en: "Installation view at Cobertizo residency", es: "Vista de la instalación en la residencia Cobertizo" } },
-        { src: "projectsimages/greenhouse3.webp", alt: { en: "Glass greenhouse model", es: "Maqueta de invernadero de vidrio" } },
-        { src: "projectsimages/greenhouse4.webp", alt: { en: "Drawing of a landscape", es: "Dibujo de un paisaje" }, caption: { en: "Untitled (2024). Beca Cobertizo, Jilotepec (MX)", es: "Sin título (2024). Beca Cobertizo, Jilotepec (MX)" } },
-        { src: "projectsimages/greenhouse5.webp", alt: { en: "Drawing", es: "Dibujo" }, caption: { en: "Untitled (2024). Beca Cobertizo, Jilotepec (MX)", es: "Sin título (2024). Beca Cobertizo, Jilotepec (MX)" } }
+      videos: [],
+      images: [],
+      pieces: [
+        {
+          title: { en: "Model of a speculative greenhouse for fossil plants", es: "Modelo especulativo de un invernadero para plantas fósiles" },
+          year: "2024",
+          medium: { en: "Installation. Hand-engraved glass", es: "Instalación. Vidrio grabado a mano" },
+          text: { en: "", es: "" },
+          videos: [],
+          images: [
+            { src: "projectsimages/greenhouse1.webp", alt: { en: "Glass greenhouse model among plants", es: "Maqueta de invernadero de vidrio entre plantas" } },
+            { src: "projectsimages/greenhouse2.webp", alt: { en: "Installation view at Cobertizo residency", es: "Vista de la instalación en la residencia Cobertizo" } },
+            { src: "projectsimages/greenhouse3.webp", alt: { en: "Glass greenhouse model", es: "Maqueta de invernadero de vidrio" } }
+          ]
+        },
+        {
+          title: { en: "Untitled", es: "Sin título" },
+          year: "2024",
+          medium: { en: "Beca Cobertizo, Jilotepec (MX)", es: "Beca Cobertizo, Jilotepec (MX)" },
+          text: { en: "", es: "" },
+          videos: [],
+          images: [
+            { src: "projectsimages/greenhouse4.webp", alt: { en: "Drawing of a landscape", es: "Dibujo de un paisaje" } },
+            { src: "projectsimages/greenhouse5.webp", alt: { en: "Drawing", es: "Dibujo" } }
+          ]
+        }
       ]
     },
     {
@@ -258,10 +304,6 @@ const SITE = {
       category: "mediation",
       title: { en: "Micelia Espacio", es: "Micelia Espacio" },
       keywords: { en: "Self-managed space // Curation // Lima", es: "Espacio autogestionado // Curaduría // Lima" },
-      short: {
-        en: "A self-managed space for the exploration and dissemination of cultural and artistic projects with a transdisciplinary, intersectional and non-exceptionalist approach, in the center of Lima.",
-        es: "Un espacio autogestionado para la exploración y difusión de proyectos culturales y artísticos con un enfoque transdisciplinario, interseccional y no excepcionalista, en el centro de Lima."
-      },
       long: {
         en: "Micelia Espacio was a self-managed space for the exploration and dissemination of cultural and artistic projects with a transdisciplinary, intersectional and non-exceptionalist approach. Its aim was to be a cultural point that facilitates exchange and dialogue, open to anyone interested in contemporary art. Micelia was founded by Geraldine Santillana and Sofía Sotomayor in September 2023 in Cercado de Lima, in the center of the capital of Peru.\n\nProgramming included the group exhibitions Habitar (2023), with 17 young artists, portfolio presentations and workshops, and De[color]ar (2024), both curated by Colectivo Micelia.",
         es: "Micelia Espacio fue un espacio autogestionado para la exploración y difusión de proyectos culturales y artísticos con un enfoque transdisciplinario, interseccional y no excepcionalista. Su objetivo fue ser un punto cultural que facilite el intercambio y el diálogo, abierto a cualquier persona interesada en el arte contemporáneo. Micelia fue fundado por Geraldine Santillana y Sofía Sotomayor en septiembre de 2023 en el Cercado de Lima, en el centro de la capital del Perú.\n\nSu programación incluyó las exposiciones colectivas Habitar (2023), con 17 artistas jóvenes, presentaciones de portafolio y talleres, y De[color]ar (2024), ambas curadas por Colectivo Micelia."
@@ -271,13 +313,14 @@ const SITE = {
         team:   { en: "Colectivo Micelia: Geraldine Santillana and Sofía Sotomayor", es: "Colectivo Micelia: Geraldine Santillana y Sofía Sotomayor" },
         place:  { en: "Cercado de Lima (PE)", es: "Cercado de Lima (PE)" }
       },
-      videos: [],
       links: [
         { label: { en: "Instagram @micelia.espacio", es: "Instagram @micelia.espacio" }, url: "https://www.instagram.com/micelia.espacio/" }
       ],
+      videos: [],
       images: [
         { src: "projectsimages/micelia1.webp", alt: { en: "Event at Micelia Espacio", es: "Actividad en Micelia Espacio" }, caption: { en: "HABITAR (2023). Group exhibition of 17 young artists, portfolio presentations and workshops, curated by Colectivo Micelia", es: "HABITAR (2023). Exposición colectiva de 17 artistas jóvenes, presentaciones de portafolio y talleres, curada por Colectivo Micelia" } }
-      ]
+      ],
+      pieces: []
     },
     {
       id: "aleaciones-vivas",
@@ -285,28 +328,55 @@ const SITE = {
       category: "collective",
       title: { en: "Aleaciones vivas", es: "Aleaciones vivas" },
       keywords: { en: "Copper // Heavy metals // Contagion", es: "Cobre // Metales pesados // Contagio" },
-      short: {
-        en: "An installation based on plant species able to survive high concentrations of heavy metals around a decommissioned mine in Piura, Peru. Could these plants be the offspring of a contagion between the industrial and the natural?",
-        es: "Una instalación a partir de especies vegetales capaces de sobrevivir a altas concentraciones de metales pesados alrededor de una mina cerrada en Piura, Perú. ¿Podrían estas plantas ser descendientes de un contagio entre lo industrial y lo natural?"
-      },
       long: {
-        en: "Aleaciones vivas is an installation-based proposal that stems from plant species capable of surviving high concentrations of heavy metals (copper, manganese, iron and aluminum) around a decommissioned mine in the province of Piura, as researched in the thesis by Jean Zapata Valladolid. Could these plants be the offspring of an apparent contagion between the industrial and the natural? The boundaries between the natural and the artificial begin to blur, with pollution inevitably understood as a collaboration between materials, resulting in the impossibility of erasing its trace.\n\nThe project was developed within the framework of the first CELSA competition organized by the Faculty of Art and Design at PUCP and sponsored by CELSA, a company specializing in copper electrical conductors. It includes the works Pteridium Cuprum (2023) and Espécimen I, II, III, IV (2023).",
-        es: "Aleaciones vivas es una propuesta instalativa que parte de especies vegetales capaces de sobrevivir a altas concentraciones de metales pesados (cobre, manganeso, hierro y aluminio) alrededor de una mina cerrada en la provincia de Piura, según la tesis de Jean Zapata Valladolid. ¿Podrían estas plantas ser descendientes de un aparente contagio entre lo industrial y lo natural? Los límites entre lo natural y lo artificial empiezan a difuminarse, y la contaminación se entiende inevitablemente como una colaboración entre materiales, lo que hace imposible borrar su huella.\n\nEl proyecto se desarrolló en el marco del primer concurso CELSA organizado por la Facultad de Arte y Diseño de la PUCP y auspiciado por CELSA, empresa especializada en conductores eléctricos de cobre. Incluye las obras Pteridium Cuprum (2023) y Espécimen I, II, III, IV (2023)."
+        en: "Aleaciones vivas is an installation-based proposal that stems from plant species capable of surviving high concentrations of heavy metals (copper, manganese, iron and aluminum) around a decommissioned mine in the province of Piura, as researched in the thesis by Jean Zapata Valladolid. Could these plants be the offspring of an apparent contagion between the industrial and the natural? The boundaries between the natural and the artificial begin to blur, with pollution inevitably understood as a collaboration between materials, resulting in the impossibility of erasing its trace.\n\nThe project was developed within the framework of the first CELSA competition organized by the Faculty of Art and Design at PUCP and sponsored by CELSA, a company specializing in copper electrical conductors.",
+        es: "Aleaciones vivas es una propuesta instalativa que parte de especies vegetales capaces de sobrevivir a altas concentraciones de metales pesados (cobre, manganeso, hierro y aluminio) alrededor de una mina cerrada en la provincia de Piura, según la tesis de Jean Zapata Valladolid. ¿Podrían estas plantas ser descendientes de un aparente contagio entre lo industrial y lo natural? Los límites entre lo natural y lo artificial empiezan a difuminarse, y la contaminación se entiende inevitablemente como una colaboración entre materiales, lo que hace imposible borrar su huella.\n\nEl proyecto se desarrolló en el marco del primer concurso CELSA organizado por la Facultad de Arte y Diseño de la PUCP y auspiciado por CELSA, empresa especializada en conductores eléctricos de cobre."
       },
       credits: {
         medium:    { en: "Installation, variable dimensions. Electroformed copper wire sculpture, light table, resin, electroforming liquid", es: "Instalación, medidas variables. Escultura de alambre de cobre electroformado, mesa de luz, resina, líquido de electroformado" },
         team:      { en: "Colectivo Micelia: Geraldine Santillana and Sofía Sotomayor", es: "Colectivo Micelia: Geraldine Santillana y Sofía Sotomayor" },
         exhibited: { en: "Tres Canteras Jóvenes Valores, Galería Forum, Lima (PE), 2023", es: "Tres Canteras Jóvenes Valores, Galería Forum, Lima (PE), 2023" }
       },
-      videos: [],
       links: [],
-      images: [
-        { src: "projectsimages/aleaciones1.webp", alt: { en: "Copper plant sculpture on a light table", es: "Escultura vegetal de cobre sobre mesa de luz" }, caption: { en: "Pteridium Cuprum (2023). Electroformed copper wire and plastic, 25 × 25 × 55 cm. Tres Canteras, Galería Forum, Lima", es: "Pteridium Cuprum (2023). Alambre de cobre electroformado y plástico, 25 × 25 × 55 cm. Tres Canteras, Galería Forum, Lima" } },
-        { src: "projectsimages/aleaciones2.webp", alt: { en: "Resin plates on a light table", es: "Placas de resina sobre mesa de luz" }, caption: { en: "Espécimen I, II, III, IV (2023). Tres Canteras, Galería Forum, Lima", es: "Espécimen I, II, III, IV (2023). Tres Canteras, Galería Forum, Lima" } },
-        { src: "projectsimages/aleaciones3.webp", alt: { en: "Espécimen, resin plate with copper", es: "Espécimen, placa de resina con cobre" }, caption: { en: "Espécimen (2023). Resin, electroformed copper and handmade vegetable paper, 23 × 28 cm", es: "Espécimen (2023). Resina, cobre electroformado y papel vegetal artesanal, 23 × 28 cm" } },
-        { src: "projectsimages/aleaciones4.webp", alt: { en: "Detail of electroformed copper plant", es: "Detalle de planta de cobre electroformado" } },
-        { src: "projectsimages/aleaciones5.webp", alt: { en: "Espécimen on a light table", es: "Espécimen sobre mesa de luz" } },
-        { src: "projectsimages/aleaciones6.webp", alt: { en: "Process documentation of the selected plant species", es: "Documentación de proceso de las especies vegetales seleccionadas" }, caption: { en: "Process documentation. Species selected from Jean Zapata-Valladolid’s thesis (2019)", es: "Documentación de proceso. Especies seleccionadas de la tesis de Jean Zapata-Valladolid (2019)" } }
+      videos: [],
+      images: [],
+      pieces: [
+        {
+          title: { en: "Pteridium Cuprum", es: "Pteridium Cuprum" },
+          year: "2023",
+          medium: { en: "Electroformed copper wire and plastic sculpture, 25 × 25 × 55 cm", es: "Escultura de alambre de cobre electroformado y plástico, 25 × 25 × 55 cm" },
+          text: { en: "Tres Canteras, Galería Forum, Lima (PE).", es: "Tres Canteras, Galería Forum, Lima (PE)." },
+          videos: [],
+          images: [
+            { src: "projectsimages/aleaciones1.webp", alt: { en: "Copper plant sculpture on a light table", es: "Escultura vegetal de cobre sobre mesa de luz" } }
+          ]
+        },
+        {
+          title: { en: "Espécimen I, II, III, IV", es: "Espécimen I, II, III, IV" },
+          year: "2023",
+          medium: { en: "4 resin plates, electroformed copper and handmade vegetable paper, 23 × 28 cm", es: "4 placas de resina, cobre electroformado y papel vegetal artesanal, 23 × 28 cm" },
+          text: { en: "Tres Canteras, Galería Forum, Lima (PE).", es: "Tres Canteras, Galería Forum, Lima (PE)." },
+          videos: [],
+          images: [
+            { src: "projectsimages/aleaciones2.webp", alt: { en: "Resin plates on a light table", es: "Placas de resina sobre mesa de luz" } },
+            { src: "projectsimages/aleaciones3.webp", alt: { en: "Espécimen, resin plate with copper", es: "Espécimen, placa de resina con cobre" } },
+            { src: "projectsimages/aleaciones4.webp", alt: { en: "Detail of electroformed copper plant", es: "Detalle de planta de cobre electroformado" } },
+            { src: "projectsimages/aleaciones5.webp", alt: { en: "Espécimen on a light table", es: "Espécimen sobre mesa de luz" } }
+          ]
+        },
+        {
+          title: { en: "Process documentation", es: "Documentación de proceso" },
+          year: "",
+          medium: { en: "", es: "" },
+          text: {
+            en: "Each plant is capable of absorbing high levels of heavy metals near the closed mine in Piura, Peru. The species were selected from Jean Zapata-Valladolid’s thesis: Contenido de metales pesados en vegetación alrededor de una mina cerrada en la región Piura (2019).",
+            es: "Cada planta es capaz de absorber altos niveles de metales pesados cerca de la mina cerrada en Piura, Perú. Las especies fueron seleccionadas de la tesis de Jean Zapata-Valladolid: Contenido de metales pesados en vegetación alrededor de una mina cerrada en la región Piura (2019)."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/aleaciones6.webp", alt: { en: "Photographs of the selected plant species", es: "Fotografías de las especies vegetales seleccionadas" } }
+          ]
+        }
       ]
     },
     {
@@ -315,13 +385,9 @@ const SITE = {
       category: "individual",
       title: { en: "Objetos Tecnofuturos", es: "Objetos Tecnofuturos" },
       keywords: { en: "Technology // Site-specific // Planned obsolescence", es: "Tecnología // Site-specific // Obsolescencia programada" },
-      short: {
-        en: "An artistic research project and public-space intervention with analog televisions, connecting the future Ancón Industrial Park and Inca Garcilaso de la Vega Avenue in Lima through a fictional-technological network.",
-        es: "Una investigación artística e intervención en el espacio público con televisores analógicos, que conecta el futuro Parque Industrial de Ancón y la avenida Inca Garcilaso de la Vega en Lima mediante una red ficcional-tecnológica."
-      },
       long: {
-        en: "Objetos Tecnofuturos is an artistic research project involving an intervention in public space with analog televisions that occupy the future Ancón Industrial Park (PIA) and Inca Garcilaso de la Vega Avenue (old Wilson Avenue) in the center of Lima. The televisions, awaiting the analog blackout, broadcast a video collage about the future of the area in Ancón and the past of the avenue in Cercado de Lima.\n\nThe project proposes a fictional-technological network between both spaces through three axes: geological, political and medial (matter, production and time). It seeks to unravel the material dialogues between a technology reduced to merchandise, the analog television, and a territory guided by a promise of modernity, both destined for a planned obsolescence mediated by the technological object.\n\nThe installation brings together three pieces in a warehouse in Zapallal, Lima: Cartografía en circuito cerrado (installation of analog televisions and electronic waste in a cartographic arrangement of the intervened spaces), Espectro infinito (video essay, 1’12’’) and Exportaciones sedimentarias (print on corrugated cardboard, acrylic box, electronic waste, resin and stone).",
-        es: "Objetos Tecnofuturos es una investigación artística que implica una intervención en el espacio público con televisores analógicos que ocupan el futuro Parque Industrial de Ancón (PIA) y la avenida Inca Garcilaso de la Vega (antigua avenida Wilson) en el centro de Lima. Los televisores, a la espera del apagón analógico, transmiten un videocollage sobre el futuro de la zona en Ancón y el pasado de la avenida en el Cercado de Lima.\n\nEl proyecto propone una red ficcional-tecnológica entre ambos espacios a través de tres ejes: geológico, político y medial (materia, producción y tiempos). Busca desentrañar los diálogos materiales entre una tecnología reducida a mercancía, el televisor analógico, y un territorio guiado por una promesa de modernidad, ambos destinados a una obsolescencia programada mediada por el objeto tecnológico.\n\nLa instalación reúne tres piezas en un almacén en Zapallal, Lima: Cartografía en circuito cerrado (instalación de televisores analógicos y residuos electrónicos en una disposición cartográfica de los espacios intervenidos), Espectro infinito (videoensayo, 1’12’’) y Exportaciones sedimentarias (impresión sobre cartón corrugado, caja de acrílico, residuos electrónicos, resina y piedra)."
+        en: "Objetos Tecnofuturos is an artistic research project involving an intervention in public space with analog televisions that occupy the future Ancón Industrial Park (PIA) and Inca Garcilaso de la Vega Avenue (old Wilson Avenue) in the center of Lima. The televisions, awaiting the analog blackout, broadcast a video collage about the future of the area in Ancón and the past of the avenue in Cercado de Lima.\n\nThe project proposes a fictional-technological network between both spaces through three axes: geological, political and medial (matter, production and time). It seeks to unravel the material dialogues between a technology reduced to merchandise, the analog television, and a territory guided by a promise of modernity, both destined for a planned obsolescence mediated by the technological object.\n\nThe installation brings together three pieces in a warehouse in Zapallal, Lima.",
+        es: "Objetos Tecnofuturos es una investigación artística que implica una intervención en el espacio público con televisores analógicos que ocupan el futuro Parque Industrial de Ancón (PIA) y la avenida Inca Garcilaso de la Vega (antigua avenida Wilson) en el centro de Lima. Los televisores, a la espera del apagón analógico, transmiten un videocollage sobre el futuro de la zona en Ancón y el pasado de la avenida en el Cercado de Lima.\n\nEl proyecto propone una red ficcional-tecnológica entre ambos espacios a través de tres ejes: geológico, político y medial (materia, producción y tiempos). Busca desentrañar los diálogos materiales entre una tecnología reducida a mercancía, el televisor analógico, y un territorio guiado por una promesa de modernidad, ambos destinados a una obsolescencia programada mediada por el objeto tecnológico.\n\nLa instalación reúne tres piezas en un almacén en Zapallal, Lima."
       },
       credits: {
         medium:    { en: "Site-specific installation, video, public-space intervention", es: "Instalación site-specific, video, intervención en el espacio público" },
@@ -329,23 +395,70 @@ const SITE = {
         exhibited: { en: "Exposición de egresados, Centro Cultural PUCP (2022); Alarakoso Flow, Steez House (2024). Lima (PE)", es: "Exposición de egresados, Centro Cultural PUCP (2022); Alarakoso Flow, Steez House (2024). Lima (PE)" },
         note:      { en: "Bachelor thesis, PUCP", es: "Tesis de bachillerato, PUCP" }
       },
-      videos: [
-        { url: "https://vimeo.com/900021334", title: { en: "Espectro infinito (2022). Video essay, 1’12’’", es: "Espectro infinito (2022). Videoensayo, 1’12’’" } },
-        { url: "https://vimeo.com/900020675", title: { en: "Ancón Future Industrial Park / Inca Garcilaso de la Vega Avenue (2021). Video, 34’’", es: "Futuro Parque Industrial de Ancón / Avenida Inca Garcilaso de la Vega (2021). Video, 34’’" } }
-      ],
       links: [
         { label: { en: "Bachelor thesis (PUCP repository)", es: "Tesis de bachillerato (repositorio PUCP)" }, url: "http://hdl.handle.net/20.500.12404/23079" }
       ],
+      videos: [],
       images: [
-        { src: "projectsimages/tecnofuturos1.webp", alt: { en: "Installation in a warehouse in Zapallal", es: "Instalación en un almacén en Zapallal" }, caption: { en: "Exportaciones sedimentarias (2022). Warehouse in Zapallal, Lima", es: "Exportaciones sedimentarias (2022). Almacén en Zapallal, Lima" } },
-        { src: "projectsimages/tecnofuturos2.webp", alt: { en: "Video projection in the warehouse", es: "Proyección de video en el almacén" } },
-        { src: "projectsimages/tecnofuturos3.webp", alt: { en: "Analog television and electronic waste", es: "Televisor analógico y residuos electrónicos" }, caption: { en: "Cartografía en circuito cerrado (2022)", es: "Cartografía en circuito cerrado (2022)" } },
-        { src: "projectsimages/tecnofuturos4.webp", alt: { en: "Analog television in the future Ancón Industrial Park", es: "Televisor analógico en el futuro Parque Industrial de Ancón" }, caption: { en: "Ancón Future Industrial Park (2021). Ancón, Lima", es: "Futuro Parque Industrial de Ancón (2021). Ancón, Lima" } },
-        { src: "projectsimages/tecnofuturos5.webp", alt: { en: "Analog television on Inca Garcilaso de la Vega Avenue", es: "Televisor analógico en la avenida Inca Garcilaso de la Vega" }, caption: { en: "Inca Garcilaso de la Vega Avenue, old Wilson Avenue (2021). Centro de Lima", es: "Avenida Inca Garcilaso de la Vega, antigua avenida Wilson (2021). Centro de Lima" } },
-        { src: "projectsimages/tecnofuturos6.webp", alt: { en: "Projection of Espectro infinito", es: "Proyección de Espectro infinito" }, caption: { en: "Espectro infinito (2022). Video essay", es: "Espectro infinito (2022). Videoensayo" } },
-        { src: "projectsimages/tecnofuturos7.webp", alt: { en: "Cardboard box with speculative diagrams", es: "Caja de cartón con diagramas especulativos" }, caption: { en: "Speculative diagrams in cardboard boxes", es: "Diagramas especulativos en cajas de cartón" } },
-        { src: "projectsimages/tecnofuturos8.webp", alt: { en: "Stone, resin and electronic waste", es: "Piedra, resina y residuos electrónicos" } },
-        { src: "projectsimages/tecnofuturos9.webp", alt: { en: "Acrylic box housing a stone and resin sculpture", es: "Caja de acrílico con escultura de piedra y resina" } }
+        { src: "projectsimages/tecnofuturos3.webp", alt: { en: "Analog television and electronic waste", es: "Televisor analógico y residuos electrónicos" } }
+      ],
+      pieces: [
+        {
+          title: { en: "Cartografía en circuito cerrado", es: "Cartografía en circuito cerrado" },
+          year: "2022",
+          medium: { en: "Installation. Analog televisions and electronic waste", es: "Instalación. Televisores analógicos y residuos electrónicos" },
+          text: {
+            en: "Analog televisions and electronic waste in a cartographic arrangement of the intervened spaces: Ancón Industrial Park and Wilson Avenue.",
+            es: "Televisores analógicos y residuos electrónicos en una disposición cartográfica de los espacios intervenidos: el Parque Industrial de Ancón y la avenida Wilson."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/tecnofuturos2.webp", alt: { en: "Installation in the warehouse in Zapallal", es: "Instalación en el almacén de Zapallal" } }
+          ]
+        },
+        {
+          title: { en: "Espectro infinito", es: "Espectro infinito" },
+          year: "2022",
+          medium: { en: "Video essay, 1’12’’", es: "Videoensayo, 1’12’’" },
+          text: {
+            en: "A video essay about the intervened spaces: the future Ancón Industrial Park and the historical past of Wilson Avenue.",
+            es: "Un videoensayo sobre los espacios intervenidos: el futuro Parque Industrial de Ancón y el pasado histórico de la avenida Wilson."
+          },
+          videos: [ { url: "https://vimeo.com/900021334" } ],
+          images: [
+            { src: "projectsimages/tecnofuturos6.webp", alt: { en: "Projection of Espectro infinito", es: "Proyección de Espectro infinito" } }
+          ]
+        },
+        {
+          title: { en: "Exportaciones sedimentarias", es: "Exportaciones sedimentarias" },
+          year: "2022",
+          medium: { en: "Print on corrugated cardboard, acrylic box, electronic waste, resin and stone", es: "Impresión sobre cartón corrugado, caja de acrílico, residuos electrónicos, resina y piedra" },
+          text: {
+            en: "Composed of four boxes: an unfolded box that maps the history of technological advertising on Wilson Avenue, two boxes with speculative diagrams, and an acrylic box with the map of the intervened places, housing a resin stone inside.",
+            es: "Compuesta por cuatro cajas: una caja desplegada que traza un mapa histórico de la publicidad tecnológica en la avenida Wilson, dos cajas con diagramas especulativos y una caja de acrílico con el mapa de los lugares intervenidos, que alberga una piedra de resina en su interior."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/tecnofuturos1.webp", alt: { en: "Installation in a warehouse in Zapallal", es: "Instalación en un almacén en Zapallal" } },
+            { src: "projectsimages/tecnofuturos7.webp", alt: { en: "Cardboard box with speculative diagrams", es: "Caja de cartón con diagramas especulativos" }, caption: { en: "Box 3. Speculative diagrams", es: "Caja 3. Diagramas especulativos" } },
+            { src: "projectsimages/tecnofuturos8.webp", alt: { en: "Stone, resin and electronic waste", es: "Piedra, resina y residuos electrónicos" }, caption: { en: "Box 4. Detail: stone, resin and electronic waste", es: "Caja 4. Detalle: piedra, resina y residuos electrónicos" } },
+            { src: "projectsimages/tecnofuturos9.webp", alt: { en: "Acrylic box housing a stone and resin sculpture", es: "Caja de acrílico con escultura de piedra y resina" }, caption: { en: "Box 4. Acrylic box housing the stone and resin sculpture", es: "Caja 4. Caja de acrílico con la escultura de piedra y resina" } }
+          ]
+        },
+        {
+          title: { en: "Site interventions", es: "Intervenciones en el sitio" },
+          year: "2021",
+          medium: { en: "Videos, 34’’ each", es: "Videos, 34’’ cada uno" },
+          text: {
+            en: "Ancón Future Industrial Park (Ancón, Lima) and Inca Garcilaso de la Vega Avenue, old Wilson Avenue (Centro de Lima).",
+            es: "Futuro Parque Industrial de Ancón (Ancón, Lima) y avenida Inca Garcilaso de la Vega, antigua avenida Wilson (Centro de Lima)."
+          },
+          videos: [ { url: "https://vimeo.com/900020675" } ],
+          images: [
+            { src: "projectsimages/tecnofuturos4.webp", alt: { en: "Analog television in the future Ancón Industrial Park", es: "Televisor analógico en el futuro Parque Industrial de Ancón" }, caption: { en: "Ancón Future Industrial Park", es: "Futuro Parque Industrial de Ancón" } },
+            { src: "projectsimages/tecnofuturos5.webp", alt: { en: "Analog television on Inca Garcilaso de la Vega Avenue", es: "Televisor analógico en la avenida Inca Garcilaso de la Vega" }, caption: { en: "Inca Garcilaso de la Vega Avenue", es: "Avenida Inca Garcilaso de la Vega" } }
+          ]
+        }
       ]
     },
     {
@@ -354,20 +467,20 @@ const SITE = {
       category: "individual",
       title: { en: "Ecosistemas Minerales", es: "Ecosistemas Minerales" },
       keywords: { en: "Silicon // Ecosystem // Matter", es: "Silicio // Ecosistema // Materia" },
-      short: {
+      long: {
         en: "From the dust in our flesh come minerals that return to the earth. The layers settle and return to our hands transformed into technological matter. What if what moves us is nothing more than the collaboration of these agents in deep strata that pulsate under our skin?",
         es: "Del polvo de nuestra carne surgen minerales que regresan a la tierra. Las capas se asientan y vuelven a nuestras manos transformadas en materia tecnológica. ¿Y si lo que nos mueve no fuera más que la colaboración de estos agentes en estratos profundos que pulsan bajo nuestra piel?"
       },
-      long: { en: "", es: "" },
       credits: {
         exhibited: { en: "TRAKL/ACERO, Trakl, Lima (PE), 2022", es: "TRAKL/ACERO, Trakl, Lima (PE), 2022" }
       },
-      videos: [],
       links: [],
+      videos: [],
       images: [
         { src: "projectsimages/ecosistemasminerales1.webp", alt: { en: "Ecosistemas Minerales, view of the installation space", es: "Ecosistemas Minerales, vista del espacio de la instalación" } },
         { src: "projectsimages/ecosistemasminerales2.webp", alt: { en: "Ecosistemas Minerales, detail", es: "Ecosistemas Minerales, detalle" } }
-      ]
+      ],
+      pieces: []
     },
     {
       id: "orquidarium",
@@ -375,20 +488,20 @@ const SITE = {
       category: "individual",
       title: { en: "Orquidarium", es: "Orquidarium" },
       keywords: { en: "Orchids // Nature // Beauty", es: "Orquídeas // Naturaleza // Belleza" },
-      short: {
+      long: {
         en: "The world of orchids becomes a case study to discuss issues such as conservation, beauty and anthropocentrism. Orchids have been objects of contemplation, consumption and reproduction since the beginning of European colonialism, finally becoming exotic objects brought to other territories to be domesticated.",
         es: "El mundo de las orquídeas se convierte en un caso de estudio para discutir temas como la conservación, la belleza y el antropocentrismo. Desde el inicio del colonialismo europeo, las orquídeas han sido objetos de contemplación, consumo y reproducción, hasta convertirse en objetos exóticos llevados a otros territorios para ser domesticados."
       },
-      long: { en: "", es: "" },
       credits: {
         exhibited: { en: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022", es: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022" }
       },
-      videos: [],
       links: [],
+      videos: [],
       images: [
         { src: "projectsimages/orquidarium2.webp", alt: { en: "Orquidarium", es: "Orquidarium" } },
         { src: "projectsimages/orquidarium1.webp", alt: { en: "Orquidarium, detail", es: "Orquidarium, detalle" } }
-      ]
+      ],
+      pieces: []
     },
     {
       id: "fragile",
@@ -396,18 +509,18 @@ const SITE = {
       category: "individual",
       title: { en: "Fragile", es: "Fragile" },
       keywords: { en: "Scenography // Love // Fiction", es: "Escenografía // Amor // Ficción" },
-      short: {
+      long: {
         en: "Fragile focuses on human interrelationships of a romantic nature and the fictions created from them, with an eagerness to tear apart appearances. Here, revealing the mythical aspect of love takes the form of three models of an intimate domestic space.",
         es: "Fragile se centra en las relaciones humanas de carácter romántico y en las ficciones que se crean a partir de ellas, con el afán de desgarrar las apariencias. Aquí, revelar el aspecto mítico del amor toma la forma de tres maquetas de un espacio doméstico íntimo."
       },
-      long: { en: "", es: "" },
       credits: {},
-      videos: [],
       links: [],
+      videos: [],
       images: [
         { src: "projectsimages/fragile1.webp", alt: { en: "Fragile, one of the three models of a domestic space", es: "Fragile, una de las tres maquetas de un espacio doméstico" } },
         { src: "projectsimages/fragile2.webp", alt: { en: "Fragile, detail", es: "Fragile, detalle" } }
-      ]
+      ],
+      pieces: []
     }
   ],
 

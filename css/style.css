@@ -11,8 +11,8 @@
   --lime: rgb(201, 255, 54);
   --violet: rgb(108, 26, 240);
   --line: rgba(0, 0, 0, 0.2);
-  --font-display: 'Source Sans 3', sans-serif;
-  --font-body: 'Montserrat', sans-serif;
+  --font-display: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
 }
 
 body.has-news { --news-h: 30px; }
@@ -281,9 +281,9 @@ img { display: block; max-width: 100%; height: auto; }
    PROJECTS + ARCHIVE (tabla)
    ========================================================= */
 .index {
-  max-width: 1000px;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 36px 20px 80px;
+  padding: 36px 24px 80px;
 }
 
 .filter {
@@ -372,78 +372,84 @@ img { display: block; max-width: 100%; height: auto; }
 .empty { opacity: 0.6; padding: 1rem 0; }
 
 /* =========================================================
-   MODAL ("See more")
+   PROYECTO DESPLEGADO (con piezas)
    ========================================================= */
-.modal { position: fixed; inset: 0; z-index: 100; }
-.modal[hidden] { display: none; }
-body.modal-open .lang-switch { display: none; }
+.project { padding: 8px 0 36px; }
 
-.modal-overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0,0,0,0.35);
-  backdrop-filter: blur(4px);
-}
-.modal-window {
-  position: relative;
-  width: min(85vw, 1100px);
-  height: 85vh;
-  margin: 7.5vh auto 0;
-  background: rgba(255,255,255,0.9);
-  backdrop-filter: blur(12px);
-  border-radius: 12px;
-  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-.modal-close {
-  position: absolute;
-  top: 16px;
-  right: 20px;
-  font-size: 1.4rem;
-  background: none;
-  border: none;
-  cursor: pointer;
-  z-index: 10;
-}
-.modal-content {
-  padding: 64px 60px 60px;
-  overflow-y: auto;
-  font-size: 1.05rem;
-  line-height: 1.7;
-}
-.modal-year { margin: 0; opacity: 0.6; text-transform: capitalize; }
-.modal-content h2 {
-  font-family: var(--font-display);
-  font-size: 1.7rem;
-  font-weight: 500;
-  line-height: 1.05;
-  margin: 0.3rem 0 0.4rem;
-}
-.modal-keywords { margin: 0 0 2rem; font-size: 0.95rem; }
-
-.modal-body {
+.pj-block {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 260px;
-  gap: 3rem;
-  margin-bottom: 2.5rem;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 44px;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
 }
-.modal-body.no-credits { grid-template-columns: minmax(0, 720px); }
-.credits { margin: 0; font-size: 0.9rem; }
-.credits div { padding: 0.5rem 0; border-top: 1px solid var(--line); }
-.credits dt { font-weight: 700; }
-.credits dd { margin: 0; }
+.pj-block:first-child { border-top: 0; padding-top: 20px; }
 
-.gallery { display: grid; gap: 1.5rem; }
-.gallery figure { margin: 0; }
-.gallery img { max-height: 80vh; width: auto; margin: 0 auto; }
-.gallery figcaption { font-size: 0.85rem; opacity: 0.7; margin-top: 0.4rem; }
+.pj-side {
+  position: sticky;
+  top: 16px;
+  align-self: start;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+.pj-label {
+  margin: 0 0 0.8rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+.pj-piece-title { margin: 0 0 0.3rem; font-size: 1.05rem; font-weight: 600; line-height: 1.3; }
+.pj-meta { margin: 0 0 0.8rem; opacity: 0.7; }
+.pj-piece-text p { margin: 0 0 0.7rem; }
+
+.pj-text { font-size: 1rem; line-height: 1.7; max-width: 64ch; }
+.pj-text p { margin: 0 0 1rem; }
+
+.pj-index {
+  list-style: none;
+  margin: 1.4rem 0 0.4rem;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.6rem;
+  font-size: 0.9rem;
+}
+.pj-index button {
+  background: none; border: 0; padding: 0; cursor: pointer;
+  color: var(--violet); text-align: left;
+}
+.pj-index button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.pj-index span { opacity: 0.6; margin-right: 0.2rem; }
+
+.pj-media { display: grid; gap: 18px; }
+.pj-media:empty { display: none; }
+.pj-text + .pj-media, .pj-index + .pj-media { margin-top: 1.6rem; }
+.pj-media figure { margin: 0; }
+.pj-media img { width: 100%; max-height: 82vh; object-fit: contain; object-position: left top; }
+.pj-media figcaption { font-size: 0.8rem; opacity: 0.65; margin-top: 0.45rem; }
+
 .video-frame { position: relative; aspect-ratio: 16 / 9; background: #000; }
 .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+.credits { margin: 0; font-size: 0.85rem; }
+.credits div { padding: 0.5rem 0; border-top: 1px solid var(--line); }
+.credits dt { font-weight: 600; }
+.credits dd { margin: 0; }
 .links { list-style: none; margin: 0; padding: 0; }
 .links a { color: var(--violet); text-decoration: none; }
 .links a:hover { text-decoration: underline; }
+
+.pj-close {
+  display: block;
+  margin: 8px 0 0 auto;
+  background: none; border: 0; cursor: pointer;
+  font-size: 0.85rem; opacity: 0.7;
+}
+.pj-close:hover { opacity: 1; text-decoration: underline; }
+
+.project-entry.open > .table-row .col-title { font-weight: 600; }
 
 /* =========================================================
    MÓVIL
@@ -476,7 +482,14 @@ body.modal-open .lang-switch { display: none; }
   .entry-text { order: -1; }
   .entry-text p { font-size: 1rem; }
 
-  .modal-window { width: 95vw; height: 90vh; margin-top: 5vh; border-radius: 8px; }
-  .modal-content { padding: 60px 22px 40px; font-size: 1rem; }
-  .modal-body { grid-template-columns: 1fr; gap: 1.5rem; }
+  .pj-block { grid-template-columns: 1fr; gap: 18px; padding: 22px 0; }
+  .pj-side { position: static; }
+  .pj-block:not(.pj-piece) .pj-side { order: 2; }   /* en móvil: primero el texto */
+  .pj-media img { max-height: none; }
 }
+
+/* el contenido abierto no debe recortarse (necesario para la ficha fija) */
+.project-entry.open .entry-details > * { overflow: visible; }
+
+/* espacio extra para que el proyecto abierto pueda quedar arriba */
+#projects-list.has-open { padding-bottom: 70vh; }
