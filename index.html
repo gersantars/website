@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=11">
 </head>
 
 <body>
@@ -41,10 +41,16 @@
       </div>
 
       <div class="item-content">
-        <div class="about-video-wrapper">
-          <video autoplay muted loop playsinline preload="metadata" poster="aboutimages/about-poster.webp">
-            <source src="videos/about-background3.mp4" type="video/mp4">
-          </video>
+        <div class="about-video-wrapper"></div>
+
+        <div class="about-cover" id="about-cover">
+          <video id="cover-video" muted loop playsinline autoplay preload="auto" hidden></video>
+          <img id="cover-image" src="" alt="" hidden>
+          <img id="cover-overlay" class="cover-overlay" src="" alt="" hidden>
+          <div class="cover-caption">
+            <p class="cover-name" id="cover-name"></p>
+            <p class="cover-note" id="cover-note"></p>
+          </div>
         </div>
 
         <div class="about-scroll">
@@ -112,7 +118,7 @@
 
   </div>
 
-  <script src="js/content.js?v=5"></script>
-  <script src="js/main.js?v=5"></script>
+  <script src="js/content.js?v=11"></script>
+  <script src="js/main.js?v=11"></script>
 </body>
 </html>

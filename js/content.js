@@ -17,6 +17,23 @@ const SITE = {
   place: { en: "(Lima, 1998) — Based in the Netherlands", es: "(Lima, 1998) — Basada en Países Bajos" },
 
   /* ---------------------------------------------------------
+     PORTADA · lo primero que se ve al entrar (About)
+     image: diagrama o imagen sobre el video en movimiento
+     link: a dónde lleva el pie de imagen (un proyecto, por ejemplo)
+     --------------------------------------------------------- */
+  cover: {
+    video: "videos/about-background3.mp4",         // video de fondo en movimiento
+    poster: "aboutimages/about-poster.webp",       // imagen mientras carga el video
+    fill: true,                                    // true = el video llena toda la portada; false = centrado sobre negro
+    dim: 0.38,                                     // cuánto se oscurece el video (0 = nada, 1 = negro)
+    image: "",                                     // o una imagen en lugar del video
+    overlay: "aboutimages/non-instructions-overlay.webp",  // diagrama encima ("" para quitarlo)
+    alt: { en: "Diagram Non-instructions for using your tablet dispenser over a moving background", es: "Diagrama Non-instructions for using your tablet dispenser sobre un fondo en movimiento" },
+    caption: { en: "Non-instructions for using your tablet dispenser (2026)", es: "Non-instructions for using your tablet dispenser (2026)" },
+    link: "#p/pill-and-fish"
+  },
+
+  /* ---------------------------------------------------------
      PALABRAS CLAVE · línea que corre arriba de la página
      --------------------------------------------------------- */
   news: [
@@ -215,7 +232,8 @@ const SITE = {
           text: { en: "", es: "" },
           videos: [],
           images: [
-            { src: "projectsimages/pillandfish5.webp", alt: { en: "Speculative birth control pill dispenser and leaflet", es: "Dispensador especulativo de píldoras y prospecto" } }
+            { src: "projectsimages/pillandfish5.webp", alt: { en: "Speculative birth control pill dispenser and leaflet", es: "Dispensador especulativo de píldoras y prospecto" } },
+            { src: "projectsimages/non-instructions.webp", alt: { en: "Diagram: non-instructions for using your tablet dispenser", es: "Diagrama: no-instrucciones para usar tu dispensador" }, caption: { en: "Non-instructions for using your tablet dispenser", es: "Non-instructions for using your tablet dispenser" } }
           ]
         },
         {
@@ -568,6 +586,22 @@ const SITE = {
       text: { en: "Bachelor thesis, Pontificia Universidad Católica del Perú, August 2022. Lima, Peru.", es: "Tesis de bachillerato, Pontificia Universidad Católica del Perú, agosto de 2022. Lima, Perú." },
       link: "http://hdl.handle.net/20.500.12404/23079",
       image: ""
+    },
+    {
+      year: "2026",
+      type: "diagram",
+      title: { en: "Non-instructions for using your tablet dispenser", es: "Non-instructions for using your tablet dispenser (no-instrucciones para usar tu dispensador)" },
+      text: { en: "Diagram for the speculative birth control pill dispenser, part of Interspecies Reproductive Technologies: Pill and Fish.", es: "Diagrama para el dispensador especulativo de píldoras anticonceptivas, parte de Interspecies Reproductive Technologies: Pill and Fish." },
+      link: "#p/pill-and-fish",
+      image: "projectsimages/non-instructions.webp"
+    },
+    {
+      year: "2026",
+      type: "diagram",
+      title: { en: "Cycle diagram", es: "Diagrama del ciclo" },
+      text: { en: "Diagram of a 31-day reproductive cycle, part of Interspecies Reproductive Technologies: Pill and Fish.", es: "Diagrama de un ciclo reproductivo de 31 días, parte de Interspecies Reproductive Technologies: Pill and Fish." },
+      link: "#p/pill-and-fish",
+      image: "projectsimages/cycle-diagram.webp"
     },
     {
       year: "2022",

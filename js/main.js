@@ -80,6 +80,25 @@ function renderNews() {
 }
 
 function renderAbout() {
+  const cv0 = SITE.cover || {};
+  const cvid = $("#cover-video"), cimg = $("#cover-image");
+  $("#about-cover").classList.toggle("fill", !!cv0.fill);
+  $("#about-cover").style.setProperty("--cover-dim", cv0.dim != null ? cv0.dim : 0.45);
+  const cov = $("#cover-overlay");
+  cov.hidden = !cv0.overlay;
+  if (cv0.overlay && cov.getAttribute("src") !== cv0.overlay) cov.src = cv0.overlay;
+  if (cv0.video) {
+    if (cvid.getAttribute("src") !== cv0.video) { cvid.src = cv0.video; cvid.poster = cv0.poster || ""; }
+    cvid.setAttribute("aria-label", tx(cv0.alt));
+    cvid.hidden = false; cimg.hidden = true;
+  } else {
+    cimg.src = cv0.image || ""; cimg.alt = tx(cv0.alt);
+    cimg.hidden = !cv0.image; cvid.hidden = true;
+  }
+  $("#cover-name").innerHTML = `${esc(SITE.name)} <span>${esc(tx(SITE.place))}</span>`;
+  $("#cover-note").innerHTML = tx(cv0.caption)
+    ? (cv0.link ? `<a href="${esc(cv0.link)}">${esc(tx(cv0.caption))}</a>` : esc(tx(cv0.caption)))
+    : "";
   $("#site-name").textContent = SITE.name;
   $("#site-place").textContent = tx(SITE.place);
   $("#bio-text").innerHTML = paras(SITE.bio[lang] || SITE.bio.en);
@@ -236,7 +255,8 @@ function renderArchive() {
   renderFilter($("#archive-filter"), $("#archive-sub"), ARCHIVE_TYPES, state.archiveFilter, f => {
     state.archiveFilter = f; state.openArchive = null; renderArchive(); goTo("archive");
   }, countBy(list, "type"));
-  const visible = list.filter(a => state.archiveFilter === "all" || a.type === state.archiveFilter);
+  const visible = list.filter(a => state.archiveFilter === "all" || a.type === state.archiveFilter)
+    .map((a, n) => [a, n]).sort((x, y) => (parseInt(y[0].year) || 0) - (parseInt(x[0].year) || 0) || x[1] - y[1]).map(x => x[0]);
   $("#archive-list").innerHTML = visible.length ? visible.map((a, i) => {
     const open = state.openArchive === i;
     return `
@@ -284,6 +304,14 @@ function openSection(name) {
 }
 
 function showPanel(name) {
+  const about = $(".about");
+  const cover = name === "cover" && ((SITE.cover || {}).video || (SITE.cover || {}).image);
+  about.classList.toggle("reading", !cover);
+  $("#about-cover").hidden = !cover;
+  $(".about-scroll").hidden = !!cover;
+  const vid = $("#cover-video");
+  if (vid) { try { cover ? vid.play() : vid.pause(); } catch (e) {} }
+  if (cover) name = "bio";
   $$(".about-panel").forEach(p => (p.hidden = p.dataset.panel !== name));
   $$(".about .item-sub a").forEach(a => a.classList.toggle("current", a.getAttribute("href") === "#" + name));
   const sc = $(".about-scroll"); if (sc) sc.scrollTop = 0;
@@ -303,11 +331,11 @@ function route() {
   }
   if (["bio", "cv", "contact", "about"].includes(h)) {
     openSection("about");
-    showPanel(h === "about" ? "bio" : h);
+    showPanel(h === "about" ? "cover" : h);
   } else if (h === "projects" || h === "archive") {
     openSection(h);
   } else {
-    openSection("about"); showPanel("bio");
+    openSection("about"); showPanel("cover");
   }
 }
 
@@ -317,7 +345,7 @@ $$(".item-title").forEach(b => b.addEventListener("click", () => {
   // al hacer clic en la barra abierta, se cierra y se abre About (como portada)
   if (item.classList.contains("active") && name !== "about") return goTo("about");
   if (name === "projects") state.openProject = null;
-  goTo(name === "about" ? "bio" : name);
+  goTo(name);
 }));
 
 window.addEventListener("hashchange", route);

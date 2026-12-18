@@ -187,21 +187,18 @@ img { display: block; max-width: 100%; height: auto; }
   position: absolute;
   inset: 0;
   overflow: hidden;
-  background: #222 url("../aboutimages/about-poster.webp") center / cover;
+  background: #000;
+  transition: background-color 0.4s ease;
 }
-.about-video-wrapper::after {
+/* Bio / CV / Contact: imagen fija oscurecida para leer mejor */
+.about.reading .about-video-wrapper {
+  background: #000 url("../aboutimages/reading-bg.webp") center / cover;
+}
+.about.reading .about-video-wrapper::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0,0,0,0.3);
-}
-.about-video-wrapper video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  pointer-events: none;
+  background: rgba(0,0,0,0.55);
 }
 
 .about-scroll {
@@ -465,7 +462,6 @@ img { display: block; max-width: 100%; height: auto; }
   .lang-switch { right: 8px; font-size: 0.85rem; }
   .about-title { font-size: 1.45rem; }
 
-  .about-video-wrapper video { display: none; }   /* en móvil solo la imagen fija */
   .about-content { padding: 40px 22px 60px; font-size: 1rem; }
   .contact-items { font-size: 1.05rem; }
 
@@ -493,3 +489,106 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* espacio extra para que el proyecto abierto pueda quedar arriba */
 #projects-list.has-open { padding-bottom: 70vh; }
+
+/* =========================================================
+   PORTADA (About): diagrama sobre el video en movimiento
+   ========================================================= */
+.about-cover {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 24px 70px;
+}
+.about-cover[hidden] { display: none; }
+.about-cover video {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #000;
+  transform: scale(1.25);
+  animation: cover-in 1.6s ease both;
+}
+.about-cover video[hidden], .about-cover img[hidden] { display: none; }
+.about-cover img {
+  max-width: min(92%, 820px);
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  animation: cover-in 1.6s ease both;
+}
+@keyframes cover-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .about-cover img { animation: none; } }
+
+.cover-caption {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: #fff;
+  font-size: 0.85rem;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.5);
+}
+.cover-caption p { margin: 0; }
+.cover-name { font-weight: 600; }
+.cover-name span { font-weight: 400; opacity: 0.75; margin-left: 0.4rem; }
+.cover-note a { color: #fff; text-decoration: none; opacity: 0.8; }
+.cover-note a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
+
+
+@media (max-width: 700px) {
+  .about-cover { padding: 20px 16px 84px; }
+  .about-cover img { max-width: 100%; }
+  .cover-caption { flex-direction: column; gap: 0.3rem; }
+}
+
+/* diagrama encima del video de portada */
+.cover-overlay {
+  position: absolute;
+  left: 50%;
+  top: calc(50% - 26px);
+  transform: translate(-50%, -50%);
+  max-width: 92% !important;
+  max-height: calc(100% - 90px) !important;
+  width: auto;
+  height: auto;
+  pointer-events: none;
+}
+.cover-overlay[hidden] { display: none; }
+
+@media (max-width: 700px) {
+  .about-cover video { width: 100%; height: auto; transform: scale(1.15); }
+  .cover-overlay { max-width: 96% !important; top: calc(50% - 40px); }
+}
+
+/* portada con video a pantalla completa (fill: true) */
+.about-cover.fill video {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none;
+  object-fit: cover;
+  transform: none !important;
+}
+.about-cover.fill::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, var(--cover-dim, 0.45));
+  z-index: 1;
+  pointer-events: none;
+}
+.about-cover.fill .cover-overlay,
+.about-cover.fill .cover-caption { z-index: 2; }
