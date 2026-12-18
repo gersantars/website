@@ -2,7 +2,7 @@
    CONTENIDO DE LA WEB  ·  SITE CONTENT
    ---------------------------------------------------------
    Este es el ÚNICO archivo que necesitas editar para cambiar
-   textos, proyectos, CV, archivo y noticias.
+   textos, proyectos, CV, archivo y palabras clave.
 
    Cada texto tiene dos versiones:  { en: "...", es: "..." }
    Si dejas un campo vacío ("") o lo borras, simplemente
@@ -14,12 +14,10 @@
 const SITE = {
 
   name: "Geraldine Santillana Armas",
-  place: { en: "(Lima, 1998)", es: "(Lima, 1998)" },
+  place: { en: "(Lima, 1998) — Based in the Netherlands", es: "(Lima, 1998) — Basada en Países Bajos" },
 
   /* ---------------------------------------------------------
-     NEWS · línea que corre arriba de la página
-     Borra o añade elementos. Si la lista está vacía, la línea
-     desaparece.
+     PALABRAS CLAVE · línea que corre arriba de la página
      --------------------------------------------------------- */
   news: [
     { en: "research-based practice",  es: "práctica basada en investigación" },
@@ -33,93 +31,132 @@ const SITE = {
   ],
 
   /* ---------------------------------------------------------
-     ABOUT · BIO
-     bio = texto corto en tercera persona
-     statement = texto de artista en primera persona
+     ABOUT · BIO (tercera persona) y STATEMENT (primera persona)
      --------------------------------------------------------- */
   bio: {
     en: [
-      "Peruvian artist and researcher working with research-based artistic practices, art and science methodologies, and non-human narratives. She holds an MFA in Ecology Futures from AKV|St. Joost (NL) and received the EKP Excellence in Research Award 2026. She has worked as a research assistant, co-directed a self-managed cultural space, and has been part of research and cultural production teams in Peru."
+      "Geraldine Santillana Armas (Lima, 1998) is a visual artist and researcher with experience in research, cultural management and interdisciplinary artistic practices. She holds a Bachelor of Fine Arts, Major in Painting, from the Pontifical Catholic University of Peru (PUCP) and an MA in Ecology Futures from AKV|St. Joost (NL), where she was awarded the EKP Excellence in Research Award 2026. Her work focuses on research-based artistic practices, art and science methodologies, non-human narratives and their possibilities. She has worked as a research assistant, co-directed a self-managed cultural space, and has been part of research and cultural production teams in Peru and the Netherlands."
     ],
     es: [
-      "Artista e investigadora peruana que trabaja con prácticas artísticas basadas en la investigación, metodologías de arte y ciencia, y narrativas no humanas. Tiene un MFA en Ecology Futures por AKV|St. Joost (Países Bajos) y recibió el EKP Excellence in Research Award 2026. Ha trabajado como asistente de investigación, codirigió un espacio cultural autogestionado y ha formado parte de equipos de investigación y producción cultural en el Perú."
+      "Geraldine Santillana Armas (Lima, 1998) es artista visual e investigadora con experiencia en investigación, gestión cultural y prácticas artísticas interdisciplinarias. Es Bachiller en Arte con mención en Pintura por la Pontificia Universidad Católica del Perú (PUCP) y tiene un MA en Ecology Futures por AKV|St. Joost (Países Bajos), donde recibió el EKP Excellence in Research Award 2026. Su trabajo se centra en prácticas artísticas basadas en la investigación, metodologías de arte y ciencia, y narrativas no humanas y sus posibilidades. Ha trabajado como asistente de investigación, codirigió un espacio cultural autogestionado y ha formado parte de equipos de investigación y producción cultural en el Perú y los Países Bajos."
     ]
   },
 
   statement: {
     en: [
-      "I approach technology and non-living entities, materials often perceived as inert, as political beings that pass through our bodies and shape shared realities. My work focuses on recognizing these often invisible beings as vessels of time and materialities, unfolding their own stories where technology leaves traces and subtle forms of power. They carry histories of extraction, violence, and desire, and working with them requires embracing exposure, contagion and uncertainty as part of the process.",
-      "My practice grows from a scientific curiosity through hybrid methodologies such as DIY methods and material experimentation. Through projects rooted in specific territories and/or beings, fiction becomes a tool to imagine possibilities, premonitions, and forms of empathy across species and systems. Perhaps by paying attention to matter, we can find ways to rematerialize and move through the porous boundaries that once separated us."
+      "I approach technology and non-living entities, materials often perceived as inert, as political beings that pass through our bodies and shape shared realities. My work focuses on recognizing these often invisible beings as vessels of time and materialities, unfolding their own stories where technology leaves traces, residues and subtle forms of power. They carry stories of extraction, violence and desire, and working with them requires embracing exposure, contagion and uncertainty as part of the process.",
+      "My practice grows from scientific curiosity, DIY methods and material experiments. I treat technologies often seen as inert as living, entangled bodies that leak, reproduce and age with us. Fiction is the tool I use to imagine other ways these entanglements could go: other reproductive temporalities and forms of care between species and machines. Perhaps by paying attention to matter, we can find ways to rematerialize and move through the porous boundaries that once separated us."
     ],
     es: [
-      "Me acerco a la tecnología y a las entidades no vivas, materiales que suelen percibirse como inertes, como seres políticos que atraviesan nuestros cuerpos y dan forma a realidades compartidas. Mi trabajo busca reconocer a estos seres, muchas veces invisibles, como contenedores de tiempo y materialidades, desplegando sus propias historias allí donde la tecnología deja huellas y formas sutiles de poder. Cargan historias de extracción, violencia y deseo, y trabajar con ellos exige asumir la exposición, el contagio y la incertidumbre como parte del proceso.",
-      "Mi práctica nace de una curiosidad científica y se desarrolla a través de metodologías híbridas como el DIY y la experimentación con materiales. En proyectos arraigados en territorios y/o seres específicos, la ficción se vuelve una herramienta para imaginar posibilidades, premoniciones y formas de empatía entre especies y sistemas. Quizás, prestando atención a la materia, podamos encontrar maneras de rematerializarnos y movernos a través de los límites porosos que alguna vez nos separaron."
+      "Me acerco a la tecnología y a las entidades no vivas, materiales que suelen percibirse como inertes, como seres políticos que atraviesan nuestros cuerpos y dan forma a realidades compartidas. Mi trabajo busca reconocer a estos seres, muchas veces invisibles, como contenedores de tiempo y materialidades, desplegando sus propias historias allí donde la tecnología deja huellas, residuos y formas sutiles de poder. Cargan historias de extracción, violencia y deseo, y trabajar con ellos exige asumir la exposición, el contagio y la incertidumbre como parte del proceso.",
+      "Mi práctica nace de la curiosidad científica, los métodos DIY y la experimentación con materiales. Trato a las tecnologías que suelen verse como inertes como cuerpos vivos y enredados que filtran, se reproducen y envejecen con nosotros. La ficción es la herramienta que uso para imaginar otros rumbos posibles para estos enredos: otras temporalidades reproductivas y otras formas de cuidado entre especies y máquinas. Quizás, prestando atención a la materia, podamos encontrar maneras de rematerializarnos y movernos a través de los límites porosos que alguna vez nos separaron."
     ]
   },
 
   /* ---------------------------------------------------------
      ABOUT · CV
-     Cada sección tiene un título y una lista de entradas.
-     Completa las secciones marcadas con "COMPLETAR".
-     Si una sección no tiene entradas, no se muestra.
      --------------------------------------------------------- */
   cv: [
     {
       title: { en: "Education", es: "Formación" },
       items: [
-        { year: "2026", en: "MFA Ecology Futures, AKV|St. Joost School of Art & Design (Avans), 's-Hertogenbosch, NL", es: "MFA Ecology Futures, AKV|St. Joost School of Art & Design (Avans), 's-Hertogenbosch, Países Bajos" }
-        // COMPLETAR: pregrado / bachillerato, por ejemplo:
-        // { year: "20XX", en: "BA ..., University, Lima, PE", es: "Bachiller en ..., Universidad, Lima, Perú" }
+        { year: "2024–2026", en: "MA Ecology Futures, AKV|St. Joost School of Art and Design / Avans University of Applied Sciences. Den Bosch (NL)", es: "MA Ecology Futures, AKV|St. Joost School of Art and Design / Avans University of Applied Sciences. Den Bosch (NL)" },
+        { year: "2016–2021", en: "Bachelor of Fine Arts (BFA), Major in Painting. Art and Design Faculty, Pontificia Universidad Católica del Perú (PUCP). Lima (PE)", es: "Bachiller en Arte, especialidad de Pintura. Facultad de Arte y Diseño, Pontificia Universidad Católica del Perú (PUCP). Lima (PE)" }
       ]
     },
     {
-      title: { en: "Exhibitions", es: "Exposiciones" },
+      title: { en: "Group Exhibitions & Curation", es: "Exposiciones colectivas y curaduría" },
       items: [
-        { year: "2027", en: "Group exhibition, SIGN projectspace, Groningen, NL (upcoming)", es: "Exposición colectiva, SIGN projectspace, Groningen, Países Bajos (próximamente)" },
-        { year: "2026", en: "St. Joost School of Art & Design Graduation Show, NL", es: "Graduation Show, St. Joost School of Art & Design, Países Bajos" }
-        // COMPLETAR: otras exposiciones
+        { year: "2027", en: "Group exhibition at SIGN projectspace. Groningen (NL) — upcoming", es: "Exposición colectiva en SIGN projectspace. Groningen (NL) — próximamente" },
+        { year: "2026", en: "“Modelo especulativo de plantas fósiles” in Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios. Lima (PE)", es: "“Modelo especulativo de plantas fósiles” en Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios. Lima (PE)" },
+        { year: "2026", en: "“Interspecies Reproductive Technologies” in St. Joost Graduation Show. Breda (NL)", es: "“Interspecies Reproductive Technologies” en St. Joost Graduation Show. Breda (NL)" },
+        { year: "2026", en: "“Dear Fish and the estrogens we used to hold” in I is Another. Den Bosch (NL)", es: "“Dear Fish and the estrogens we used to hold” en I is Another. Den Bosch (NL)" },
+        { year: "2026", en: "“Anatomy of Memory” in Speculative Kitchens, Galerija Novo. Pula (HR)", es: "“Anatomy of Memory” en Speculative Kitchens, Galerija Novo. Pula (HR)" },
+        { year: "2025", en: "“Open Disc Wormhole” in 6th International Biennial of Andorra: L’AndArt25. Andorra", es: "“Open Disc Wormhole” en la 6ta Bienal Internacional de Andorra: L’AndArt25. Andorra" },
+        { year: "2024", en: "Curation of the group exhibition De[color]ar, Centro Cultural Micelia. Lima (PE)", es: "Curaduría de la exposición colectiva De[color]ar, Centro Cultural Micelia. Lima (PE)" },
+        { year: "2024", en: "“Objetos Tecnofuturos” in Alarakoso Flow, Steez House. Lima (PE)", es: "“Objetos Tecnofuturos” en Alarakoso Flow, Steez House. Lima (PE)" },
+        { year: "2023", en: "Curation of the group exhibition Habitar, Centro Cultural Micelia. Lima (PE)", es: "Curaduría de la exposición colectiva Habitar, Centro Cultural Micelia. Lima (PE)" },
+        { year: "2023", en: "“Aleaciones vivas” in Tres Canteras Jóvenes Valores, Galería Forum. Lima (PE)", es: "“Aleaciones vivas” en Tres Canteras Jóvenes Valores, Galería Forum. Lima (PE)" },
+        { year: "2022", en: "“Objetos Tecnofuturos” in Exposición de egresados, Centro Cultural PUCP. Lima (PE)", es: "“Objetos Tecnofuturos” en Exposición de egresados, Centro Cultural PUCP. Lima (PE)" },
+        { year: "2022", en: "“Orquidarium” in (No) me importa: Desborde emocional, Reckless Galería. Lima (PE)", es: "“Orquidarium” en (No) me importa: Desborde emocional, Reckless Galería. Lima (PE)" },
+        { year: "2022", en: "“Ecosistemas minerales” in TRAKL/ACERO, Trakl. Lima (PE)", es: "“Ecosistemas minerales” en TRAKL/ACERO, Trakl. Lima (PE)" }
       ]
     },
     {
-      title: { en: "Awards & Grants", es: "Premios y becas" },
+      title: { en: "Residencies & Prizes", es: "Residencias y premios" },
       items: [
-        { year: "2026", en: "EKP Excellence in Research Award, AKV|St. Joost, NL", es: "EKP Excellence in Research Award, AKV|St. Joost, Países Bajos" }
+        { year: "2026", en: "Summer School Stuttgart Inner City. Stuttgart (DE)", es: "Summer School Stuttgart Inner City. Stuttgart (DE)" },
+        { year: "2026", en: "EKP Excellence in Research Award, St. Joost School of Art and Design. Den Bosch (NL)", es: "EKP Excellence in Research Award, St. Joost School of Art and Design. Den Bosch (NL)" },
+        { year: "2026", en: "Speculative Kitchens Workshop Residency, Metamedij. Pula (HR)", es: "Residencia Speculative Kitchens Workshop, Metamedij. Pula (HR)" },
+        { year: "2025", en: "Rethinking the Artist Economy Residency, De Kleine Aarde. Boxtel (NL)", es: "Residencia Rethinking the Artist Economy, De Kleine Aarde. Boxtel (NL)" },
+        { year: "2024", en: "Beca Cobertizo, Cobertizo Art Residency. Jilotepec, Estado de México (MX)", es: "Beca Cobertizo, Residencia de Arte Cobertizo. Jilotepec, Estado de México (MX)" },
+        { year: "2021", en: "Grant for Bachelor thesis, Fondo Extraordinario de Apoyo a la Investigación para Estudiantes (FEAPE), Painting, Faculty of Art and Design, PUCP. Lima (PE)", es: "Subvención para tesis de bachillerato, Fondo Extraordinario de Apoyo a la Investigación para Estudiantes (FEAPE), especialidad de Pintura, Facultad de Arte y Diseño, PUCP. Lima (PE)" },
+        { year: "2021", en: "Second Critics Award, Major in Painting, PUCP. Lima (PE)", es: "Segundo Premio de la Crítica, especialidad de Pintura, PUCP. Lima (PE)" },
+        { year: "2019", en: "Adolfo Winternitz Prize for academic excellence, Major in Painting, PUCP. Lima (PE)", es: "Premio Adolfo Winternitz a la excelencia académica, especialidad de Pintura, PUCP. Lima (PE)" }
       ]
     },
     {
-      title: { en: "Residencies", es: "Residencias" },
+      title: { en: "Research & Publications", es: "Investigación y publicaciones" },
       items: [
-        // COMPLETAR
+        { year: "2025", en: "Essay “Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica”, with Diego Orihuela. Textos Arte, Vol. 10 (peer-reviewed), Faculty of Art and Design, PUCP. Lima (PE). ISSN 2305-9613", es: "Ensayo “Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica”, con Diego Orihuela. Textos Arte, Vol. 10 (revista arbitrada), Facultad de Arte y Diseño, PUCP. Lima (PE). ISSN 2305-9613" },
+        { year: "2024", en: "Essay “Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles” in Constelaciones: Interdisciplinary Congress of Art, Science and Technology, UTEC Press. Lima (PE). ISBN 978-612-48515-7-5", es: "Ensayo “Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles” en Constelaciones: Congreso Interdisciplinario de Arte, Ciencia y Tecnología, UTEC Press. Lima (PE). ISBN 978-612-48515-7-5" },
+        { year: "2023", en: "Essay “Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico” in 3 Laboratorio de Proyectos de Arte y Diseño. Lima (PE). ISBN 978-612-47401-8-3", es: "Ensayo “Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico” en 3 Laboratorio de Proyectos de Arte y Diseño. Lima (PE). ISBN 978-612-47401-8-3" },
+        { year: "2022", en: "Bachelor thesis “Objetos Tecnofuturos: Materia, producción y tiempos fósiles”, PUCP. Lima (PE)", es: "Tesis de bachillerato “Objetos Tecnofuturos: Materia, producción y tiempos fósiles”, PUCP. Lima (PE)" }
       ]
     },
     {
-      title: { en: "Research & Cultural Management", es: "Investigación y gestión cultural" },
+      title: { en: "Conferences & Seminars", es: "Conferencias y seminarios" },
       items: [
-        // COMPLETAR: asistencia de investigación, espacio cultural autogestionado, etc.
+        { year: "2024", en: "Speaker at (PARÉNTESIS) Encuentros de la carrera de Pintura, on cultural management in the arts, PUCP. Lima (PE)", es: "Ponente en (PARÉNTESIS) Encuentros de la carrera de Pintura, sobre gestión cultural en las artes, PUCP. Lima (PE)" },
+        { year: "2024", en: "Speaker as research assistant for “Contemporáneas Perú” in Flor que Ladra, International Women’s Day, Alianza Francesa. Lima (PE)", es: "Ponente como asistente de investigación de “Contemporáneas Perú” en Flor que Ladra, Día Internacional de la Mujer, Alianza Francesa. Lima (PE)" },
+        { year: "2023", en: "Speaker as research assistant for “Contemporáneas Perú”, Museo de Arte Contemporáneo (MAC). Lima (PE)", es: "Ponente como asistente de investigación de “Contemporáneas Perú”, Museo de Arte Contemporáneo (MAC). Lima (PE)" },
+        { year: "2022", en: "Speaker at Constelaciones: Interdisciplinary Congress of Art, Science and Technology (UTEC, MAC, Faculty of Philosophy PUCP). Lima (PE)", es: "Ponente en Constelaciones: Congreso Interdisciplinario de Arte, Ciencia y Tecnología (UTEC, MAC, Facultad de Filosofía PUCP). Lima (PE)" },
+        { year: "2022", en: "Speaker at 3º Laboratorio de Proyectos de Arte y Diseño, Faculty of Art and Design, PUCP. Lima (PE)", es: "Ponente en el 3º Laboratorio de Proyectos de Arte y Diseño, Facultad de Arte y Diseño, PUCP. Lima (PE)" },
+        { year: "2021", en: "Speaker at Semana de la Investigación, Faculty of Art and Design, PUCP. Lima (PE)", es: "Ponente en la Semana de la Investigación, Facultad de Arte y Diseño, PUCP. Lima (PE)" },
+        { year: "2019", en: "Invited participant in the international workshop Latitud Sur (PUCP and Universidad Diego Portales, Chile)", es: "Participante invitada en el taller internacional Latitud Sur (PUCP y Universidad Diego Portales, Chile)" }
+      ]
+    },
+    {
+      title: { en: "Work Experience", es: "Experiencia laboral" },
+      items: [
+        { year: "2025–2026", en: "Guest Tutor, BA Minor Art of Living Together, St. Joost School of Art and Design. Breda (NL)", es: "Tutora invitada, BA Minor Art of Living Together, St. Joost School of Art and Design. Breda (NL)" },
+        { year: "2025", en: "Volunteer, FIBER Festival. Amsterdam (NL)", es: "Voluntaria, FIBER Festival. Ámsterdam (NL)" },
+        { year: "2023–2024", en: "Co-founder, cultural manager and curator, Micelia Espacio. Lima (PE)", es: "Cofundadora, gestora cultural y curadora, Micelia Espacio. Lima (PE)" },
+        { year: "2022–2023", en: "Research assistant, Contemporáneas Perú. Lima (PE)", es: "Asistente de investigación, Contemporáneas Perú. Lima (PE)" }
+      ]
+    },
+    {
+      title: { en: "Certifications & Training", es: "Certificaciones y formación complementaria" },
+      items: [
+        { year: "2025", en: "Cultural Management, Museo de Arte de Lima (MALI). Lima (PE)", es: "Gestión Cultural, Museo de Arte de Lima (MALI). Lima (PE)" },
+        { year: "2024", en: "SMEs Management, Universidad del Pacífico. Lima (PE)", es: "Gestión de MYPES, Universidad del Pacífico. Lima (PE)" },
+        { year: "2021", en: "Digital Systems Applications in Electronic Arts, PUCP. Lima (PE)", es: "Aplicaciones de Sistemas Digitales en Artes Electrónicas, PUCP. Lima (PE)" }
       ]
     }
   ],
 
-  // Si quieres que se pueda descargar tu CV en PDF, sube el archivo
-  // (por ejemplo a la carpeta "files/") y pon la ruta aquí:
-  cvPdf: "",            // ejemplo: "files/CV-Geraldine-Santillana-Armas.pdf"
+  // Para un botón "Descargar CV": sube el PDF (por ejemplo a "files/") y pon la ruta aquí
+  cvPdf: "",
 
   /* ---------------------------------------------------------
      ABOUT · CONTACT
      --------------------------------------------------------- */
   contact: {
-    email: "",          // COMPLETAR, ejemplo: "nombre@gmail.com"
-    instagram: "",      // COMPLETAR, solo el usuario, sin @
-    other: []           // opcional: [{ label: "Vimeo", url: "https://vimeo.com/..." }]
+    location: { en: "", es: "" },   // opcional, ej. { en: "Tilburg (NL)", es: "Tilburg (NL)" }
+    email: "gersantars@gmail.com",
+    instagram: "graldnt",
+    other: [
+      { label: "Vimeo", url: "https://vimeo.com/gersant" }
+    ]
   },
 
   /* ---------------------------------------------------------
      PROJECTS
      category: "individual", "collective" o "mediation"
-     id: palabra corta sin espacios (se usa en el enlace)
      images: la primera es la que aparece en la tabla
-     long: texto largo de "See more" (si está vacío, se usa el corto)
-     credits: ficha técnica; deja "" lo que no aplique
+     long: texto largo de "See more" (párrafos separados con \n\n)
+     videos: enlaces de Vimeo o YouTube (se muestran como reproductor)
+     links: otros enlaces
      --------------------------------------------------------- */
   projects: [
     {
@@ -129,19 +166,186 @@ const SITE = {
       title: { en: "Interspecies Reproductive Technologies: Pill and Fish", es: "Interspecies Reproductive Technologies: Pill and Fish" },
       keywords: { en: "Estradiol // Zebrafish // Reproduction", es: "Estradiol // Pez cebra // Reproducción" },
       short: {
-        en: "An artistic research project that takes the birth control pill as a technology connecting my body with zebrafish through estradiol. Contraceptive residues in water can alter the reproductive development of fish, opening questions about toxicity, bodies, identity and how scientific and medical infrastructures shape reproductive time across species.",
-        es: "Un proyecto de investigación artística que toma la píldora anticonceptiva como una tecnología que conecta mi cuerpo con el pez cebra a través del estradiol. Los residuos de anticonceptivos en el agua pueden alterar el desarrollo reproductivo de los peces, abriendo preguntas sobre toxicidad, cuerpos, identidad y sobre cómo las infraestructuras científicas y médicas moldean el tiempo reproductivo entre especies."
+        en: "The project takes birth control pills as its object of study, approaching them as a technological device that connects two bodies through estradiol: my body and the zebrafish.",
+        es: "El proyecto toma la píldora anticonceptiva como objeto de estudio y la aborda como un dispositivo tecnológico que conecta dos cuerpos a través del estradiol: mi cuerpo y el pez cebra."
       },
-      long: { en: "", es: "" },
+      long: {
+        en: "The project takes birth control pills as its object of study, approaching them as a technological device that connects two bodies through estradiol: my body and the zebrafish. It engages with the case of zebrafish exposed to hormonal residues from birth control pills that are excreted in urine and circulate through aquatic systems. Ethinylestradiol in particular has been associated with alterations in fish reproductive development, and has already led to the formation of eggs within their testes.\n\nThis encounter is the point of departure for investigating how the scientific and medical infrastructures that sustain hormonal contraception have produced a fixed reproductive temporality in which different species become entangled, but also an escape route to imagine other ways of reproduction.\n\nThe installation is composed of a video, two side tables, a speculative birth control pill dispenser, speculative gonads, a medical leaflet and a chair.",
+        es: "El proyecto toma la píldora anticonceptiva como objeto de estudio y la aborda como un dispositivo tecnológico que conecta dos cuerpos a través del estradiol: mi cuerpo y el pez cebra. Parte del caso de los peces cebra expuestos a residuos hormonales de anticonceptivos que se excretan en la orina y circulan por los sistemas acuáticos. En particular, el etinilestradiol se ha asociado con alteraciones en el desarrollo reproductivo de los peces, y ya ha llevado a la formación de óvulos dentro de sus testículos.\n\nEste encuentro es el punto de partida para investigar cómo las infraestructuras científicas y médicas que sostienen la anticoncepción hormonal han producido una temporalidad reproductiva fija en la que distintas especies se enredan, pero también una vía de escape para imaginar otras formas de reproducción.\n\nLa instalación está compuesta por un video, dos mesas auxiliares, un dispensador especulativo de píldoras anticonceptivas, gónadas especulativas, un prospecto médico y una silla."
+      },
       credits: {
-        medium:   { en: "Video installation and thesis", es: "Videoinstalación y tesis" },
-        place:    { en: "Graduation Show, St. Joost School of Art & Design", es: "Graduation Show, St. Joost School of Art & Design" },
-        team:     { en: "", es: "" },
-        note:     { en: "EKP Excellence in Research Award 2026", es: "EKP Excellence in Research Award 2026" }
+        medium:    { en: "Installation. Latex, glass, ceramics, steel, video", es: "Instalación. Látex, vidrio, cerámica, acero, video" },
+        exhibited: { en: "St. Joost Graduation Show, Breda (NL), 2026", es: "St. Joost Graduation Show, Breda (NL), 2026" },
+        note:      { en: "EKP Excellence in Research Award 2026. Video voiceover by Kristina Suryani", es: "EKP Excellence in Research Award 2026. Voz en off del video: Kristina Suryani" },
+        photo:     { en: "Yixi Tian", es: "Yixi Tian" }
       },
+      videos: [
+        { url: "https://vimeo.com/1251772347", title: { en: "Introducing bodies (2026). Video", es: "Introducing bodies (2026). Video" } }
+      ],
+      links: [],
       images: [
-        // COMPLETAR: sube fotos a projectsimages/ y añádelas aquí, por ejemplo:
-        // { src: "projectsimages/pillandfish1.webp", alt: { en: "...", es: "..." } }
+        { src: "projectsimages/pillandfish1.webp", alt: { en: "Installation view with video, side tables and metal chair", es: "Vista de la instalación con video, mesas auxiliares y silla metálica" } },
+        { src: "projectsimages/pillandfish2.webp", alt: { en: "Installation view", es: "Vista de la instalación" } },
+        { src: "projectsimages/pillandfish3.webp", alt: { en: "Speculative gonads in latex on a steel tray", es: "Gónadas especulativas de látex sobre bandeja de acero" }, caption: { en: "Hand-engraved kidney dishes and speculative gonads. Latex, glass, ceramics, steel", es: "Riñoneras grabadas a mano y gónadas especulativas. Látex, vidrio, cerámica, acero" } },
+        { src: "projectsimages/pillandfish4.webp", alt: { en: "Hand-engraved kidney dish with a fish", es: "Riñonera grabada a mano con un pez" } },
+        { src: "projectsimages/pillandfish5.webp", alt: { en: "Speculative birth control pill dispenser", es: "Dispensador especulativo de píldoras anticonceptivas" }, caption: { en: "Hand-engraved kidney dish, speculative pill dispenser and thesis as a pill leaflet", es: "Riñonera grabada a mano, dispensador especulativo y la tesis como prospecto de la píldora" } },
+        { src: "projectsimages/pillandfish6.webp", alt: { en: "Metal chair based on gynecological chairs", es: "Silla metálica basada en sillas ginecológicas" }, caption: { en: "Metal chair based on gynecological chairs", es: "Silla metálica basada en sillas ginecológicas" } },
+        { src: "projectsimages/pillandfish7.webp", alt: { en: "Still from the video Introducing bodies", es: "Fotograma del video Introducing bodies" }, caption: { en: "Still from Introducing bodies (2026)", es: "Fotograma de Introducing bodies (2026)" } }
+      ]
+    },
+    {
+      id: "open-disc-wormhole",
+      year: "2025",
+      category: "collective",
+      title: { en: "Open Disc Wormhole", es: "Open Disc Wormhole" },
+      keywords: { en: "Slime mold // Obsolescence // Performance", es: "Moho mucilaginoso // Obsolescencia // Performance" },
+      short: {
+        en: "A video that interweaves two performance processes recorded in Peru and the Netherlands: the ritual disassembly of a laptop and a slime mold colonizing a motherboard.",
+        es: "Un video que entrelaza dos procesos performativos registrados en el Perú y los Países Bajos: el desmontaje ritual de una laptop y un moho mucilaginoso colonizando una placa madre."
+      },
+      long: {
+        en: "Open Disc Wormhole interweaves two performance processes recorded in Peru and the Netherlands. One channel shows the ritual disassembly of a laptop in parallel with the advance of a slime mold colonizing a motherboard, challenging what we have normalized over these 25 years of intimate coexistence with technology.",
+        es: "Open Disc Wormhole entrelaza dos procesos performativos registrados en el Perú y los Países Bajos. Un canal muestra el desmontaje ritual de una laptop en paralelo con el avance de un moho mucilaginoso que coloniza una placa madre, cuestionando lo que hemos normalizado en estos 25 años de convivencia íntima con la tecnología."
+      },
+      credits: {
+        medium:    { en: "Video, 8’12’’", es: "Video, 8’12’’" },
+        team:      { en: "Geraldine Santillana Armas and Diego Orihuela (Softcore Hardware)", es: "Geraldine Santillana Armas y Diego Orihuela (Softcore Hardware)" },
+        exhibited: { en: "6th International Biennial of Andorra: L’AndArt25, 2025", es: "6ta Bienal Internacional de Andorra: L’AndArt25, 2025" }
+      },
+      videos: [
+        { url: "https://www.youtube.com/watch?v=CLp-N1f2rlk", title: { en: "Open Disc Wormhole (2025)", es: "Open Disc Wormhole (2025)" } }
+      ],
+      links: [],
+      images: [
+        { src: "projectsimages/opendisc1.webp", alt: { en: "Still from Open Disc Wormhole", es: "Fotograma de Open Disc Wormhole" } },
+        { src: "projectsimages/opendisc2.webp", alt: { en: "Still from Open Disc Wormhole", es: "Fotograma de Open Disc Wormhole" } },
+        { src: "projectsimages/opendisc3.webp", alt: { en: "Still from Open Disc Wormhole", es: "Fotograma de Open Disc Wormhole" } },
+        { src: "projectsimages/opendisc4.webp", alt: { en: "Still from Open Disc Wormhole", es: "Fotograma de Open Disc Wormhole" } }
+      ]
+    },
+    {
+      id: "speculative-greenhouse",
+      year: "2024",
+      category: "individual",
+      title: { en: "Model of a speculative greenhouse for fossil plants", es: "Modelo especulativo de un invernadero para plantas fósiles" },
+      keywords: { en: "Glass // Lomas // Extinction", es: "Vidrio // Lomas // Extinción" },
+      short: {
+        en: "Model of a speculative greenhouse for fossilized species, bringing together eight glass engravings of plant species from the Lomas de Carabayllo in Lima, Peru.",
+        es: "Maqueta de un invernadero especulativo para especies fosilizadas, que reúne ocho grabados en vidrio de especies vegetales de las Lomas de Carabayllo en Lima, Perú."
+      },
+      long: {
+        en: "Model of a speculative greenhouse for fossilized species. The piece brings together eight glass engravings of plant species that inhabit the Lomas de Carabayllo in Lima, Peru. Each of them appears on the walls of the model as the only remnant of species that could disappear from their territory at any time.",
+        es: "Maqueta de un invernadero especulativo para especies fosilizadas. La pieza reúne ocho grabados en vidrio de especies vegetales que habitan las Lomas de Carabayllo en Lima, Perú. Cada una aparece en las paredes de la maqueta como el único vestigio de especies que podrían desaparecer de su territorio en cualquier momento."
+      },
+      credits: {
+        medium:    { en: "Installation. Hand-engraved glass", es: "Instalación. Vidrio grabado a mano" },
+        place:     { en: "Beca Cobertizo, Cobertizo Art Residency, Jilotepec (MX)", es: "Beca Cobertizo, Residencia de Arte Cobertizo, Jilotepec (MX)" },
+        exhibited: { en: "Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios, Lima (PE), 2026", es: "Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios, Lima (PE), 2026" }
+      },
+      videos: [],
+      links: [],
+      images: [
+        { src: "projectsimages/greenhouse1.webp", alt: { en: "Glass greenhouse model among plants", es: "Maqueta de invernadero de vidrio entre plantas" } },
+        { src: "projectsimages/greenhouse2.webp", alt: { en: "Installation view at Cobertizo residency", es: "Vista de la instalación en la residencia Cobertizo" } },
+        { src: "projectsimages/greenhouse3.webp", alt: { en: "Glass greenhouse model", es: "Maqueta de invernadero de vidrio" } },
+        { src: "projectsimages/greenhouse4.webp", alt: { en: "Drawing of a landscape", es: "Dibujo de un paisaje" }, caption: { en: "Untitled (2024). Beca Cobertizo, Jilotepec (MX)", es: "Sin título (2024). Beca Cobertizo, Jilotepec (MX)" } },
+        { src: "projectsimages/greenhouse5.webp", alt: { en: "Drawing", es: "Dibujo" }, caption: { en: "Untitled (2024). Beca Cobertizo, Jilotepec (MX)", es: "Sin título (2024). Beca Cobertizo, Jilotepec (MX)" } }
+      ]
+    },
+    {
+      id: "micelia-espacio",
+      year: "2023–2024",
+      category: "mediation",
+      title: { en: "Micelia Espacio", es: "Micelia Espacio" },
+      keywords: { en: "Self-managed space // Curation // Lima", es: "Espacio autogestionado // Curaduría // Lima" },
+      short: {
+        en: "A self-managed space for the exploration and dissemination of cultural and artistic projects with a transdisciplinary, intersectional and non-exceptionalist approach, in the center of Lima.",
+        es: "Un espacio autogestionado para la exploración y difusión de proyectos culturales y artísticos con un enfoque transdisciplinario, interseccional y no excepcionalista, en el centro de Lima."
+      },
+      long: {
+        en: "Micelia Espacio was a self-managed space for the exploration and dissemination of cultural and artistic projects with a transdisciplinary, intersectional and non-exceptionalist approach. Its aim was to be a cultural point that facilitates exchange and dialogue, open to anyone interested in contemporary art. Micelia was founded by Geraldine Santillana and Sofía Sotomayor in September 2023 in Cercado de Lima, in the center of the capital of Peru.\n\nProgramming included the group exhibitions Habitar (2023), with 17 young artists, portfolio presentations and workshops, and De[color]ar (2024), both curated by Colectivo Micelia.",
+        es: "Micelia Espacio fue un espacio autogestionado para la exploración y difusión de proyectos culturales y artísticos con un enfoque transdisciplinario, interseccional y no excepcionalista. Su objetivo fue ser un punto cultural que facilite el intercambio y el diálogo, abierto a cualquier persona interesada en el arte contemporáneo. Micelia fue fundado por Geraldine Santillana y Sofía Sotomayor en septiembre de 2023 en el Cercado de Lima, en el centro de la capital del Perú.\n\nSu programación incluyó las exposiciones colectivas Habitar (2023), con 17 artistas jóvenes, presentaciones de portafolio y talleres, y De[color]ar (2024), ambas curadas por Colectivo Micelia."
+      },
+      credits: {
+        medium: { en: "Curatorial project, cultural management", es: "Proyecto curatorial, gestión cultural" },
+        team:   { en: "Colectivo Micelia: Geraldine Santillana and Sofía Sotomayor", es: "Colectivo Micelia: Geraldine Santillana y Sofía Sotomayor" },
+        place:  { en: "Cercado de Lima (PE)", es: "Cercado de Lima (PE)" }
+      },
+      videos: [],
+      links: [
+        { label: { en: "Instagram @micelia.espacio", es: "Instagram @micelia.espacio" }, url: "https://www.instagram.com/micelia.espacio/" }
+      ],
+      images: [
+        { src: "projectsimages/micelia1.webp", alt: { en: "Event at Micelia Espacio", es: "Actividad en Micelia Espacio" }, caption: { en: "HABITAR (2023). Group exhibition of 17 young artists, portfolio presentations and workshops, curated by Colectivo Micelia", es: "HABITAR (2023). Exposición colectiva de 17 artistas jóvenes, presentaciones de portafolio y talleres, curada por Colectivo Micelia" } }
+      ]
+    },
+    {
+      id: "aleaciones-vivas",
+      year: "2022",
+      category: "collective",
+      title: { en: "Aleaciones vivas", es: "Aleaciones vivas" },
+      keywords: { en: "Copper // Heavy metals // Contagion", es: "Cobre // Metales pesados // Contagio" },
+      short: {
+        en: "An installation based on plant species able to survive high concentrations of heavy metals around a decommissioned mine in Piura, Peru. Could these plants be the offspring of a contagion between the industrial and the natural?",
+        es: "Una instalación a partir de especies vegetales capaces de sobrevivir a altas concentraciones de metales pesados alrededor de una mina cerrada en Piura, Perú. ¿Podrían estas plantas ser descendientes de un contagio entre lo industrial y lo natural?"
+      },
+      long: {
+        en: "Aleaciones vivas is an installation-based proposal that stems from plant species capable of surviving high concentrations of heavy metals (copper, manganese, iron and aluminum) around a decommissioned mine in the province of Piura, as researched in the thesis by Jean Zapata Valladolid. Could these plants be the offspring of an apparent contagion between the industrial and the natural? The boundaries between the natural and the artificial begin to blur, with pollution inevitably understood as a collaboration between materials, resulting in the impossibility of erasing its trace.\n\nThe project was developed within the framework of the first CELSA competition organized by the Faculty of Art and Design at PUCP and sponsored by CELSA, a company specializing in copper electrical conductors. It includes the works Pteridium Cuprum (2023) and Espécimen I, II, III, IV (2023).",
+        es: "Aleaciones vivas es una propuesta instalativa que parte de especies vegetales capaces de sobrevivir a altas concentraciones de metales pesados (cobre, manganeso, hierro y aluminio) alrededor de una mina cerrada en la provincia de Piura, según la tesis de Jean Zapata Valladolid. ¿Podrían estas plantas ser descendientes de un aparente contagio entre lo industrial y lo natural? Los límites entre lo natural y lo artificial empiezan a difuminarse, y la contaminación se entiende inevitablemente como una colaboración entre materiales, lo que hace imposible borrar su huella.\n\nEl proyecto se desarrolló en el marco del primer concurso CELSA organizado por la Facultad de Arte y Diseño de la PUCP y auspiciado por CELSA, empresa especializada en conductores eléctricos de cobre. Incluye las obras Pteridium Cuprum (2023) y Espécimen I, II, III, IV (2023)."
+      },
+      credits: {
+        medium:    { en: "Installation, variable dimensions. Electroformed copper wire sculpture, light table, resin, electroforming liquid", es: "Instalación, medidas variables. Escultura de alambre de cobre electroformado, mesa de luz, resina, líquido de electroformado" },
+        team:      { en: "Colectivo Micelia: Geraldine Santillana and Sofía Sotomayor", es: "Colectivo Micelia: Geraldine Santillana y Sofía Sotomayor" },
+        exhibited: { en: "Tres Canteras Jóvenes Valores, Galería Forum, Lima (PE), 2023", es: "Tres Canteras Jóvenes Valores, Galería Forum, Lima (PE), 2023" }
+      },
+      videos: [],
+      links: [],
+      images: [
+        { src: "projectsimages/aleaciones1.webp", alt: { en: "Copper plant sculpture on a light table", es: "Escultura vegetal de cobre sobre mesa de luz" }, caption: { en: "Pteridium Cuprum (2023). Electroformed copper wire and plastic, 25 × 25 × 55 cm. Tres Canteras, Galería Forum, Lima", es: "Pteridium Cuprum (2023). Alambre de cobre electroformado y plástico, 25 × 25 × 55 cm. Tres Canteras, Galería Forum, Lima" } },
+        { src: "projectsimages/aleaciones2.webp", alt: { en: "Resin plates on a light table", es: "Placas de resina sobre mesa de luz" }, caption: { en: "Espécimen I, II, III, IV (2023). Tres Canteras, Galería Forum, Lima", es: "Espécimen I, II, III, IV (2023). Tres Canteras, Galería Forum, Lima" } },
+        { src: "projectsimages/aleaciones3.webp", alt: { en: "Espécimen, resin plate with copper", es: "Espécimen, placa de resina con cobre" }, caption: { en: "Espécimen (2023). Resin, electroformed copper and handmade vegetable paper, 23 × 28 cm", es: "Espécimen (2023). Resina, cobre electroformado y papel vegetal artesanal, 23 × 28 cm" } },
+        { src: "projectsimages/aleaciones4.webp", alt: { en: "Detail of electroformed copper plant", es: "Detalle de planta de cobre electroformado" } },
+        { src: "projectsimages/aleaciones5.webp", alt: { en: "Espécimen on a light table", es: "Espécimen sobre mesa de luz" } },
+        { src: "projectsimages/aleaciones6.webp", alt: { en: "Process documentation of the selected plant species", es: "Documentación de proceso de las especies vegetales seleccionadas" }, caption: { en: "Process documentation. Species selected from Jean Zapata-Valladolid’s thesis (2019)", es: "Documentación de proceso. Especies seleccionadas de la tesis de Jean Zapata-Valladolid (2019)" } }
+      ]
+    },
+    {
+      id: "objetos-tecnofuturos",
+      year: "2022",
+      category: "individual",
+      title: { en: "Objetos Tecnofuturos", es: "Objetos Tecnofuturos" },
+      keywords: { en: "Technology // Site-specific // Planned obsolescence", es: "Tecnología // Site-specific // Obsolescencia programada" },
+      short: {
+        en: "An artistic research project and public-space intervention with analog televisions, connecting the future Ancón Industrial Park and Inca Garcilaso de la Vega Avenue in Lima through a fictional-technological network.",
+        es: "Una investigación artística e intervención en el espacio público con televisores analógicos, que conecta el futuro Parque Industrial de Ancón y la avenida Inca Garcilaso de la Vega en Lima mediante una red ficcional-tecnológica."
+      },
+      long: {
+        en: "Objetos Tecnofuturos is an artistic research project involving an intervention in public space with analog televisions that occupy the future Ancón Industrial Park (PIA) and Inca Garcilaso de la Vega Avenue (old Wilson Avenue) in the center of Lima. The televisions, awaiting the analog blackout, broadcast a video collage about the future of the area in Ancón and the past of the avenue in Cercado de Lima.\n\nThe project proposes a fictional-technological network between both spaces through three axes: geological, political and medial (matter, production and time). It seeks to unravel the material dialogues between a technology reduced to merchandise, the analog television, and a territory guided by a promise of modernity, both destined for a planned obsolescence mediated by the technological object.\n\nThe installation brings together three pieces in a warehouse in Zapallal, Lima: Cartografía en circuito cerrado (installation of analog televisions and electronic waste in a cartographic arrangement of the intervened spaces), Espectro infinito (video essay, 1’12’’) and Exportaciones sedimentarias (print on corrugated cardboard, acrylic box, electronic waste, resin and stone).",
+        es: "Objetos Tecnofuturos es una investigación artística que implica una intervención en el espacio público con televisores analógicos que ocupan el futuro Parque Industrial de Ancón (PIA) y la avenida Inca Garcilaso de la Vega (antigua avenida Wilson) en el centro de Lima. Los televisores, a la espera del apagón analógico, transmiten un videocollage sobre el futuro de la zona en Ancón y el pasado de la avenida en el Cercado de Lima.\n\nEl proyecto propone una red ficcional-tecnológica entre ambos espacios a través de tres ejes: geológico, político y medial (materia, producción y tiempos). Busca desentrañar los diálogos materiales entre una tecnología reducida a mercancía, el televisor analógico, y un territorio guiado por una promesa de modernidad, ambos destinados a una obsolescencia programada mediada por el objeto tecnológico.\n\nLa instalación reúne tres piezas en un almacén en Zapallal, Lima: Cartografía en circuito cerrado (instalación de televisores analógicos y residuos electrónicos en una disposición cartográfica de los espacios intervenidos), Espectro infinito (videoensayo, 1’12’’) y Exportaciones sedimentarias (impresión sobre cartón corrugado, caja de acrílico, residuos electrónicos, resina y piedra)."
+      },
+      credits: {
+        medium:    { en: "Site-specific installation, video, public-space intervention", es: "Instalación site-specific, video, intervención en el espacio público" },
+        place:     { en: "Ancón, Cercado de Lima and Zapallal, Lima (PE)", es: "Ancón, Cercado de Lima y Zapallal, Lima (PE)" },
+        exhibited: { en: "Exposición de egresados, Centro Cultural PUCP (2022); Alarakoso Flow, Steez House (2024). Lima (PE)", es: "Exposición de egresados, Centro Cultural PUCP (2022); Alarakoso Flow, Steez House (2024). Lima (PE)" },
+        note:      { en: "Bachelor thesis, PUCP", es: "Tesis de bachillerato, PUCP" }
+      },
+      videos: [
+        { url: "https://vimeo.com/900021334", title: { en: "Espectro infinito (2022). Video essay, 1’12’’", es: "Espectro infinito (2022). Videoensayo, 1’12’’" } },
+        { url: "https://vimeo.com/900020675", title: { en: "Ancón Future Industrial Park / Inca Garcilaso de la Vega Avenue (2021). Video, 34’’", es: "Futuro Parque Industrial de Ancón / Avenida Inca Garcilaso de la Vega (2021). Video, 34’’" } }
+      ],
+      links: [
+        { label: { en: "Bachelor thesis (PUCP repository)", es: "Tesis de bachillerato (repositorio PUCP)" }, url: "http://hdl.handle.net/20.500.12404/23079" }
+      ],
+      images: [
+        { src: "projectsimages/tecnofuturos1.webp", alt: { en: "Installation in a warehouse in Zapallal", es: "Instalación en un almacén en Zapallal" }, caption: { en: "Exportaciones sedimentarias (2022). Warehouse in Zapallal, Lima", es: "Exportaciones sedimentarias (2022). Almacén en Zapallal, Lima" } },
+        { src: "projectsimages/tecnofuturos2.webp", alt: { en: "Video projection in the warehouse", es: "Proyección de video en el almacén" } },
+        { src: "projectsimages/tecnofuturos3.webp", alt: { en: "Analog television and electronic waste", es: "Televisor analógico y residuos electrónicos" }, caption: { en: "Cartografía en circuito cerrado (2022)", es: "Cartografía en circuito cerrado (2022)" } },
+        { src: "projectsimages/tecnofuturos4.webp", alt: { en: "Analog television in the future Ancón Industrial Park", es: "Televisor analógico en el futuro Parque Industrial de Ancón" }, caption: { en: "Ancón Future Industrial Park (2021). Ancón, Lima", es: "Futuro Parque Industrial de Ancón (2021). Ancón, Lima" } },
+        { src: "projectsimages/tecnofuturos5.webp", alt: { en: "Analog television on Inca Garcilaso de la Vega Avenue", es: "Televisor analógico en la avenida Inca Garcilaso de la Vega" }, caption: { en: "Inca Garcilaso de la Vega Avenue, old Wilson Avenue (2021). Centro de Lima", es: "Avenida Inca Garcilaso de la Vega, antigua avenida Wilson (2021). Centro de Lima" } },
+        { src: "projectsimages/tecnofuturos6.webp", alt: { en: "Projection of Espectro infinito", es: "Proyección de Espectro infinito" }, caption: { en: "Espectro infinito (2022). Video essay", es: "Espectro infinito (2022). Videoensayo" } },
+        { src: "projectsimages/tecnofuturos7.webp", alt: { en: "Cardboard box with speculative diagrams", es: "Caja de cartón con diagramas especulativos" }, caption: { en: "Speculative diagrams in cardboard boxes", es: "Diagramas especulativos en cajas de cartón" } },
+        { src: "projectsimages/tecnofuturos8.webp", alt: { en: "Stone, resin and electronic waste", es: "Piedra, resina y residuos electrónicos" } },
+        { src: "projectsimages/tecnofuturos9.webp", alt: { en: "Acrylic box housing a stone and resin sculpture", es: "Caja de acrílico con escultura de piedra y resina" } }
       ]
     },
     {
@@ -156,11 +360,10 @@ const SITE = {
       },
       long: { en: "", es: "" },
       credits: {
-        medium: { en: "", es: "" },
-        place:  { en: "", es: "" },
-        team:   { en: "", es: "" },
-        note:   { en: "", es: "" }
+        exhibited: { en: "TRAKL/ACERO, Trakl, Lima (PE), 2022", es: "TRAKL/ACERO, Trakl, Lima (PE), 2022" }
       },
+      videos: [],
+      links: [],
       images: [
         { src: "projectsimages/ecosistemasminerales1.webp", alt: { en: "Ecosistemas Minerales, view of the installation space", es: "Ecosistemas Minerales, vista del espacio de la instalación" } },
         { src: "projectsimages/ecosistemasminerales2.webp", alt: { en: "Ecosistemas Minerales, detail", es: "Ecosistemas Minerales, detalle" } }
@@ -178,11 +381,10 @@ const SITE = {
       },
       long: { en: "", es: "" },
       credits: {
-        medium: { en: "", es: "" },
-        place:  { en: "", es: "" },
-        team:   { en: "", es: "" },
-        note:   { en: "", es: "" }
+        exhibited: { en: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022", es: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022" }
       },
+      videos: [],
+      links: [],
       images: [
         { src: "projectsimages/orquidarium2.webp", alt: { en: "Orquidarium", es: "Orquidarium" } },
         { src: "projectsimages/orquidarium1.webp", alt: { en: "Orquidarium, detail", es: "Orquidarium, detalle" } }
@@ -199,12 +401,9 @@ const SITE = {
         es: "Fragile se centra en las relaciones humanas de carácter romántico y en las ficciones que se crean a partir de ellas, con el afán de desgarrar las apariencias. Aquí, revelar el aspecto mítico del amor toma la forma de tres maquetas de un espacio doméstico íntimo."
       },
       long: { en: "", es: "" },
-      credits: {
-        medium: { en: "", es: "" },
-        place:  { en: "", es: "" },
-        team:   { en: "", es: "" },
-        note:   { en: "", es: "" }
-      },
+      credits: {},
+      videos: [],
+      links: [],
       images: [
         { src: "projectsimages/fragile1.webp", alt: { en: "Fragile, one of the three models of a domestic space", es: "Fragile, una de las tres maquetas de un espacio doméstico" } },
         { src: "projectsimages/fragile2.webp", alt: { en: "Fragile, detail", es: "Fragile, detalle" } }
@@ -215,21 +414,55 @@ const SITE = {
   /* ---------------------------------------------------------
      ARCHIVE
      type: "publication", "diagram" o "notes"
-     link: enlace externo o PDF (opcional)
-     image: imagen (opcional), útil para diagramas
      --------------------------------------------------------- */
   archive: [
     {
       year: "2026",
       type: "publication",
-      title: { en: "Interspecies Reproductive Technologies: Pill and Fish (MFA thesis)", es: "Interspecies Reproductive Technologies: Pill and Fish (tesis de maestría)" },
-      text: {
-        en: "Master's thesis, MFA Ecology Futures, AKV|St. Joost.",
-        es: "Tesis de maestría, MFA Ecology Futures, AKV|St. Joost."
-      },
-      link: "",   // COMPLETAR si quieres compartir el PDF
+      title: { en: "Interspecies Reproductive Technologies: Pill and Fish (MA thesis)", es: "Interspecies Reproductive Technologies: Pill and Fish (tesis de maestría)" },
+      text: { en: "MA thesis, Ecology Futures, AKV|St. Joost. Presented in the installation as a birth control pill leaflet.", es: "Tesis de maestría, Ecology Futures, AKV|St. Joost. Presentada en la instalación como prospecto de la píldora anticonceptiva." },
+      link: "",
+      image: "projectsimages/pillandfish5.webp"
+    },
+    {
+      year: "2025",
+      type: "publication",
+      title: { en: "Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica", es: "Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica" },
+      text: { en: "Essay with Diego Orihuela in the peer-reviewed journal Textos Arte, Vol. 10, Faculty of Art and Design, PUCP. Lima, Peru. ISSN 2305-9613.", es: "Ensayo con Diego Orihuela en la revista arbitrada Textos Arte, Vol. 10, Facultad de Arte y Diseño, PUCP. Lima, Perú. ISSN 2305-9613." },
+      link: "",
       image: ""
+    },
+    {
+      year: "2024",
+      type: "publication",
+      title: { en: "Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles", es: "Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles" },
+      text: { en: "Essay in the edited volume Constelaciones: Interdisciplinary Congress of Art, Science and Technology, UTEC Press, August 2024. Lima, Peru. ISBN 978-612-48515-7-5.", es: "Ensayo en el libro Constelaciones: Congreso Interdisciplinario de Arte, Ciencia y Tecnología, UTEC Press, agosto de 2024. Lima, Perú. ISBN 978-612-48515-7-5." },
+      link: "",
+      image: ""
+    },
+    {
+      year: "2023",
+      type: "publication",
+      title: { en: "Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico", es: "Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico" },
+      text: { en: "Essay in the edited volume 3 Laboratorio de Proyectos de Arte y Diseño, July 2023. Lima, Peru. ISBN 978-612-47401-8-3.", es: "Ensayo en el libro 3 Laboratorio de Proyectos de Arte y Diseño, julio de 2023. Lima, Perú. ISBN 978-612-47401-8-3." },
+      link: "",
+      image: ""
+    },
+    {
+      year: "2022",
+      type: "publication",
+      title: { en: "Objetos Tecnofuturos: Materia, producción y tiempos fósiles (BA thesis)", es: "Objetos Tecnofuturos: Materia, producción y tiempos fósiles (tesis de bachillerato)" },
+      text: { en: "Bachelor thesis, Pontificia Universidad Católica del Perú, August 2022. Lima, Peru.", es: "Tesis de bachillerato, Pontificia Universidad Católica del Perú, agosto de 2022. Lima, Perú." },
+      link: "http://hdl.handle.net/20.500.12404/23079",
+      image: ""
+    },
+    {
+      year: "2022",
+      type: "diagram",
+      title: { en: "Speculative diagrams — Exportaciones sedimentarias", es: "Diagramas especulativos — Exportaciones sedimentarias" },
+      text: { en: "Speculative diagrams printed on cardboard boxes, part of Objetos Tecnofuturos.", es: "Diagramas especulativos impresos en cajas de cartón, parte de Objetos Tecnofuturos." },
+      link: "#p/objetos-tecnofuturos",
+      image: "projectsimages/tecnofuturos7.webp"
     }
-    // COMPLETAR: diagramas, notas, otras publicaciones
   ]
 };

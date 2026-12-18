@@ -12,6 +12,7 @@ const UI = {
     publication: "Publication", diagram: "Diagram", notes: "Notes",
     seeMore: "See more →", open: "Open →", empty: "Coming soon.",
     medium: "Medium", place: "Place", team: "With", note: "Note",
+    exhibited: "Exhibited", photo: "Photography", links: "Links",
     downloadCv: "Download CV (PDF) ↓", close: "Close"
   },
   es: {
@@ -22,6 +23,7 @@ const UI = {
     publication: "Publicación", diagram: "Diagrama", notes: "Notas",
     seeMore: "Ver más →", open: "Abrir →", empty: "Próximamente.",
     medium: "Medio", place: "Lugar", team: "Con", note: "Nota",
+    exhibited: "Exhibido en", photo: "Fotografía", links: "Enlaces",
     downloadCv: "Descargar CV (PDF) ↓", close: "Cerrar"
   }
 };
@@ -100,6 +102,7 @@ function renderAbout() {
   // Contact
   const c = SITE.contact || {};
   const links = [];
+  if (tx(c.location)) links.push(`<span>${esc(tx(c.location))}</span>`);
   if (c.email) links.push(`<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`);
   if (c.instagram) links.push(`<a href="https://instagram.com/${esc(c.instagram)}" target="_blank" rel="noopener">Instagram — @${esc(c.instagram)}</a>`);
   (c.other || []).forEach(o => links.push(`<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.label)}</a>`));
@@ -184,7 +187,7 @@ function renderArchive() {
           ${a.image ? `<div class="entry-image"><img src="${esc(a.image)}" alt="${esc(tx(a.title))}" loading="lazy"></div>` : ""}
           <div class="entry-text">
             <p>${esc(tx(a.text))}</p>
-            ${a.link ? `<a class="see-more" href="${esc(a.link)}" target="_blank" rel="noopener">${t("open")}</a>` : ""}
+            ${a.link ? `<a class="see-more" href="${esc(a.link)}"${a.link.startsWith("#") ? "" : ' target="_blank" rel="noopener"'}>${t("open")}</a>` : ""}
           </div>
         </div>
       </div>
@@ -203,6 +206,14 @@ function renderArchive() {
 }
 
 /* ---------- modal ---------- */
+// Convierte un enlace de Vimeo o YouTube en un reproductor
+function embedUrl(url) {
+  let m = String(url).match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  if (m) return `https://player.vimeo.com/video/${m[1]}`;
+  m = String(url).match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})/);
+  if (m) return `https://www.youtube-nocookie.com/embed/${m[1]}`;
+  return "";
+}
 function renderModal(id) {
   const p = (SITE.projects || []).find(x => x.id === id);
   if (!p) return false;
@@ -211,17 +222,23 @@ function renderModal(id) {
   const credits = Object.entries(p.credits || {})
     .filter(([, v]) => tx(v))
     .map(([k, v]) => `<div><dt>${t(k)}</dt><dd>${esc(tx(v))}</dd></div>`).join("");
-  const imgs = (p.images || []).map(i => `<figure><img src="${esc(i.src)}" alt="${esc(tx(i.alt))}" loading="lazy"></figure>`).join("");
+  const imgs = (p.images || []).map(i => `<figure><img src="${esc(i.src)}" alt="${esc(tx(i.alt))}" loading="lazy">${tx(i.caption) ? `<figcaption>${esc(tx(i.caption))}</figcaption>` : ""}</figure>`).join("");
+  const videos = (p.videos || []).map(v => {
+    const src = embedUrl(v.url);
+    return src ? `<figure class="video"><div class="video-frame"><iframe src="${esc(src)}" title="${esc(tx(v.title) || tx(p.title))}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>${tx(v.title) ? `<figcaption>${esc(tx(v.title))}</figcaption>` : ""}</figure>` : "";
+  }).join("");
+  const links = (p.links || []).map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(tx(l.label))} ↗</a></li>`).join("");
+  const side = credits + (links ? `<div><dt>${t("links")}</dt><dd><ul class="links">${links}</ul></dd></div>` : "");
 
   $("#modal-content").innerHTML = `
     <p class="modal-year">${esc(p.year)} · ${t(p.category)}</p>
     <h2 id="modal-title">${esc(tx(p.title))}</h2>
     <p class="modal-keywords">+ ${esc(tx(p.keywords))}</p>
-    <div class="modal-body ${credits ? "" : "no-credits"}">
+    <div class="modal-body ${side ? "" : "no-credits"}">
       <div class="modal-text">${text}</div>
-      ${credits ? `<dl class="credits">${credits}</dl>` : ""}
+      ${side ? `<dl class="credits">${side}</dl>` : ""}
     </div>
-    ${imgs ? `<div class="gallery">${imgs}</div>` : ""}`;
+    ${videos || imgs ? `<div class="gallery">${videos}${imgs}</div>` : ""}`;
   return true;
 }
 
