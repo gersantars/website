@@ -193,6 +193,12 @@ function projectHtml(p) {
   return `<div class="project">${intro}${blocks}<button class="pj-close" data-close-project>${t("close")} ↑</button></div>`;
 }
 
+function thumbOf(p) {
+  if (p.thumb) return p.thumb;
+  const first = (p.images || [])[0] || ((p.pieces || []).flatMap(x => x.images || [])[0]);
+  return first ? first.src : "";
+}
+
 function renderProjects() {
   const list = SITE.projects || [];
   renderFilter($("#projects-filter"), $("#projects-sub"), PROJECT_CATS, state.projectFilter, f => {
@@ -204,7 +210,8 @@ function renderProjects() {
     const open = state.openProject === p.id;
     return `
     <article class="entry project-entry ${open ? "open" : ""}" data-id="${esc(p.id)}">
-      <button class="table-row" aria-expanded="${open}">
+      <button class="table-row has-thumb" aria-expanded="${open}">
+        <span class="col-thumb">${thumbOf(p) ? `<img src="${esc(thumbOf(p))}" alt="" loading="lazy">` : ""}</span>
         <span class="col-year">${esc(p.year)}</span>
         <span class="col-title">${esc(tx(p.title))}</span>
         <span class="col-meta">+ ${esc(tx(p.keywords))}</span>

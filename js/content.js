@@ -174,6 +174,8 @@ const SITE = {
      y las imágenes/videos generales; abajo cada pieza (pieces).
 
      category: "individual", "collective" o "mediation"
+     thumb: miniatura que aparece al lado del título en la tabla
+            (cualquier imagen sirve; idealmente pequeña y horizontal 3:2)
      long: texto general (párrafos separados con \n\n)
      videos: enlaces de Vimeo o YouTube (se muestran como reproductor)
      pieces: lista de obras dentro del proyecto. Cada pieza tiene
@@ -183,6 +185,7 @@ const SITE = {
   projects: [
     {
       id: "pill-and-fish",
+      thumb: "projectsimages/thumbs/pill-and-fish.webp",   // miniatura de la tabla
       year: "2026",
       category: "individual",
       title: { en: "Interspecies Reproductive Technologies: Pill and Fish", es: "Interspecies Reproductive Technologies: Pill and Fish" },
@@ -250,6 +253,7 @@ const SITE = {
     },
     {
       id: "open-disc-wormhole",
+      thumb: "projectsimages/thumbs/open-disc-wormhole.webp",   // miniatura de la tabla
       year: "2025",
       category: "collective",
       title: { en: "Open Disc Wormhole", es: "Open Disc Wormhole" },
@@ -275,6 +279,7 @@ const SITE = {
     },
     {
       id: "speculative-greenhouse",
+      thumb: "projectsimages/thumbs/speculative-greenhouse.webp",   // miniatura de la tabla
       year: "2024",
       category: "individual",
       title: { en: "Model of a speculative greenhouse for fossil plants", es: "Modelo especulativo de un invernadero para plantas fósiles" },
@@ -318,6 +323,7 @@ const SITE = {
     },
     {
       id: "micelia-espacio",
+      thumb: "projectsimages/thumbs/micelia-espacio.webp",   // miniatura de la tabla
       year: "2023–2024",
       category: "mediation",
       title: { en: "Micelia Espacio", es: "Micelia Espacio" },
@@ -342,6 +348,7 @@ const SITE = {
     },
     {
       id: "aleaciones-vivas",
+      thumb: "projectsimages/thumbs/aleaciones-vivas.webp",   // miniatura de la tabla
       year: "2022",
       category: "collective",
       title: { en: "Aleaciones vivas", es: "Aleaciones vivas" },
@@ -399,6 +406,7 @@ const SITE = {
     },
     {
       id: "objetos-tecnofuturos",
+      thumb: "projectsimages/thumbs/objetos-tecnofuturos.webp",   // miniatura de la tabla
       year: "2022",
       category: "individual",
       title: { en: "Objetos Tecnofuturos", es: "Objetos Tecnofuturos" },
@@ -481,6 +489,7 @@ const SITE = {
     },
     {
       id: "ecosistemas-minerales",
+      thumb: "projectsimages/thumbs/ecosistemas-minerales.webp",   // miniatura de la tabla
       year: "2020–2021",
       category: "individual",
       title: { en: "Ecosistemas Minerales", es: "Ecosistemas Minerales" },
@@ -502,6 +511,7 @@ const SITE = {
     },
     {
       id: "orquidarium",
+      thumb: "projectsimages/thumbs/orquidarium.webp",   // miniatura de la tabla
       year: "2019",
       category: "individual",
       title: { en: "Orquidarium", es: "Orquidarium" },
@@ -523,6 +533,7 @@ const SITE = {
     },
     {
       id: "fragile",
+      thumb: "projectsimages/thumbs/fragile.webp",   // miniatura de la tabla
       year: "2019",
       category: "individual",
       title: { en: "Fragile", es: "Fragile" },

@@ -596,3 +596,50 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .about-cover.fill .cover-overlay,
 .about-cover.fill .cover-caption { z-index: 2; }
+
+/* =========================================================
+   MINIATURAS EN LA TABLA DE PROYECTOS
+   ========================================================= */
+.table-row.has-thumb { position: relative; grid-template-columns: 72px 90px 1fr 240px; }
+.entry > .table-row.has-thumb { min-height: 66px; }
+.col-thumb { display: block; width: 72px; height: 48px; }
+.table-head .col-thumb { height: auto; }
+.col-thumb img {
+  width: 72px;
+  height: 48px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transform-origin: left center;
+}
+.entry > .table-row:hover .col-thumb img,
+.project-entry.open > .table-row .col-thumb img {
+  transform: scale(1.12);
+  box-shadow: 0 0 0 2px var(--lime), 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* pantallas anchas: las miniaturas cuelgan a la izquierda, fuera de la tabla */
+@media (min-width: 1300px) {
+  .table-row.has-thumb { grid-template-columns: 90px 1fr 240px; }
+  .table-row.has-thumb .col-thumb {
+    position: absolute;
+    left: -96px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .table-head.has-thumb .col-thumb { display: none; }
+}
+
+/* celular: miniatura a la izquierda, textos apilados a la derecha */
+@media (max-width: 700px) {
+  .table-row.has-thumb {
+    grid-template-columns: 72px 1fr;
+    grid-template-areas: "thumb year" "thumb title" "thumb meta";
+    column-gap: 14px;
+    align-items: start;
+  }
+  .table-row.has-thumb .col-thumb { grid-area: thumb; align-self: center; }
+  .table-row.has-thumb .col-year { grid-area: year; }
+  .table-row.has-thumb .col-title { grid-area: title; }
+  .table-row.has-thumb .col-meta { grid-area: meta; }
+}
