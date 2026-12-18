@@ -643,3 +643,10 @@ img { display: block; max-width: 100%; height: auto; }
   .table-row.has-thumb .col-title { grid-area: title; }
   .table-row.has-thumb .col-meta { grid-area: meta; }
 }
+
+/* quitar el pie de imagen de la portada */
+.cover-caption { display: none; }
+
+/* links de contacto en amarillo lima */
+.contact-items a { color: var(--lime); }
+.contact-items a:hover { text-decoration: underline; }
