@@ -137,7 +137,8 @@ const SITE = {
     {
       title: { en: "Work Experience", es: "Experiencia laboral" },
       items: [
-        { year: "2025–2026", en: "Guest Tutor, BA Minor Art of Living Together, St. Joost School of Art and Design. Breda (NL)", es: "Tutora invitada, BA Minor Art of Living Together, St. Joost School of Art and Design. Breda (NL)" },
+        { year: "2026", en: "Volunteer, FIBER Festival. Amsterdam (NL)", es: "Voluntaria, FIBER Festival. Ámsterdam (NL)" },
+         { year: "2025–2026", en: "Guest Tutor, BA Minor Art of Living Together, St. Joost School of Art and Design. Breda (NL)", es: "Tutora invitada, BA Minor Art of Living Together, St. Joost School of Art and Design. Breda (NL)" },
         { year: "2025", en: "Volunteer, FIBER Festival. Amsterdam (NL)", es: "Voluntaria, FIBER Festival. Ámsterdam (NL)" },
         { year: "2023–2024", en: "Co-founder, cultural manager and curator, Micelia Espacio. Lima (PE)", es: "Cofundadora, gestora cultural y curadora, Micelia Espacio. Lima (PE)" },
         { year: "2022–2023", en: "Research assistant, Contemporáneas Perú. Lima (PE)", es: "Asistente de investigación, Contemporáneas Perú. Lima (PE)" }
