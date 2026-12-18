@@ -109,7 +109,7 @@ const SITE = {
         { year: "2024", en: "Beca Cobertizo, Cobertizo Art Residency. Jilotepec, Estado de México (MX)", es: "Beca Cobertizo, Residencia de Arte Cobertizo. Jilotepec, Estado de México (MX)" },
         { year: "2021", en: "Grant for Bachelor thesis, Fondo Extraordinario de Apoyo a la Investigación para Estudiantes (FEAPE), Painting, Faculty of Art and Design, PUCP. Lima (PE)", es: "Subvención para tesis de bachillerato, Fondo Extraordinario de Apoyo a la Investigación para Estudiantes (FEAPE), especialidad de Pintura, Facultad de Arte y Diseño, PUCP. Lima (PE)" },
         { year: "2021", en: "Second Critics Award, Major in Painting, PUCP. Lima (PE)", es: "Segundo Premio de la Crítica, especialidad de Pintura, PUCP. Lima (PE)" },
-        { year: "2019", en: "Adolfo Winternitz Prize for academic excellence, Major in Painting, PUCP. Lima (PE)", es: "Premio Adolfo Winternitz a la excelencia académica, especialidad de Pintura, PUCP. Lima (PE)" }
+        { year: "2019", en: "Adolfo Winternitz Prize for academic excellence, Major in Painting, PUCP. Lima (PE)", es: "Premio Adolfo Winternitz a la excelencia académica, especialidad de Pintura, PUCP. Lima (PE)" },
          { year: "2018", en: "Adolfo Winternitz Prize for academic excellence, Major in Painting, PUCP. Lima (PE)", es: "Premio Adolfo Winternitz a la excelencia académica, especialidad de Pintura, PUCP. Lima (PE)" }
       ]
     },
