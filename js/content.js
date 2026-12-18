@@ -14,7 +14,7 @@
 const SITE = {
 
   name: "Geraldine Santillana Armas",
-  place: { en: "(Lima, 1998) — Based in the Netherlands", es: "(Lima, 1998) — Basada en Países Bajos" },
+  place: { en: "(Lima, 1998) Based in the Netherlands", es: "(Lima, 1998) Radica en Países Bajos" },
 
   /* ---------------------------------------------------------
      PORTADA · lo primero que se ve al entrar (About)
