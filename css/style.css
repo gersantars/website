@@ -650,3 +650,9 @@ img { display: block; max-width: 100%; height: auto; }
 /* links de contacto en amarillo lima */
 .contact-items a { color: var(--lime); }
 .contact-items a:hover { text-decoration: underline; }
+
+/* enlaces de las notas de Archive a sus proyectos */
+.note-links { list-style: none; margin: 0.8rem 0 0; padding: 0; font-size: 0.9rem; }
+.note-links li { margin: 0.25rem 0; }
+.note-links a { color: var(--violet); text-decoration: none; }
+.note-links a:hover { text-decoration: underline; }

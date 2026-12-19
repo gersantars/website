@@ -428,9 +428,59 @@ const SITE = {
       ],
       videos: [],
       images: [
+        { src: "projectsimages/ot-hangar1.webp", alt: { en: "Warehouse in Zapallal at night", es: "Almacén en Zapallal de noche" }, caption: { en: "Warehouse in Zapallal, Lima, where the installation took place", es: "Almacén en Zapallal, Lima, donde se montó la instalación" } },
         { src: "projectsimages/tecnofuturos3.webp", alt: { en: "Analog television and electronic waste", es: "Televisor analógico y residuos electrónicos" } }
       ],
       pieces: [
+        {
+          title: { en: "Sites", es: "Sitios" },
+          year: "2021",
+          medium: { en: "Field research, maps, found objects", es: "Investigación de campo, mapas, objetos encontrados" },
+          text: {
+            en: "Two spaces connected by a fictional-technological network: the future Ancón Industrial Park, a promise of modernity still in the making on the northern edge of Lima, and Inca Garcilaso de la Vega Avenue (old Wilson Avenue), once the center of the city's electronics trade. Both are suspended in time: a future in scale model and a frustrated past.",
+            es: "Dos espacios conectados por una red ficcional-tecnológica: el futuro Parque Industrial de Ancón, una promesa de modernidad aún en construcción en el extremo norte de Lima, y la avenida Inca Garcilaso de la Vega (antigua avenida Wilson), que fue el centro del comercio de electrónica de la ciudad. Ambos quedan congelados en el tiempo: un futuro en maqueta y un pasado frustrado."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/ot-mapa.webp", alt: { en: "Map of Lima locating Ancón and Wilson Avenue", es: "Mapa de Lima con Ancón y la avenida Wilson" }, caption: { en: "Ancón Industrial Park and Wilson Avenue, Lima", es: "Parque Industrial de Ancón y avenida Wilson, Lima" } },
+            { src: "projectsimages/ot-sitio-ancon.webp", alt: { en: "Satellite view of the Ancón site", es: "Vista satelital del terreno en Ancón" }, caption: { en: "Future Ancón Industrial Park", es: "Futuro Parque Industrial de Ancón" } },
+            { src: "projectsimages/ot-sitio-collage.webp", alt: { en: "Research map of Wilson Avenue with archival images", es: "Mapa de investigación de la avenida Wilson con imágenes de archivo" }, caption: { en: "Research map of Wilson Avenue, with archival photographs of the area", es: "Mapa de investigación de la avenida Wilson, con fotografías de archivo de la zona" } },
+            { src: "projectsimages/ot-parlante1.webp", alt: { en: "Speaker found in Puente Piedra", es: "Parlante encontrado en Puente Piedra" }, caption: { en: "Speaker found in Puente Piedra (2021)", es: "Parlante encontrado en Puente Piedra (2021)" } },
+            { src: "projectsimages/ot-parlante2.webp", alt: { en: "3D scan of the found speaker", es: "Escaneo 3D del parlante encontrado" }, caption: { en: "3D scan of the found speaker", es: "Escaneo 3D del parlante encontrado" } }
+          ]
+        },
+        {
+          title: { en: "Site interventions", es: "Intervenciones en el sitio" },
+          year: "2021",
+          medium: { en: "Analog televisions in public space, videos, 34’’ each", es: "Televisores analógicos en el espacio público, videos, 34’’ cada uno" },
+          text: {
+            en: "Analog televisions installed in the future Ancón Industrial Park (Ancón, Lima) and on Inca Garcilaso de la Vega Avenue, old Wilson Avenue (Centro de Lima), awaiting the analog blackout.",
+            es: "Televisores analógicos instalados en el futuro Parque Industrial de Ancón (Ancón, Lima) y en la avenida Inca Garcilaso de la Vega, antigua avenida Wilson (Centro de Lima), a la espera del apagón analógico."
+          },
+          videos: [ { url: "https://vimeo.com/900020675" } ],
+          images: [
+            { src: "projectsimages/ot-intervencion-ancon.webp", alt: { en: "Television in the Ancón desert", es: "Televisor en el desierto de Ancón" }, caption: { en: "Ancón Future Industrial Park", es: "Futuro Parque Industrial de Ancón" } },
+            { src: "projectsimages/tecnofuturos4.webp", alt: { en: "Analog television in the future Ancón Industrial Park", es: "Televisor analógico en el futuro Parque Industrial de Ancón" } },
+            { src: "projectsimages/tecnofuturos5.webp", alt: { en: "Analog television on Inca Garcilaso de la Vega Avenue", es: "Televisor analógico en la avenida Inca Garcilaso de la Vega" }, caption: { en: "Inca Garcilaso de la Vega Avenue", es: "Avenida Inca Garcilaso de la Vega" } }
+          ]
+        },
+        {
+          title: { en: "Diagrams", es: "Diagramas" },
+          year: "2022",
+          medium: { en: "Digital drawings", es: "Dibujos digitales" },
+          text: {
+            en: "Diagrams that map the network between objects and spaces: each analog television and electronic component is linked to one of the two sites. The unfolded box templates later became the printed boxes of Exportaciones sedimentarias. Developed from conversations with students from other disciplines.",
+            es: "Diagramas que trazan la red entre objetos y espacios: cada televisor analógico y componente electrónico se vincula con uno de los dos sitios. Las plantillas de cajas desplegadas se convirtieron luego en las cajas impresas de Exportaciones sedimentarias. Desarrollados a partir de conversaciones con estudiantes de otras especialidades."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/ot-diagrama2.webp", alt: { en: "Diagram linking objects and spaces", es: "Diagrama que vincula objetos y espacios" }, caption: { en: "Object 1 / Space 1, Object 2 / Space 2", es: "Objeto 1 / Espacio 1, Objeto 2 / Espacio 2" } },
+            { src: "projectsimages/ot-diagrama3.webp", alt: { en: "Diagram with two televisions", es: "Diagrama con dos televisores" } },
+            { src: "projectsimages/ot-caja1.webp", alt: { en: "Unfolded box with a map of images", es: "Caja desplegada con un mapa de imágenes" } },
+            { src: "projectsimages/ot-caja2.webp", alt: { en: "Unfolded box with a speculative diagram", es: "Caja desplegada con un diagrama especulativo" } },
+            { src: "projectsimages/ot-caja3.webp", alt: { en: "Unfolded box with a speculative diagram", es: "Caja desplegada con un diagrama especulativo" } }
+          ]
+        },
         {
           title: { en: "Cartografía en circuito cerrado", es: "Cartografía en circuito cerrado" },
           year: "2022",
@@ -441,20 +491,30 @@ const SITE = {
           },
           videos: [],
           images: [
-            { src: "projectsimages/tecnofuturos2.webp", alt: { en: "Installation in the warehouse in Zapallal", es: "Instalación en el almacén de Zapallal" } }
+            { src: "projectsimages/ot-carto5.webp", alt: { en: "Analog televisions on rubble", es: "Televisores analógicos sobre escombros" } },
+            { src: "projectsimages/tecnofuturos2.webp", alt: { en: "Installation in the warehouse in Zapallal", es: "Instalación en el almacén de Zapallal" } },
+            { src: "projectsimages/ot-carto2.webp", alt: { en: "Televisions and stones on the warehouse floor", es: "Televisores y piedras en el piso del almacén" } },
+            { src: "projectsimages/ot-carto3.webp", alt: { en: "Televisions among paper reels", es: "Televisores entre bobinas de papel" } },
+            { src: "projectsimages/ot-carto4.webp", alt: { en: "Televisions and rubble by the warehouse door", es: "Televisores y escombros junto a la puerta del almacén" } },
+            { src: "projectsimages/ot-carto1.webp", alt: { en: "Detail of televisions and cables", es: "Detalle de televisores y cables" } },
+            { src: "projectsimages/ot-carto6.webp", alt: { en: "Television in front of the projection", es: "Televisor frente a la proyección" } }
           ]
         },
         {
           title: { en: "Espectro infinito", es: "Espectro infinito" },
           year: "2022",
-          medium: { en: "Video essay, 1’12’’", es: "Videoensayo, 1’12’’" },
+          medium: { en: "Video essay, 1’12’’, projected on trucks inside the warehouse", es: "Videoensayo, 1’12’’, proyectado sobre camiones dentro del almacén" },
           text: {
             en: "A video essay about the intervened spaces: the future Ancón Industrial Park and the historical past of Wilson Avenue.",
             es: "Un videoensayo sobre los espacios intervenidos: el futuro Parque Industrial de Ancón y el pasado histórico de la avenida Wilson."
           },
           videos: [ { url: "https://vimeo.com/900021334" } ],
           images: [
-            { src: "projectsimages/tecnofuturos6.webp", alt: { en: "Projection of Espectro infinito", es: "Proyección de Espectro infinito" } }
+            { src: "projectsimages/ot-espectro1.webp", alt: { en: "Projection on a truck inside the warehouse", es: "Proyección sobre un camión dentro del almacén" } },
+            { src: "projectsimages/ot-espectro2.webp", alt: { en: "Truck with projection", es: "Camión con proyección" } },
+            { src: "projectsimages/ot-espectro3.webp", alt: { en: "Projection and televisions", es: "Proyección y televisores" } },
+            { src: "projectsimages/ot-espectro4.webp", alt: { en: "Projection on the side of a truck", es: "Proyección en el costado de un camión" } },
+            { src: "projectsimages/ot-espectro5.webp", alt: { en: "Trucks inside the warehouse", es: "Camiones dentro del almacén" } }
           ]
         },
         {
@@ -467,24 +527,17 @@ const SITE = {
           },
           videos: [],
           images: [
-            { src: "projectsimages/tecnofuturos1.webp", alt: { en: "Installation in a warehouse in Zapallal", es: "Instalación en un almacén en Zapallal" } },
-            { src: "projectsimages/tecnofuturos7.webp", alt: { en: "Cardboard box with speculative diagrams", es: "Caja de cartón con diagramas especulativos" }, caption: { en: "Box 3. Speculative diagrams", es: "Caja 3. Diagramas especulativos" } },
-            { src: "projectsimages/tecnofuturos8.webp", alt: { en: "Stone, resin and electronic waste", es: "Piedra, resina y residuos electrónicos" }, caption: { en: "Box 4. Detail: stone, resin and electronic waste", es: "Caja 4. Detalle: piedra, resina y residuos electrónicos" } },
-            { src: "projectsimages/tecnofuturos9.webp", alt: { en: "Acrylic box housing a stone and resin sculpture", es: "Caja de acrílico con escultura de piedra y resina" }, caption: { en: "Box 4. Acrylic box housing the stone and resin sculpture", es: "Caja 4. Caja de acrílico con la escultura de piedra y resina" } }
-          ]
-        },
-        {
-          title: { en: "Site interventions", es: "Intervenciones en el sitio" },
-          year: "2021",
-          medium: { en: "Videos, 34’’ each", es: "Videos, 34’’ cada uno" },
-          text: {
-            en: "Ancón Future Industrial Park (Ancón, Lima) and Inca Garcilaso de la Vega Avenue, old Wilson Avenue (Centro de Lima).",
-            es: "Futuro Parque Industrial de Ancón (Ancón, Lima) y avenida Inca Garcilaso de la Vega, antigua avenida Wilson (Centro de Lima)."
-          },
-          videos: [ { url: "https://vimeo.com/900020675" } ],
-          images: [
-            { src: "projectsimages/tecnofuturos4.webp", alt: { en: "Analog television in the future Ancón Industrial Park", es: "Televisor analógico en el futuro Parque Industrial de Ancón" }, caption: { en: "Ancón Future Industrial Park", es: "Futuro Parque Industrial de Ancón" } },
-            { src: "projectsimages/tecnofuturos5.webp", alt: { en: "Analog television on Inca Garcilaso de la Vega Avenue", es: "Televisor analógico en la avenida Inca Garcilaso de la Vega" }, caption: { en: "Inca Garcilaso de la Vega Avenue", es: "Avenida Inca Garcilaso de la Vega" } }
+            { src: "projectsimages/ot-export4.webp", alt: { en: "Boxes on steel tables among paper reels", es: "Cajas sobre mesas de acero entre bobinas de papel" } },
+            { src: "projectsimages/ot-export1.webp", alt: { en: "Unfolded box among paper reels", es: "Caja desplegada entre bobinas de papel" }, caption: { en: "Box 1. Unfolded box", es: "Caja 1. Caja desplegada" } },
+            { src: "projectsimages/ot-export2.webp", alt: { en: "Unfolded box detail", es: "Detalle de la caja desplegada" } },
+            { src: "projectsimages/ot-export3.webp", alt: { en: "Map of technological advertising on Wilson Avenue", es: "Mapa de la publicidad tecnológica en la avenida Wilson" } },
+            { src: "projectsimages/ot-export5.webp", alt: { en: "Boxes with speculative diagrams", es: "Cajas con diagramas especulativos" }, caption: { en: "Boxes 2 and 3. Speculative diagrams", es: "Cajas 2 y 3. Diagramas especulativos" } },
+            { src: "projectsimages/tecnofuturos7.webp", alt: { en: "Cardboard box with speculative diagrams", es: "Caja de cartón con diagramas especulativos" } },
+            { src: "projectsimages/ot-export6.webp", alt: { en: "Acrylic box among paper reels", es: "Caja de acrílico entre bobinas de papel" }, caption: { en: "Box 4. Acrylic box with the map of the intervened places", es: "Caja 4. Caja de acrílico con el mapa de los lugares intervenidos" } },
+            { src: "projectsimages/ot-export7.webp", alt: { en: "Acrylic box with the resin stone inside", es: "Caja de acrílico con la piedra de resina dentro" } },
+            { src: "projectsimages/ot-export8.webp", alt: { en: "Resin stone with electronic waste", es: "Piedra de resina con residuos electrónicos" } },
+            { src: "projectsimages/ot-export9.webp", alt: { en: "Resin stone on a steel table", es: "Piedra de resina sobre mesa de acero" } },
+            { src: "projectsimages/tecnofuturos8.webp", alt: { en: "Stone, resin and electronic waste", es: "Piedra, resina y residuos electrónicos" } }
           ]
         }
       ]
@@ -560,6 +613,52 @@ const SITE = {
      type: "publication", "diagram" o "notes"
      --------------------------------------------------------- */
   archive: [
+    {
+      year: "2022",
+      type: "notes",
+      title: { en: "Zombies / Fossils", es: "Zombis / Fósiles" },
+      text: {
+        en: "Media never fully die. A discarded television, a broken machine or a mineralized component keeps a conversation going in the background: they still have agency, and their skeletons hold information about the place they were extracted from and the place they were made. Zombie and fossil name this persistence of matter in dead media, and the possibility of reading other times in them: objects of tomorrow that become fossils of the future. In dialogue with Jussi Parikka.",
+        es: "Los medios no mueren del todo. Un televisor desechado, una máquina averiada o un componente mineralizado mantienen una conversación en segundo plano: aún tienen agencia, y sus esqueletos conservan información del lugar del que fueron extraídos y en el que fueron fabricados. Lo zombi y lo fósil nombran esa permanencia de la materia en los medios muertos, y la posibilidad de leer en ellos otros tiempos: objetos del mañana que se vuelven fósiles del futuro. En diálogo con Jussi Parikka."
+      },
+      links: [
+        { label: { en: "Objetos Tecnofuturos", es: "Objetos Tecnofuturos" }, url: "#p/objetos-tecnofuturos" },
+        { label: { en: "Model of a speculative greenhouse for fossil plants", es: "Modelo especulativo de un invernadero para plantas fósiles" }, url: "#p/speculative-greenhouse" }
+      ],
+      link: "",
+      image: "projectsimages/ot-parlante2.webp"
+    },
+    {
+      year: "2022",
+      type: "notes",
+      title: { en: "Matter and agency", es: "Materia y agencia" },
+      text: {
+        en: "Matter is not only a resource or a support: it takes part. Minerals, metals, hormones and waste act in events we usually consider human, and leave traces in the bodies and territories they pass through. This question, which I first worked on through Jane Bennett's notion of thing-power, remains at the center of my practice: how to recognize the active participation of non-human forces in each event.",
+        es: "La materia no es solo recurso ni soporte: participa. Minerales, metales, hormonas y residuos actúan en eventos que solemos considerar humanos, y dejan huellas en los cuerpos y territorios que atraviesan. Esta pregunta, que trabajé por primera vez a partir de la noción de cosa-poder de Jane Bennett, sigue en el centro de mi práctica: cómo reconocer la participación activa de fuerzas no humanas en cada evento."
+      },
+      links: [
+        { label: { en: "Ecosistemas Minerales", es: "Ecosistemas Minerales" }, url: "#p/ecosistemas-minerales" },
+        { label: { en: "Aleaciones vivas", es: "Aleaciones vivas" }, url: "#p/aleaciones-vivas" },
+        { label: { en: "Pill and Fish", es: "Pill and Fish" }, url: "#p/pill-and-fish" }
+      ],
+      link: "",
+      image: "projectsimages/ot-export8.webp"
+    },
+    {
+      year: "2022",
+      type: "notes",
+      title: { en: "Translators", es: "Traductores" },
+      text: {
+        en: "Technical media work as translators between matter and the human: they turn minerals, metals and signals into data, images and sound. A television is also tin, cobalt, copper and gold extracted from somewhere, and the history of media is entangled with that of our cities, their streets and their economic networks. Following this translation backwards, from the image to the mineral, is one of the ways I unpack technologies. In dialogue with Jussi Parikka and Shannon Mattern.",
+        es: "Los medios técnicos funcionan como traductores entre la materia y lo humano: convierten minerales, metales y señales en datos, imágenes y sonido. Un televisor es también estaño, cobalto, cobre y oro extraídos de algún lugar, y la historia de los medios está entrelazada con la de nuestras ciudades, sus calles y sus redes económicas. Seguir esa traducción en sentido inverso, de la imagen al mineral, es una de las formas en que desempaqueto las tecnologías. En diálogo con Jussi Parikka y Shannon Mattern."
+      },
+      links: [
+        { label: { en: "Objetos Tecnofuturos", es: "Objetos Tecnofuturos" }, url: "#p/objetos-tecnofuturos" },
+        { label: { en: "Open Disc Wormhole", es: "Open Disc Wormhole" }, url: "#p/open-disc-wormhole" }
+      ],
+      link: "",
+      image: "projectsimages/ot-diagrama2.webp"
+    },
     {
       year: "2026",
       type: "publication",

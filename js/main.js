@@ -279,6 +279,7 @@ function renderArchive() {
           <div class="entry-text">
             <p>${esc(tx(a.text))}</p>
             ${a.link ? `<a class="see-more" href="${esc(a.link)}"${a.link.startsWith("#") ? "" : ' target="_blank" rel="noopener"'}>${t("open")}</a>` : ""}
+            ${(a.links || []).length ? `<ul class="note-links">${a.links.map(l => `<li><a href="${esc(l.url)}"${String(l.url).startsWith("#") ? "" : ' target="_blank" rel="noopener"'}>→ ${esc(tx(l.label))}</a></li>`).join("")}</ul>` : ""}
           </div>
         </div>
       </div>
