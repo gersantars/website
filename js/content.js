@@ -63,9 +63,7 @@ const SITE = {
     en: [
       "I approach technologies and materials as political beings. A pill, a cable or a television is never just a product: it carries the places it was extracted from, the hands that made it and the bodies it will pass through. My work unfolds these stories, the traces of extraction and desire that stay inside things long after we stop noticing them.",
       "Working with them means acknowledging my own exposure, as a body that takes these pills and uses these devices. But the weight of contamination falls unevenly, most heavily on those who extract, assemble and discard them. In my work, I try to make these complexities visible in space.",
-       "My practice grows from scientific curiosity, DIY methods and material experiments. I treat technologies often seen as inert as living, entangled bodies that leak, 
-   reproduce and age with us. Fiction is the tool I use to imagine other ways these entanglements could go: other reproductive temporalities and forms of care between species and machines. 
-   Perhaps by paying attention to matter, we can find ways to rematerialize and move through the porous boundaries that once separated us."
+       "My practice grows from scientific curiosity, DIY methods and material experiments. I treat technologies often seen as inert as living, entangled bodies that leak, reproduce and age with us. Fiction is the tool I use to imagine other ways these entanglements could go: other reproductive temporalities and forms of care between species and machines. Perhaps by paying attention to matter, we can find ways to rematerialize and move through the porous boundaries that once separated us."
     ],
     es: [
       "Abordo las tecnologías y los materiales como entidades políticas. Una pastilla, un cable o un televisor nunca son solo un producto: llevan consigo los lugares de donde fueron extraídos, las manos que los fabricaron y los cuerpos a través de los cuales pasarán. Mi trabajo despliega estas historias, los rastros de extracción y deseo que permanecen en el interior de las cosas mucho después de que dejamos de prestarles atención.",
