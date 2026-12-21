@@ -61,12 +61,16 @@ const SITE = {
 
   statement: {
     en: [
-      "I approach technology and non-living entities, materials often perceived as inert, as political beings that pass through our bodies and shape shared realities. My work focuses on recognizing these often invisible beings as vessels of time and materialities, unfolding their own stories where technology leaves traces, residues and subtle forms of power. They carry stories of extraction, violence and desire, and working with them requires embracing exposure, contagion and uncertainty as part of the process.",
-      "My practice grows from scientific curiosity, DIY methods and material experiments. I treat technologies often seen as inert as living, entangled bodies that leak, reproduce and age with us. Fiction is the tool I use to imagine other ways these entanglements could go: other reproductive temporalities and forms of care between species and machines. Perhaps by paying attention to matter, we can find ways to rematerialize and move through the porous boundaries that once separated us."
+      "I approach technologies and materials as political beings. A pill, a cable or a television is never just a product: it carries the places it was extracted from, the hands that made it and the bodies it will pass through. My work unfolds these stories, the traces of extraction and desire that stay inside things long after we stop noticing them.",
+      "Working with them means acknowledging my own exposure, as a body that takes these pills and uses these devices. But the weight of contamination falls unevenly, most heavily on those who extract, assemble and discard them. In my work, I try to make these complexities visible in space.",
+       "My practice grows from scientific curiosity, DIY methods and material experiments. I treat technologies often seen as inert as living, entangled bodies that leak, 
+   reproduce and age with us. Fiction is the tool I use to imagine other ways these entanglements could go: other reproductive temporalities and forms of care between species and machines. 
+   Perhaps by paying attention to matter, we can find ways to rematerialize and move through the porous boundaries that once separated us."
     ],
     es: [
-      "Me acerco a la tecnología y a las entidades no vivas, materiales que suelen percibirse como inertes, como seres políticos que atraviesan nuestros cuerpos y dan forma a realidades compartidas. Mi trabajo busca reconocer a estos seres, muchas veces invisibles, como contenedores de tiempo y materialidades, desplegando sus propias historias allí donde la tecnología deja huellas, residuos y formas sutiles de poder. Cargan historias de extracción, violencia y deseo, y trabajar con ellos exige asumir la exposición, el contagio y la incertidumbre como parte del proceso.",
-      "Mi práctica nace de la curiosidad científica, los métodos DIY y la experimentación con materiales. Trato a las tecnologías que suelen verse como inertes como cuerpos vivos y enredados que filtran, se reproducen y envejecen con nosotros. La ficción es la herramienta que uso para imaginar otros rumbos posibles para estos enredos: otras temporalidades reproductivas y otras formas de cuidado entre especies y máquinas. Quizás, prestando atención a la materia, podamos encontrar maneras de rematerializarnos y movernos a través de los límites porosos que alguna vez nos separaron."
+      "Abordo las tecnologías y los materiales como entidades políticas. Una pastilla, un cable o un televisor nunca son solo un producto: llevan consigo los lugares de donde fueron extraídos, las manos que los fabricaron y los cuerpos a través de los cuales pasarán. Mi trabajo despliega estas historias, los rastros de extracción y deseo que permanecen en el interior de las cosas mucho después de que dejamos de prestarles atención.",
+       "Trabajar con ellxs implica reconocer mi propia exposición, como un cuerpo que ingiere estas pastillas y utiliza estos dispositivos. Sin embargo, el peso de la contaminación no se distribuye de manera equitativa; recae con mayor intensidad sobre quienes los extraen, los ensamblan y los desechan. En mi obra, busco hacer visibles estas complejidades en el espacio.",
+      "Mi práctica nace de la curiosidad científica, los métodos DIY y la experimentación con materiales. Trato a las tecnologías que suelen verse como inertes como cuerpos vivos y enredados que filtran, se reproducen y envejecen con nosotrxs. La ficción es la herramienta que uso para imaginar otros rumbos posibles para estos enredos: otras temporalidades reproductivas y otras formas de cuidado entre especies y máquinas. Quizás, prestando atención a la materia, podamos encontrar maneras de rematerializarnos y movernos a través de los límites porosos que alguna vez nos separaron."
     ]
   },
 
@@ -78,48 +82,48 @@ const SITE = {
       title: { en: "Education", es: "Formación" },
       items: [
         { year: "2024–2026", en: "MA Ecology Futures, AKV|St. Joost School of Art and Design / Avans University of Applied Sciences. Den Bosch (NL)", es: "MA Ecology Futures, AKV|St. Joost School of Art and Design / Avans University of Applied Sciences. Den Bosch (NL)" },
-        { year: "2016–2021", en: "Bachelor of Fine Arts (BFA), Major in Painting. Art and Design Faculty, Pontificia Universidad Católica del Perú (PUCP). Lima (PE)", es: "Bachiller en Arte, especialidad de Pintura. Facultad de Arte y Diseño, Pontificia Universidad Católica del Perú (PUCP). Lima (PE)" }
+        { year: "2016–2021", en: "Bachelor of Fine Arts (BFA) and Licentiate in Art (Professional Degree), Major in Painting. Art and Design Faculty, Pontificia Universidad Católica del Perú (PUCP). Lima (PE)", es: "Bachillera y Licenciada en Arte con mención en Pintura. Facultad de Arte y Diseño, Pontificia Universidad Católica del Perú (PUCP). Lima (PE)" }
       ]
     },
     {
       title: { en: "Group Exhibitions & Curation", es: "Exposiciones colectivas y curaduría" },
       items: [
-        { year: "2027", en: "Group exhibition at SIGN projectspace. Groningen (NL) — upcoming", es: "Exposición colectiva en SIGN projectspace. Groningen (NL) — próximamente" },
-        { year: "2026", en: "“Modelo especulativo de plantas fósiles” in Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios. Lima (PE)", es: "“Modelo especulativo de plantas fósiles” en Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios. Lima (PE)" },
-        { year: "2026", en: "“Interspecies Reproductive Technologies” in St. Joost Graduation Show. Breda (NL)", es: "“Interspecies Reproductive Technologies” en St. Joost Graduation Show. Breda (NL)" },
-        { year: "2026", en: "“Dear Fish and the estrogens we used to hold” in I is Another. Den Bosch (NL)", es: "“Dear Fish and the estrogens we used to hold” en I is Another. Den Bosch (NL)" },
-        { year: "2026", en: "“Anatomy of Memory” in Speculative Kitchens, Galerija Novo. Pula (HR)", es: "“Anatomy of Memory” en Speculative Kitchens, Galerija Novo. Pula (HR)" },
-        { year: "2025", en: "“Open Disc Wormhole” in 6th International Biennial of Andorra: L’AndArt25. Andorra", es: "“Open Disc Wormhole” en la 6ta Bienal Internacional de Andorra: L’AndArt25. Andorra (AND)" },
+        { year: "2027", en: "Group exhibition at SIGN projectspace. Groningen, Netherlands (NL) - upcoming", es: "Exposición colectiva en SIGN projectspace. Groningen, Países Bajos (NL) - próximamente" },
+        { year: "2026", en: "“Modelo especulativo de plantas fósiles” in Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios. Lima, Peru (PE)", es: "“Modelo especulativo de plantas fósiles” en Before memories, after dreams, Videoakt Bienal de Arte y Nuevos Medios. Lima, Perú (PE)" },
+        { year: "2026", en: "“Interspecies Reproductive Technologies” in St. Joost Graduation Show. Breda, Netherlands (NL)", es: "“Interspecies Reproductive Technologies” en St. Joost Graduation Show. Breda, Países Bajos (NL)" },
+        { year: "2026", en: "“Dear Fish and the estrogens we used to hold” in I is Another. Den Bosch, Netherlands (NL)", es: "“Dear Fish and the estrogens we used to hold” en I is Another. Den Boschn Países Bajos (NL)" },
+        { year: "2026", en: "“Anatomy of Memory” in Speculative Kitchens, Galerija Novo. Pula, Croatia (HR)", es: "“Anatomy of Memory” en Speculative Kitchens, Galerija Novo. Pula, Croacia (HR)" },
+        { year: "2025", en: "“Open Disc Wormhole” in 6th International Biennial of Andorra: L’AndArt25. Andorra (AND)", es: "“Open Disc Wormhole” en la 6ta Bienal Internacional de Andorra: L’AndArt25. Andorra (AND)" },
         { year: "2024", en: "Curation of the group exhibition De[color]ar, Centro Cultural Micelia. Lima (PE)", es: "Curaduría de la exposición colectiva De[color]ar, Centro Cultural Micelia. Lima (PE)" },
-        { year: "2024", en: "“Objetos Tecnofuturos” in Alarakoso Flow, Steez House. Lima (PE)", es: "“Objetos Tecnofuturos” en Alarakoso Flow, Steez House. Lima (PE)" },
-        { year: "2023", en: "Curation of the group exhibition Habitar, Centro Cultural Micelia. Lima (PE)", es: "Curaduría de la exposición colectiva Habitar, Centro Cultural Micelia. Lima (PE)" },
-        { year: "2023", en: "“Aleaciones vivas” in Tres Canteras Jóvenes Valores, Galería Forum. Lima (PE)", es: "“Aleaciones vivas” en Tres Canteras Jóvenes Valores, Galería Forum. Lima (PE)" },
-        { year: "2022", en: "“Objetos Tecnofuturos” in Exposición de egresados, Centro Cultural PUCP. Lima (PE)", es: "“Objetos Tecnofuturos” en Exposición de egresados, Centro Cultural PUCP. Lima (PE)" },
-        { year: "2022", en: "“Orquidarium” in (No) me importa: Desborde emocional, Reckless Galería. Lima (PE)", es: "“Orquidarium” en (No) me importa: Desborde emocional, Reckless Galería. Lima (PE)" },
-        { year: "2022", en: "“Ecosistemas minerales” in TRAKL/ACERO, Trakl. Lima (PE)", es: "“Ecosistemas minerales” en TRAKL/ACERO, Trakl. Lima (PE)" }
+        { year: "2024", en: "“Objetos Tecnofuturos” in Alarakoso Flow, Steez House. Lima, Peru (PE)", es: "“Objetos Tecnofuturos” en Alarakoso Flow, Steez House. Lima, Perú (PE)" },
+        { year: "2023", en: "Curation of the group exhibition Habitar, Centro Cultural Micelia. Lima, Peru (PE)", es: "Curaduría de la exposición colectiva Habitar, Centro Cultural Micelia. Lima, Perú (PE)" },
+        { year: "2023", en: "“Aleaciones vivas” in Tres Canteras Jóvenes Valores, Galería Forum. Lima, Peru (PE)", es: "“Aleaciones vivas” en Tres Canteras Jóvenes Valores, Galería Forum. Lima, Perú (PE)" },
+        { year: "2022", en: "“Objetos Tecnofuturos” in Exposición de egresados, Centro Cultural PUCP. Lima, Peru (PE)", es: "“Objetos Tecnofuturos” en Exposición de egresados, Centro Cultural PUCP. Lima, Perú (PE)" },
+        { year: "2022", en: "“Orquidarium” in (No) me importa: Desborde emocional, Reckless Galería. Lima, Peru (PE)", es: "“Orquidarium” en (No) me importa: Desborde emocional, Reckless Galería. Lima, Perú (PE)" },
+        { year: "2022", en: "“Ecosistemas minerales” in TRAKL/ACERO, Trakl. Lima, Peru (PE)", es: "“Ecosistemas minerales” en TRAKL/ACERO, Trakl. Lima, Perú (PE)" }
       ]
     },
     {
       title: { en: "Residencies & Prizes", es: "Residencias y premios" },
       items: [
-        { year: "2026", en: "Summer School Stuttgart Inner City. Stuttgart (DE)", es: "Summer School Stuttgart Inner City. Stuttgart (DE)" },
-        { year: "2026", en: "EKP Excellence in Research Award, St. Joost School of Art and Design. Den Bosch (NL)", es: "EKP Excellence in Research Award, St. Joost School of Art and Design. Den Bosch (NL)" },
-        { year: "2026", en: "Speculative Kitchens Workshop Residency, Metamedij. Pula (HR)", es: "Residencia Speculative Kitchens Workshop, Metamedij. Pula (HR)" },
-        { year: "2025", en: "Rethinking the Artist Economy Residency, De Kleine Aarde. Boxtel (NL)", es: "Residencia Rethinking the Artist Economy, De Kleine Aarde. Boxtel (NL)" },
-        { year: "2024", en: "Beca Cobertizo, Cobertizo Art Residency. Jilotepec, Estado de México (MX)", es: "Beca Cobertizo, Residencia de Arte Cobertizo. Jilotepec, Estado de México (MX)" },
-        { year: "2021", en: "Grant for Bachelor thesis, Fondo Extraordinario de Apoyo a la Investigación para Estudiantes (FEAPE), Painting, Faculty of Art and Design, PUCP. Lima (PE)", es: "Subvención para tesis de bachillerato, Fondo Extraordinario de Apoyo a la Investigación para Estudiantes (FEAPE), especialidad de Pintura, Facultad de Arte y Diseño, PUCP. Lima (PE)" },
-        { year: "2021", en: "Second Critics Award, Major in Painting, PUCP. Lima (PE)", es: "Segundo Premio de la Crítica, especialidad de Pintura, PUCP. Lima (PE)" },
-        { year: "2019", en: "Adolfo Winternitz Prize for academic excellence, Major in Painting, PUCP. Lima (PE)", es: "Premio Adolfo Winternitz a la excelencia académica, especialidad de Pintura, PUCP. Lima (PE)" },
-         { year: "2018", en: "Adolfo Winternitz Prize for academic excellence, Major in Painting, PUCP. Lima (PE)", es: "Premio Adolfo Winternitz a la excelencia académica, especialidad de Pintura, PUCP. Lima (PE)" }
+        { year: "2026", en: "Summer School Stuttgart Inner City. Stuttgart, Germany (DE)", es: "Summer School Stuttgart Inner City. Stuttgart, Alemania (DE)" },
+        { year: "2026", en: "EKP Excellence in Research Award, St. Joost School of Art and Design. Den Bosch, Netherlands (NL)", es: "EKP Excellence in Research Award, St. Joost School of Art and Design. Den Bosch, Países Bajos (NL)" },
+        { year: "2026", en: "Speculative Kitchens Workshop Residency, Metamedij. Pula, Croatia (HR)", es: "Residencia Speculative Kitchens Workshop, Metamedij. Pula, Croacia (HR)" },
+        { year: "2025", en: "Rethinking the Artist Economy Residency, De Kleine Aarde. Boxtel, Netherlands (NL)", es: "Residencia Rethinking the Artist Economy, De Kleine Aarde. Boxtel, Países Bajos (NL)" },
+        { year: "2024", en: "Beca Cobertizo, Cobertizo Art Residency. Jilotepec, Estado de México, Mexico (MX)", es: "Beca Cobertizo, Residencia de Arte Cobertizo. Jilotepec, Estado de México, México (MX)" },
+        { year: "2021", en: "Grant for Bachelor thesis, Fondo Extraordinario de Apoyo a la Investigación para Estudiantes (FEAPE), Painting, Faculty of Art and Design, PUCP. Lima, Peru (PE)", es: "Subvención para tesis de bachillerato, Fondo Extraordinario de Apoyo a la Investigación para Estudiantes (FEAPE), especialidad de Pintura, Facultad de Arte y Diseño, PUCP. Lima, Perú (PE)" },
+        { year: "2021", en: "Second Critics Award, Major in Painting, PUCP. Lima, Peru (PE)", es: "Segundo Premio de la Crítica, especialidad de Pintura, PUCP. Lima, Perú (PE)" },
+        { year: "2019", en: "Adolfo Winternitz Prize for academic excellence, Major in Painting, PUCP. Lima, Peru (PE)", es: "Premio Adolfo Winternitz a la excelencia académica, especialidad de Pintura, PUCP. Lima, Perú (PE)" },
+         { year: "2018", en: "Adolfo Winternitz Prize for academic excellence, Major in Painting, PUCP. Lima, Peru (PE)", es: "Premio Adolfo Winternitz a la excelencia académica, especialidad de Pintura, PUCP. Lima, Perú (PE)" }
       ]
     },
     {
       title: { en: "Research & Publications", es: "Investigación y publicaciones" },
       items: [
-        { year: "2025", en: "Essay “Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica”, with Diego Orihuela. Textos Arte, Vol. 10 (peer-reviewed), Faculty of Art and Design, PUCP. Lima (PE). ISSN 2305-9613", es: "Ensayo “Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica”, con Diego Orihuela. Textos Arte, Vol. 10 (revista arbitrada), Facultad de Arte y Diseño, PUCP. Lima (PE). ISSN 2305-9613" },
-        { year: "2024", en: "Essay “Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles” in Constelaciones: Interdisciplinary Congress of Art, Science and Technology, UTEC Press. Lima (PE). ISBN 978-612-48515-7-5", es: "Ensayo “Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles” en Constelaciones: Congreso Interdisciplinario de Arte, Ciencia y Tecnología, UTEC Press. Lima (PE). ISBN 978-612-48515-7-5" },
-        { year: "2023", en: "Essay “Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico” in 3 Laboratorio de Proyectos de Arte y Diseño. Lima (PE). ISBN 978-612-47401-8-3", es: "Ensayo “Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico” en 3 Laboratorio de Proyectos de Arte y Diseño. Lima (PE). ISBN 978-612-47401-8-3" },
-        { year: "2022", en: "Bachelor thesis “Objetos Tecnofuturos: Materia, producción y tiempos fósiles”, PUCP. Lima (PE)", es: "Tesis de bachillerato “Objetos Tecnofuturos: Materia, producción y tiempos fósiles”, PUCP. Lima (PE)" }
+        { year: "2025", en: "Essay “Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica”, with Diego Orihuela. Textos Arte, Vol. 10 (peer-reviewed), Faculty of Art and Design, PUCP. Lima, Peru (PE). ISSN 2305-9613", es: "Ensayo “Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica”, con Diego Orihuela. Textos Arte, Vol. 10 (revista arbitrada), Facultad de Arte y Diseño, PUCP. Lima, Perú (PE). ISSN 2305-9613" },
+        { year: "2024", en: "Essay “Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles” in Constelaciones: Interdisciplinary Congress of Art, Science and Technology, UTEC Press. Lima, Peru (PE). ISBN 978-612-48515-7-5", es: "Ensayo “Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles” en Constelaciones: Congreso Interdisciplinario de Arte, Ciencia y Tecnología, UTEC Press. Lima, Perú (PE). ISBN 978-612-48515-7-5" },
+        { year: "2023", en: "Essay “Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico” in 3 Laboratorio de Proyectos de Arte y Diseño. Lima, Peru (PE). ISBN 978-612-47401-8-3", es: "Ensayo “Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico” en 3 Laboratorio de Proyectos de Arte y Diseño. Lima, Perú (PE). ISBN 978-612-47401-8-3" },
+        { year: "2022", en: "Bachelor thesis “Objetos Tecnofuturos: Materia, producción y tiempos fósiles”, PUCP. Lima, Peru (PE)", es: "Tesis de bachillerato “Objetos Tecnofuturos: Materia, producción y tiempos fósiles”, PUCP. Lima, Perú (PE)" }
       ]
     },
     {
@@ -147,7 +151,7 @@ const SITE = {
     {
       title: { en: "Certifications & Training", es: "Certificaciones y formación complementaria" },
       items: [
-        { year: "2025", en: "Cultural Management, Museo de Arte de Lima (MALI). Lima (PE)", es: "Gestión Cultural, Museo de Arte de Lima (MALI). Lima (PE)" },
+        { year: "2025", en: "Diploma in Cultural Management, Museo de Arte de Lima (MALI). Lima (PE)", es: "Programa de especialización en Gestión Cultural, Museo de Arte de Lima (MALI). Lima (PE)" },
         { year: "2024", en: "SMEs Management, Universidad del Pacífico. Lima (PE)", es: "Gestión de MYPES, Universidad del Pacífico. Lima (PE)" },
         { year: "2021", en: "Digital Systems Applications in Electronic Arts, PUCP. Lima (PE)", es: "Aplicaciones de Sistemas Digitales en Artes Electrónicas, PUCP. Lima (PE)" }
       ]
@@ -536,7 +540,6 @@ const SITE = {
             { src: "projectsimages/ot-export6.webp", alt: { en: "Acrylic box among paper reels", es: "Caja de acrílico entre bobinas de papel" }, caption: { en: "Box 4. Acrylic box with the map of the intervened places", es: "Caja 4. Caja de acrílico con el mapa de los lugares intervenidos" } },
             { src: "projectsimages/ot-export7.webp", alt: { en: "Acrylic box with the resin stone inside", es: "Caja de acrílico con la piedra de resina dentro" } },
             { src: "projectsimages/ot-export8.webp", alt: { en: "Resin stone with electronic waste", es: "Piedra de resina con residuos electrónicos" } },
-            { src: "projectsimages/ot-export9.webp", alt: { en: "Resin stone on a steel table", es: "Piedra de resina sobre mesa de acero" } },
             { src: "projectsimages/tecnofuturos8.webp", alt: { en: "Stone, resin and electronic waste", es: "Piedra, resina y residuos electrónicos" } }
           ]
         }
