@@ -52,10 +52,10 @@ const SITE = {
      --------------------------------------------------------- */
   bio: {
     en: [
-      "Geraldine Santillana Armas (Lima, 1998) is a Peruvian visual artist and researcher working with art-science practices. Her practice unpacks technologies and materials, approaching them as bodies that leak, reproduce and age with us, through installations, videos and diagrams. She holds an MA in Ecology Futures from AKV|St. Joost (NL), where she received the EKP Excellence in Research Award 2026, and a BFA in Painting from Pontifical Catholic University of Peru (Lima). She also has experience in cultural management, curation, and teaching."
+      "Geraldine Santillana Armas (Lima, 1998) is a Peruvian visual artist and researcher working with art-science practices. Her practice unpacks technologies and materials, approaching them as bodies that leak, reproduce and age with us, through installations, videos and diagrams. She holds an MA in Ecology Futures from AKV|St. Joost (Netherlands), where she received the EKP Excellence in Research Award 2026, and a BFA in Painting from Pontifical Catholic University of Peru (Peru). She also has experience in cultural management, curation, and teaching."
     ],
     es: [
-      "Geraldine Santillana Armas (Lima, 1998) es una artista visual e investigadora peruana que trabaja en la intersección entre el arte y la ciencia. Su práctica explora tecnologías y materiales, abordándolos como cuerpos que presentan fugas, se reproducen y envejecen junto a nosotros, a través de instalaciones, vídeos y diagramas. Cuenta con un máster en *Ecology Futures* por la AKV|St. Joost (Países Bajos) —donde recibió el premio *EKP Excellence in Research Award 2026*— y una licenciatura en Pintura por la Pontificia Universidad Católica del Perú (Lima). Asimismo, posee experiencia en gestión cultural, curaduría y docencia."
+      "Geraldine Santillana Armas (Lima, 1998) es una artista visual e investigadora peruana que trabaja en la intersección entre el arte y la ciencia. Su práctica explora tecnologías y materiales, abordándolos como cuerpos que presentan fugas, se reproducen y envejecen junto a nosotros, a través de instalaciones, vídeos y diagramas. Cuenta con un máster en Ecology Futures por la AKV|St. Joost (Países Bajos), donde recibió el premio EKP Excellence in Research Award 2026, y una licenciatura en Pintura por la Pontificia Universidad Católica del Perú (Perú). Asimismo, posee experiencia en gestión cultural, curaduría y docencia."
     ]
   },
 
