@@ -147,7 +147,7 @@ function countBy(list, key) {
 function mediaHtml(images, videos, fallbackTitle) {
   const v = (videos || []).map(x => {
     const src = embedUrl(x.url);
-    return src ? `<figure class="video"><div class="video-frame"><iframe src="${esc(src)}" title="${esc(tx(x.title) || fallbackTitle)}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>${tx(x.title) ? `<figcaption>${esc(tx(x.title))}</figcaption>` : ""}</figure>` : "";
+    return src ? `<figure class="video"><div class="video-frame"><iframe src="${esc(src)}" title="${esc(tx(x.title) || fallbackTitle)}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; xr-spatial-tracking" allowfullscreen></iframe></div>${tx(x.title) ? `<figcaption>${esc(tx(x.title))}</figcaption>` : ""}</figure>` : "";
   }).join("");
   const i = (images || []).map(im => `<figure><img src="${esc(im.src)}" alt="${esc(tx(im.alt))}" loading="lazy">${tx(im.caption) ? `<figcaption>${esc(tx(im.caption))}</figcaption>` : ""}</figure>`).join("");
   return v + i;
@@ -302,8 +302,11 @@ function renderArchive() {
 function embedUrl(url) {
   let m = String(url).match(/vimeo\.com\/(?:video\/)?(\d+)/);
   if (m) return `https://player.vimeo.com/video/${m[1]}`;
-  m = String(url).match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})/);
+  m = String(url).match(/(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([\w-]{6,})/);
   if (m) return `https://www.youtube-nocookie.com/embed/${m[1]}`;
+  // Sketchfab: visor 3D (enlace del modelo, ej. sketchfab.com/3d-models/nombre-<id>)
+  m = String(url).match(/sketchfab\.com\/(?:3d-models\/[\w-]*?-|models\/)([0-9a-f]{32})/i);
+  if (m) return `https://sketchfab.com/models/${m[1]}/embed?autostart=0&ui_theme=dark&dnt=1`;
   return "";
 }
 /* ---------- sections & routing ---------- */

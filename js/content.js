@@ -546,22 +546,106 @@ const SITE = {
     {
       id: "ecosistemas-minerales",
       thumb: "projectsimages/thumbs/ecosistemas-minerales.webp",   // miniatura de la tabla
-      year: "2020–2021",
+      year: "2020",
       category: "individual",
       title: { en: "Ecosistemas Minerales", es: "Ecosistemas Minerales" },
-      keywords: { en: "Silicon // Ecosystem // Matter", es: "Silicio // Ecosistema // Materia" },
+      keywords: { en: "Silicon // Non-living beings // Matter", es: "Silicio // Seres no vivos // Materia" },
       long: {
-        en: "From the dust in our flesh come minerals that return to the earth. The layers settle and return to our hands transformed into technological matter. What if what moves us is nothing more than the collaboration of these agents in deep strata that pulsate under our skin?",
-        es: "Del polvo de nuestra carne surgen minerales que regresan a la tierra. Las capas se asientan y vuelven a nuestras manos transformadas en materia tecnológica. ¿Y si lo que nos mueve no fuera más que la colaboración de estos agentes en estratos profundos que pulsan bajo nuestra piel?"
+        en: "Faced with a cybermedia context, in which the sophistication of technology enters human life, it is necessary to rethink the role of the technological components that surround us as part of a complex system beyond their use. These, in turn, could act as catalysts for sustainable thinking between human and non-human agencies. Silicon is the central axis of this project, an installation based on the relationships generated from the raw material and as technology. Matter expands between woven sediments, whispers in code between circuits and rocks, and reappears as an invading agent in our body.\n\nFrom the dust in our flesh come minerals that return to the earth. The layers settle and return to our hands transformed into technological matter. What if what moves us is nothing more than the collaboration of these agents in deep strata that pulsate under our skin?\n\nA virtual installation made during the pandemic, composed of four pieces: a 3D visualization, two sensors made with Arduino, an artbook and a series of four posters.",
+        es: "Frente a un contexto de cybermedia, en el que la sofisticación de la tecnología ingresa en la vida humana, es necesario repensar el rol de los componentes tecnológicos que nos rodean como parte de un sistema complejo más allá de su utilización. Estos, a su vez, apuntarían a funcionar como catalizadores para un pensamiento sostenible entre agencias humanas y no humanas. El silicio se posiciona como el eje central de este proyecto, una instalación a partir de las relaciones generadas desde la materia en bruto y como tecnología. La materia se expande entre sedimentos tejidos, susurra en código entre circuitos y rocas, y reaparece como un agente invasor en nuestro cuerpo.\n\nDel polvo de nuestra carne surgen minerales que regresan a la tierra. Las capas se asientan y vuelven a nuestras manos transformadas en materia tecnológica. ¿Y si lo que nos mueve no fuera más que la colaboración de estos agentes en estratos profundos que pulsan bajo nuestra piel?\n\nUna instalación virtual realizada durante la pandemia, compuesta por cuatro piezas: una visualización 3D, dos sensores armados con Arduino, un libro de artista y una serie de cuatro afiches."
       },
       credits: {
+        medium:    { en: "Virtual installation: 3D model, Arduino circuits, artbook, posters", es: "Instalación virtual: modelo 3D, circuitos Arduino, libro de artista, afiches" },
         exhibited: { en: "TRAKL/ACERO, Trakl, Lima (PE), 2022", es: "TRAKL/ACERO, Trakl, Lima (PE), 2022" }
       },
-      links: [],
+      links: [
+        { label: { en: "3D model on Sketchfab", es: "Modelo 3D en Sketchfab" }, url: "https://sketchfab.com/3d-models/ecosistemas-minerales-2020-instalacion-da92ee2e6c9542e2a7a5c6ef29f5a9d7" }
+      ],
       videos: [],
       images: [
-        { src: "projectsimages/ecosistemasminerales1.webp", alt: { en: "Ecosistemas Minerales, view of the installation space", es: "Ecosistemas Minerales, vista del espacio de la instalación" } },
-        { src: "projectsimages/ecosistemasminerales2.webp", alt: { en: "Ecosistemas Minerales, detail", es: "Ecosistemas Minerales, detalle" } }
+        { src: "projectsimages/eco-diagrama.webp", alt: { en: "Diagram of the four pieces of the installation", es: "Diagrama de las cuatro piezas de la instalación" }, caption: { en: "The four pieces of the installation", es: "Las cuatro piezas de la instalación" } }
+      ],
+      pieces: [
+        {
+          title: { en: "3D visualization", es: "Visualización 3D" },
+          year: "2020",
+          medium: { en: "Virtual installation, 3D model", es: "Instalación virtual, modelo 3D" },
+          text: {
+            en: "The complete installation, built as a 3D model during the pandemic. Drag to move around the space.",
+            es: "La instalación completa, construida como modelo 3D durante la pandemia. Arrastra para recorrer el espacio."
+          },
+          videos: [ { url: "https://sketchfab.com/3d-models/ecosistemas-minerales-2020-instalacion-da92ee2e6c9542e2a7a5c6ef29f5a9d7", title: { en: "Ecosistemas minerales (2020). 3D model, Sketchfab", es: "Ecosistemas minerales (2020). Modelo 3D, Sketchfab" } } ],
+          images: [
+            { src: "projectsimages/eco-3d-1.webp", alt: { en: "Render of the virtual installation", es: "Render de la instalación virtual" } },
+            { src: "projectsimages/eco-3d-2.webp", alt: { en: "Render of the virtual installation with posters", es: "Render de la instalación virtual con afiches" } }
+          ]
+        },
+        {
+          title: { en: "Girasol y Theremin", es: "Girasol y Theremin" },
+          year: "2020",
+          medium: { en: "Two Arduino circuits and projection of the microscopic view of minerals containing silicon. 15 × 15 × 10 cm and 20 × 15 × 10 cm", es: "Dos circuitos Arduino y proyección de la vista microscópica de minerales que contienen silicio. 15 × 15 × 10 cm y 20 × 15 × 10 cm" },
+          text: {
+            en: "A pair of light-sensitive Arduino sensors, built from open tutorials shared online: one emits sound, the other follows the light like a solar panel. Both react to videos of the microscopic image of silicon minerals, distorted through code. Technological silicon in the Arduino and raw silicon in the image hold an intimate conversation in a language only the sensors can read.",
+            es: "Un par de sensores Arduino sensibles a la luz, construidos a partir de tutoriales abiertos compartidos en internet: uno emite sonido y el otro sigue la luz como un panel solar. Ambos reaccionan a videos de la imagen microscópica de minerales de silicio, distorsionada a través del código. El silicio tecnológico del Arduino y el silicio en bruto de la imagen sostienen una conversación íntima en un lenguaje que solo los sensores pueden leer."
+          },
+          videos: [ { url: "https://youtu.be/LsNO2GLnKGw" } ],
+          images: [
+            { src: "projectsimages/eco-girasol.webp", alt: { en: "Girasol, Arduino sensor with projection", es: "Girasol, sensor Arduino con proyección" } },
+            { src: "projectsimages/eco-theremin.webp", alt: { en: "Theremin, Arduino sensor with projection", es: "Theremin, sensor Arduino con proyección" } }
+          ]
+        },
+        {
+          title: { en: "Si 14", es: "Si 14" },
+          year: "2020",
+          medium: { en: "Artbook with diagrams and visual results of the project, 20 × 20 cm", es: "Libro de artista con diagramas y resultados visuales del proyecto, 20 × 20 cm" },
+          text: {
+            en: "The non-human narratives of the project, gathered in a publication.",
+            es: "Las narrativas no humanas del proyecto, reunidas en una publicación."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/eco-si14-1.webp", alt: { en: "Open pages of the artbook Si 14", es: "Páginas abiertas del libro Si 14" } },
+            { src: "projectsimages/eco-si14-2.webp", alt: { en: "Pages of Si 14", es: "Páginas de Si 14" } }
+          ],
+          links: []
+        },
+        {
+          title: { en: "S/T", es: "S/T" },
+          year: "2020",
+          medium: { en: "Series of four posters", es: "Serie de cuatro afiches" },
+          text: {
+            en: "Four posters that propose silicon as an infectious agent: Expedition/Navigation, Extraction/Contagion, Invasion/Replication, Liberation.",
+            es: "Cuatro afiches que proponen el silicio como un agente infeccioso: Expedición/Navegación, Extracción/Contagio, Invasión/Replicación, Liberación."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/eco-afiche1.webp", alt: { en: "Poster Expedition/Navigation", es: "Afiche Expedición/Navegación" }, caption: { en: "Expedition/Navigation", es: "Expedición/Navegación" } },
+            { src: "projectsimages/eco-afiche2.webp", alt: { en: "Poster Extraction/Contagion", es: "Afiche Extracción/Contagio" }, caption: { en: "Extraction/Contagion", es: "Extracción/Contagio" } },
+            { src: "projectsimages/eco-afiche3.webp", alt: { en: "Poster Invasion/Replication", es: "Afiche Invasión/Replicación" }, caption: { en: "Invasion/Replication", es: "Invasión/Replicación" } },
+            { src: "projectsimages/eco-afiche4.webp", alt: { en: "Poster Liberation", es: "Afiche Liberación" }, caption: { en: "Liberation", es: "Liberación" } }
+          ]
+        }
+      ]
+    },
+    {
+      id: "400-blossoms",
+      thumb: "projectsimages/thumbs/400-blossoms.webp",   // miniatura de la tabla
+      year: "2020",
+      category: "collective",
+      title: { en: "400 Blossoms", es: "400 Blossoms" },
+      keywords: { en: "Identity // Ecosystem // Technology", es: "Identidad // Ecosistema // Tecnología" },
+      long: {
+        en: "400 Blossoms is a compilation of 400 YouTube videos from different communities created on the platform: ASMR, makeup, music YouTubers, bondage, animals, reviews and video games, among others. The virtual plane becomes a place where more and more people seek to show themselves and find community. This mapping of performances within alternative spaces shows the non-homogeneity within identities and communities.",
+        es: "400 Blossoms es una compilación de 400 videos de YouTube de distintas comunidades creadas en la plataforma: ASMR, maquillaje, youtubers musicales, bondage, animales, reseñas y videojuegos, entre otros. El plano virtual se vuelve un lugar en el que cada vez más personas buscan mostrarse y encontrar comunidad. Este mapeo de performances dentro de espacios alternativos muestra la heterogeneidad dentro de las identidades y comunidades."
+      },
+      credits: {
+        medium: { en: "Video, 59’’", es: "Video, 59’’" },
+        team:   { en: "BEVY Colectivo: Yesareth Zorilla, Jimena Laguna, Sofía Sotomayor and Geraldine Santillana", es: "BEVY Colectivo: Yesareth Zorilla, Jimena Laguna, Sofía Sotomayor y Geraldine Santillana" }
+      },
+      links: [],
+      videos: [ { url: "https://www.youtube.com/watch?v=1CfKujsA4Ak" } ],
+      images: [
+        { src: "projectsimages/blossoms1.webp", alt: { en: "Grid of stills from 400 YouTube videos", es: "Cuadrícula de fotogramas de 400 videos de YouTube" } }
       ],
       pieces: []
     },
@@ -571,21 +655,67 @@ const SITE = {
       year: "2019",
       category: "individual",
       title: { en: "Orquidarium", es: "Orquidarium" },
-      keywords: { en: "Orchids // Nature // Beauty", es: "Orquídeas // Naturaleza // Belleza" },
+      keywords: { en: "Orchids // Beauty // Anthropocentrism", es: "Orquídeas // Belleza // Antropocentrismo" },
       long: {
-        en: "The world of orchids becomes a case study to discuss issues such as conservation, beauty and anthropocentrism. Orchids have been objects of contemplation, consumption and reproduction since the beginning of European colonialism, finally becoming exotic objects brought to other territories to be domesticated.",
-        es: "El mundo de las orquídeas se convierte en un caso de estudio para discutir temas como la conservación, la belleza y el antropocentrismo. Desde el inicio del colonialismo europeo, las orquídeas han sido objetos de contemplación, consumo y reproducción, hasta convertirse en objetos exóticos llevados a otros territorios para ser domesticados."
+        en: "The world of orchids becomes a case study to discuss issues such as conservation, beauty and anthropocentrism. Orchids have been objects of contemplation, consumption and reproduction since the beginning of European colonialism, finally becoming exotic objects brought to other territories to be domesticated.\n\nOrquidarium unfolds in three moments: hybridization, conservation and contemplation. Each one shows a form of human control over the orchid, and a way in which the orchid, or what grows on it, escapes that control.",
+        es: "El mundo de las orquídeas se convierte en un caso de estudio para discutir temas como la conservación, la belleza y el antropocentrismo. Desde el inicio del colonialismo europeo, las orquídeas han sido objetos de contemplación, consumo y reproducción, hasta convertirse en objetos exóticos llevados a otros territorios para ser domesticados.\n\nOrquidarium se plantea en tres momentos: hibridación, conservación y contemplación. Cada uno muestra una forma de control humano sobre la orquídea, y una manera en que la orquídea, o lo que crece en ella, escapa a ese control."
       },
       credits: {
+        medium:    { en: "Installation. Acrylic plates, fungal cultures, paper, surgical tubes and water", es: "Instalación. Placas de acrílico, cultivos de hongos, papel, tubos quirúrgicos y agua" },
+        place:     { en: "Pontificia Universidad Católica del Perú, Lima (PE), 2019", es: "Pontificia Universidad Católica del Perú, Lima (PE), 2019" },
         exhibited: { en: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022", es: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022" }
       },
       links: [],
-      videos: [],
+      videos: [ { url: "https://vimeo.com/899276129" } ],
       images: [
-        { src: "projectsimages/orquidarium2.webp", alt: { en: "Orquidarium", es: "Orquidarium" } },
-        { src: "projectsimages/orquidarium1.webp", alt: { en: "Orquidarium, detail", es: "Orquidarium, detalle" } }
+        { src: "projectsimages/orq-instalacion.webp", alt: { en: "Orquidarium, installation view", es: "Orquidarium, vista de la instalación" }, caption: { en: "From left to right: genealogy of acrylic plates and surgical tubes, reliquary with acrylic plates, reliquary with a paper orchid covered with agar and fungal cultures", es: "De izquierda a derecha: genealogía de placas de acrílico y tubos quirúrgicos, relicario con placas de acrílico y relicario con una orquídea de papel cubierta de agar y cultivos de hongos" } }
       ],
-      pieces: []
+      pieces: [
+        {
+          title: { en: "Hybridization: genealogy", es: "Hibridación: genealogía" },
+          year: "2019",
+          medium: { en: "Genealogy of the hybrid orchid Bratonia Kauai's Choice (204 × 105 cm), 11 transparent acrylic plates (21 × 21 × 1.5 cm), surgical tubes, colored ice", es: "Genealogía de la orquídea híbrida Bratonia Kauai's Choice (204 × 105 cm), 11 placas de acrílico transparente (21 × 21 × 1,5 cm), tubos quirúrgicos, hielo de colores" },
+          text: {
+            en: "A genealogy of the hybrid species Bratonia Kauai's Choice, made of acrylic plates shaped like each parent species. Colored ice melts and runs through surgical tubes until it reaches the hybrid: the need to preserve the shape of the orchid. The failures and drips in the tube system reflect an emancipatory vision against these mechanisms of manipulation.",
+            es: "Una genealogía de la especie híbrida Bratonia Kauai's Choice, hecha de placas de acrílico con la forma de cada especie progenitora. El hielo de colores se derrite y recorre tubos quirúrgicos hasta llegar al híbrido: la necesidad de preservar la forma de la orquídea. Las fallas y goteos del sistema de tubos reflejan una visión emancipadora frente a estos mecanismos de manipulación."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/orq-proceso3.webp", alt: { en: "Genealogy of acrylic plates and surgical tubes", es: "Genealogía de placas de acrílico y tubos quirúrgicos" } },
+            { src: "projectsimages/orq-proceso1.webp", alt: { en: "Detail of acrylic plates and tubes", es: "Detalle de placas de acrílico y tubos" } },
+            { src: "projectsimages/orq-proceso2.webp", alt: { en: "Detail of surgical tubes with colored water", es: "Detalle de tubos quirúrgicos con agua de color" } },
+            { src: "projectsimages/orq-genealogia.webp", alt: { en: "Diagram of the genealogy of Bratonia Kauai's Choice", es: "Diagrama de la genealogía de Bratonia Kauai's Choice" }, caption: { en: "Diagram of the Bratonia Kauai's Choice genealogy", es: "Diagrama de la genealogía de Bratonia Kauai's Choice" } }
+          ]
+        },
+        {
+          title: { en: "Conservation: reliquary", es: "Conservación: relicario" },
+          year: "2019",
+          medium: { en: "Glass reliquary, 65 × 27 × 27 cm", es: "Relicario de vidrio, 65 × 27 × 27 cm" },
+          text: {
+            en: "A reliquary that preserves three frozen species, ready to be acquired.",
+            es: "Un relicario que conserva tres especies congeladas, listas para ser adquiridas."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/orq-relicario.webp", alt: { en: "Glass reliquary", es: "Relicario de vidrio" } },
+            { src: "projectsimages/orquidarium1.webp", alt: { en: "Orquidarium, detail", es: "Orquidarium, detalle" } }
+          ]
+        },
+        {
+          title: { en: "Contemplation: paper orchid with mold", es: "Contemplación: orquídea de papel con moho" },
+          year: "2019",
+          medium: { en: "Aluminum wire and paper sculpture covered with potato dextrose agar and fungal cultures, 40 × 20 × 12 cm", es: "Escultura de alambre de aluminio y papel cubierta con agar papa dextrosa y cultivos de hongos, 40 × 20 × 12 cm" },
+          text: {
+            en: "The fungus Botrytis cinerea, an undesirable agent that makes orchids sick, is what forms the beauty of the orchid in this piece: another emancipatory vision in the face of human control.",
+            es: "El hongo Botrytis cinerea, un agente indeseable que enferma a las orquídeas, es el que forma la belleza de la orquídea en esta pieza: otra visión emancipadora frente al control humano."
+          },
+          videos: [],
+          images: [
+            { src: "projectsimages/orq-escultura-moho.webp", alt: { en: "Paper orchid sculpture with mold", es: "Escultura de orquídea de papel con moho" } },
+            { src: "projectsimages/orq-dibujo-alambre.webp", alt: { en: "Aluminum wire structure of the sculpture", es: "Estructura de alambre de aluminio de la escultura" }, caption: { en: "Process documentation: aluminum structure", es: "Documentación de proceso: estructura de aluminio" } }
+          ]
+        }
+      ]
     },
     {
       id: "fragile",
