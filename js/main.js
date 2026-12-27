@@ -133,7 +133,7 @@ function renderFilter(box, sub, cats, current, onPick, counts) {
   box.innerHTML = shown.map(c => `<button data-filter="${c}" class="${c === current ? "active" : ""}">${t(c)}</button>`).join("");
   $$("button", box).forEach(b => b.addEventListener("click", () => onPick(b.dataset.filter)));
   // subtítulo de la barra: también clicable
-  sub.innerHTML = shown.map(c => `<a href="#" data-filter="${c}">${t(c)}</a>`).join(" / ");
+  sub.innerHTML = shown.map(c => `<a href="#" data-filter="${c}" class="${c === current ? "current" : ""}">${t(c)}</a>`).join("");
   $$("a", sub).forEach(a => a.addEventListener("click", e => {
     e.preventDefault();
     onPick(a.dataset.filter);
