@@ -22,10 +22,10 @@ const SITE = {
      link: a dónde lleva el pie de imagen (un proyecto, por ejemplo)
      --------------------------------------------------------- */
   cover: {
-    video: "videos/about-background3.mp4",         // video de fondo en movimiento
-    poster: "aboutimages/about-poster.webp",       // imagen mientras carga el video
+    video: "videos/nematodes-loop.mp4",            // video de fondo en movimiento
+    poster: "aboutimages/nematodes-poster.webp",   // imagen mientras carga el video
     fill: true,                                    // true = el video llena toda la portada; false = centrado sobre negro
-    dim: 0.38,                                     // cuánto se oscurece el video (0 = nada, 1 = negro)
+    dim: 0.45,                                     // cuánto se oscurece el video (0 = nada, 1 = negro)
     image: "",                                     // o una imagen en lugar del video
     overlay: "aboutimages/non-instructions-overlay.webp",  // diagrama encima ("" para quitarlo)
     alt: { en: "Diagram Non-instructions for using your tablet dispenser over a moving background", es: "Diagrama Non-instructions for using your tablet dispenser sobre un fondo en movimiento" },
