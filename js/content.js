@@ -745,52 +745,6 @@ const SITE = {
      --------------------------------------------------------- */
   archive: [
     {
-      year: "2022",
-      type: "notes",
-      title: { en: "Zombies / Fossils", es: "Zombis / Fósiles" },
-      text: {
-        en: "Media never fully die. A discarded television, a broken machine or a mineralized component keeps a conversation going in the background: they still have agency, and their skeletons hold information about the place they were extracted from and the place they were made. Zombie and fossil name this persistence of matter in dead media, and the possibility of reading other times in them: objects of tomorrow that become fossils of the future. In dialogue with Jussi Parikka.",
-        es: "Los medios no mueren del todo. Un televisor desechado, una máquina averiada o un componente mineralizado mantienen una conversación en segundo plano: aún tienen agencia, y sus esqueletos conservan información del lugar del que fueron extraídos y en el que fueron fabricados. Lo zombi y lo fósil nombran esa permanencia de la materia en los medios muertos, y la posibilidad de leer en ellos otros tiempos: objetos del mañana que se vuelven fósiles del futuro. En diálogo con Jussi Parikka."
-      },
-      links: [
-        { label: { en: "Objetos Tecnofuturos", es: "Objetos Tecnofuturos" }, url: "#p/objetos-tecnofuturos" },
-        { label: { en: "Model of a speculative greenhouse for fossil plants", es: "Modelo especulativo de un invernadero para plantas fósiles" }, url: "#p/speculative-greenhouse" }
-      ],
-      link: "",
-      image: "projectsimages/ot-parlante2.webp"
-    },
-    {
-      year: "2022",
-      type: "notes",
-      title: { en: "Matter and agency", es: "Materia y agencia" },
-      text: {
-        en: "Matter is not only a resource or a support: it takes part. Minerals, metals, hormones and waste act in events we usually consider human, and leave traces in the bodies and territories they pass through. This question, which I first worked on through Jane Bennett's notion of thing-power, remains at the center of my practice: how to recognize the active participation of non-human forces in each event.",
-        es: "La materia no es solo recurso ni soporte: participa. Minerales, metales, hormonas y residuos actúan en eventos que solemos considerar humanos, y dejan huellas en los cuerpos y territorios que atraviesan. Esta pregunta, que trabajé por primera vez a partir de la noción de cosa-poder de Jane Bennett, sigue en el centro de mi práctica: cómo reconocer la participación activa de fuerzas no humanas en cada evento."
-      },
-      links: [
-        { label: { en: "Ecosistemas Minerales", es: "Ecosistemas Minerales" }, url: "#p/ecosistemas-minerales" },
-        { label: { en: "Aleaciones vivas", es: "Aleaciones vivas" }, url: "#p/aleaciones-vivas" },
-        { label: { en: "Pill and Fish", es: "Pill and Fish" }, url: "#p/pill-and-fish" }
-      ],
-      link: "",
-      image: "projectsimages/ot-export8.webp"
-    },
-    {
-      year: "2022",
-      type: "notes",
-      title: { en: "Translators", es: "Traductores" },
-      text: {
-        en: "Technical media work as translators between matter and the human: they turn minerals, metals and signals into data, images and sound. A television is also tin, cobalt, copper and gold extracted from somewhere, and the history of media is entangled with that of our cities, their streets and their economic networks. Following this translation backwards, from the image to the mineral, is one of the ways I unpack technologies. In dialogue with Jussi Parikka and Shannon Mattern.",
-        es: "Los medios técnicos funcionan como traductores entre la materia y lo humano: convierten minerales, metales y señales en datos, imágenes y sonido. Un televisor es también estaño, cobalto, cobre y oro extraídos de algún lugar, y la historia de los medios está entrelazada con la de nuestras ciudades, sus calles y sus redes económicas. Seguir esa traducción en sentido inverso, de la imagen al mineral, es una de las formas en que desempaqueto las tecnologías. En diálogo con Jussi Parikka y Shannon Mattern."
-      },
-      links: [
-        { label: { en: "Objetos Tecnofuturos", es: "Objetos Tecnofuturos" }, url: "#p/objetos-tecnofuturos" },
-        { label: { en: "Open Disc Wormhole", es: "Open Disc Wormhole" }, url: "#p/open-disc-wormhole" }
-      ],
-      link: "",
-      image: "projectsimages/ot-diagrama2.webp"
-    },
-    {
       year: "2026",
       type: "publication",
       title: { en: "Interspecies Reproductive Technologies: Pill and Fish (MA thesis)", es: "Interspecies Reproductive Technologies: Pill and Fish (tesis de maestría)" },

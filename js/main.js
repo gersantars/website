@@ -29,7 +29,7 @@ const UI = {
 };
 
 const PROJECT_CATS = ["individual", "collective", "mediation"];
-const ARCHIVE_TYPES = ["publication", "diagram", "notes"];
+const ARCHIVE_TYPES = ["publication", "diagram"];
 
 let lang = "en";
 const state = { projectFilter: "all", archiveFilter: "all", openProject: null, openArchive: null };
