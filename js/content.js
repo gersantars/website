@@ -37,7 +37,6 @@ const SITE = {
      PALABRAS CLAVE · línea que corre arriba de la página
      --------------------------------------------------------- */
   news: [
-    { en: "research-based practice",  es: "práctica basada en investigación" },
     { en: "art & science",            es: "arte y ciencia" },
     { en: "more than human narratives",     es: "narrativas más que humanas" },
     { en: "matter & agency", es: "materia y agencia" },
