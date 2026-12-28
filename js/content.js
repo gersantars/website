@@ -406,7 +406,9 @@ const SITE = {
           text: { en: "Tres Canteras, Galería Forum, Lima (PE).", es: "Tres Canteras, Galería Forum, Lima (PE)." },
           videos: [],
           images: [
-            { src: "projectsimages/aleaciones1.webp", alt: { en: "Copper plant sculpture on a light table", es: "Escultura vegetal de cobre sobre mesa de luz" } }
+            { src: "projectsimages/aleaciones1.webp", alt: { en: "Copper plant sculpture on a light table", es: "Escultura vegetal de cobre sobre mesa de luz" } },
+            { src: "projectsimages/aleaciones-pteridium2.webp", alt: { en: "Pteridium Cuprum, copper fern sculpture on an acrylic plate", es: "Pteridium Cuprum, escultura de helecho de cobre sobre una placa de acrílico" } },
+            { src: "projectsimages/aleaciones-pteridium1.webp", alt: { en: "Pteridium Cuprum seen from the side, above the light table", es: "Pteridium Cuprum vista de lado, sobre la mesa de luz" } }
           ]
         },
         {
@@ -432,7 +434,14 @@ const SITE = {
           },
           videos: [],
           images: [
-            { src: "projectsimages/aleaciones6.webp", alt: { en: "Photographs of the selected plant species", es: "Fotografías de las especies vegetales seleccionadas" } }
+            { src: "projectsimages/aleaciones6.webp", alt: { en: "Photographs of the selected plant species", es: "Fotografías de las especies vegetales seleccionadas" } },
+            { src: "projectsimages/aleaciones-proc2.webp", alt: { en: "Copper wires growing crystals in a blue solution", es: "Alambres de cobre formando cristales en una solución azul" }, caption: { en: "Copper wires immersed in liquid for electroforming, a technique used for jewelry", es: "Alambres de cobre sumergidos en líquido para electroformado, una técnica usada en joyería" } },
+            { src: "projectsimages/aleaciones-proc1.webp", alt: { en: "Black wire roots in a tray with blue crystals", es: "Raíces de alambre negro en una bandeja con cristales azules" } },
+            { src: "projectsimages/aleaciones-proc3.webp", alt: { en: "Flowers covered with electroformed copper", es: "Flores cubiertas de cobre electroformado" } },
+            { src: "projectsimages/aleaciones-proc4.webp", alt: { en: "Fern hanging over a container of blue solution", es: "Helecho colgando sobre un recipiente con solución azul" } },
+            { src: "projectsimages/aleaciones-papel1.webp", alt: { en: "Bowl of green pulp made from plant remains", es: "Bol con pulpa verde hecha de restos vegetales" }, caption: { en: "Handmade paper with plant remains and copper", es: "Papel artesanal con restos vegetales y cobre" } },
+            { src: "projectsimages/aleaciones-papel2.webp", alt: { en: "Sheet of handmade paper", es: "Hoja de papel artesanal" } },
+            { src: "projectsimages/aleaciones-papel3.webp", alt: { en: "Close-up of the handmade paper texture", es: "Primer plano de la textura del papel artesanal" } }
           ]
         }
       ]
@@ -457,10 +466,11 @@ const SITE = {
       links: [
         { label: { en: "Bachelor thesis (PUCP repository)", es: "Tesis de bachillerato (repositorio PUCP)" }, url: "http://hdl.handle.net/20.500.12404/23079" }
       ],
-      videos: [],
+      videos: [ { url: "https://vimeo.com/900271687" } ],
       images: [
         { src: "projectsimages/ot-hangar1.webp", alt: { en: "Warehouse in Zapallal at night", es: "Almacén en Zapallal de noche" }, caption: { en: "Warehouse in Zapallal, Lima, where the installation took place", es: "Almacén en Zapallal, Lima, donde se montó la instalación" } },
-        { src: "projectsimages/tecnofuturos3.webp", alt: { en: "Analog television and electronic waste", es: "Televisor analógico y residuos electrónicos" } }
+        { src: "projectsimages/tecnofuturos3.webp", alt: { en: "Analog television and electronic waste", es: "Televisor analógico y residuos electrónicos" } },
+        { src: "projectsimages/ot-pucp.webp", alt: { en: "Televisions, stones and cables on the floor under a wall screen", es: "Televisores, piedras y cables en el piso bajo una pantalla en la pared" }, caption: { en: "Exposición de egresados, Centro Cultural PUCP, Lima (PE), 2022", es: "Exposición de egresados, Centro Cultural PUCP, Lima (PE), 2022" } }
       ],
       pieces: [
         {
@@ -588,7 +598,8 @@ const SITE = {
         exhibited: { en: "TRAKL/ACERO, Trakl, Lima (PE), 2022", es: "TRAKL/ACERO, Trakl, Lima (PE), 2022" }
       },
       links: [
-        { label: { en: "3D model on Sketchfab", es: "Modelo 3D en Sketchfab" }, url: "https://sketchfab.com/3d-models/ecosistemas-minerales-2020-instalacion-da92ee2e6c9542e2a7a5c6ef29f5a9d7" }
+        { label: { en: "3D model on Sketchfab", es: "Modelo 3D en Sketchfab" }, url: "https://sketchfab.com/3d-models/ecosistemas-minerales-2020-instalacion-da92ee2e6c9542e2a7a5c6ef29f5a9d7" },
+        { label: { en: "Si 14 on Issuu", es: "Si 14 en Issuu" }, url: "https://issuu.com/geraldinesantillana/docs/si_14_23a25a382f0c96" }
       ],
       videos: [],
       images: [
@@ -641,13 +652,15 @@ const SITE = {
         {
           title: { en: "S/T", es: "S/T" },
           year: "2020",
-          medium: { en: "Series of four posters", es: "Serie de cuatro afiches" },
+          medium: { en: "Vinyl printing on transparent mica, 87 × 50 cm", es: "Impresión en vinilo sobre mica transparente, 87 × 50 cm" },
           text: {
             en: "Four posters that propose silicon as an infectious agent: Expedition/Navigation, Extraction/Contagion, Invasion/Replication, Liberation.",
             es: "Cuatro afiches que proponen el silicio como un agente infeccioso: Expedición/Navegación, Extracción/Contagio, Invasión/Replicación, Liberación."
           },
           videos: [],
           images: [
+            { src: "projectsimages/eco-trakl1.webp", alt: { en: "Four posters hanging in a dark room at Trakl", es: "Cuatro afiches colgados en una sala oscura en Trakl" }, caption: { en: "TRAKL/ACERO, Trakl, Lima (PE), 2022", es: "TRAKL/ACERO, Trakl, Lima (PE), 2022" } },
+            { src: "projectsimages/eco-trakl2.webp", alt: { en: "Two posters hanging from clips", es: "Dos afiches colgados con pinzas" } },
             { src: "projectsimages/eco-afiche1.webp", alt: { en: "Poster Expedition/Navigation", es: "Afiche Expedición/Navegación" }, caption: { en: "Expedition/Navigation", es: "Expedición/Navegación" } },
             { src: "projectsimages/eco-afiche2.webp", alt: { en: "Poster Extraction/Contagion", es: "Afiche Extracción/Contagio" }, caption: { en: "Extraction/Contagion", es: "Extracción/Contagio" } },
             { src: "projectsimages/eco-afiche3.webp", alt: { en: "Poster Invasion/Replication", es: "Afiche Invasión/Replicación" }, caption: { en: "Invasion/Replication", es: "Invasión/Replicación" } },
@@ -664,17 +677,23 @@ const SITE = {
       title: { en: "400 Blossoms", es: "400 Blossoms" },
       keywords: { en: "Identity // Ecosystem // Technology", es: "Identidad // Ecosistema // Tecnología" },
       long: {
-        en: "400 Blossoms is a compilation of 400 YouTube videos from different communities created on the platform: ASMR, makeup, music YouTubers, bondage, animals, reviews and video games, among others. The virtual plane becomes a place where more and more people seek to show themselves and find community. This mapping of performances within alternative spaces shows the non-homogeneity within identities and communities.",
-        es: "400 Blossoms es una compilación de 400 videos de YouTube de distintas comunidades creadas en la plataforma: ASMR, maquillaje, youtubers musicales, bondage, animales, reseñas y videojuegos, entre otros. El plano virtual se vuelve un lugar en el que cada vez más personas buscan mostrarse y encontrar comunidad. Este mapeo de performances dentro de espacios alternativos muestra la heterogeneidad dentro de las identidades y comunidades."
+        en: "400 Blossoms is a compilation of 400 YouTube videos from different communities created on the platform: ASMR, makeup, music YouTubers, bondage, animals, reviews and video games, among others. The virtual plane becomes a place where more and more people seek to show themselves and find community. This mapping of performances within alternative spaces shows the non-homogeneity within identities and communities.\n\nHuman nature seeks to relate, interact and communicate constantly with others who share interests, desires or experiences, and technology opened up a new field for this. Change comes from the human ability to adapt and to consolidate alternative spaces, another type of ecosystem formed by technology. Here, the technological resource becomes a space that embraces variations in the construction of human identity.",
+        es: "400 Blossoms es una compilación de 400 videos de YouTube de distintas comunidades creadas en la plataforma: ASMR, maquillaje, youtubers musicales, bondage, animales, reseñas y videojuegos, entre otros. El plano virtual se vuelve un lugar en el que cada vez más personas buscan mostrarse y encontrar comunidad. Este mapeo de performances dentro de espacios alternativos muestra la heterogeneidad dentro de las identidades y comunidades.\n\nLa naturaleza humana busca relacionarse, interactuar y comunicarse constantemente con otras personas que comparten intereses, deseos o experiencias, y la tecnología abrió un nuevo campo para ello. El cambio surge de la capacidad humana de adaptarse y de consolidar espacios alternativos, otro tipo de ecosistema formado por la tecnología. Aquí, el recurso tecnológico se vuelve un espacio que acoge variaciones en la construcción de la identidad humana."
       },
       credits: {
         medium: { en: "Video, 59’’", es: "Video, 59’’" },
-        team:   { en: "BEVY Colectivo: Yesareth Zorilla, Jimena Laguna, Sofía Sotomayor and Geraldine Santillana", es: "BEVY Colectivo: Yesareth Zorilla, Jimena Laguna, Sofía Sotomayor y Geraldine Santillana" }
+        team:   { en: "BEVY Colectivo: Yesareth Zorilla, Jimena Laguna, Sofía Sotomayor and Geraldine Santillana", es: "BEVY Colectivo: Yesareth Zorilla, Jimena Laguna, Sofía Sotomayor y Geraldine Santillana" },
+        exhibited: { en: "Dissident Bodies, Vol. 1, One Gee in Fog, Geneva (CH)", es: "Dissident Bodies, Vol. 1, One Gee in Fog, Ginebra (CH)" }
       },
-      links: [],
+      links: [
+        { label: { en: "One Gee in Fog: Dissident Bodies", es: "One Gee in Fog: Dissident Bodies" }, url: "https://onegeeinfog.com/expositions/dissident-bodies" }
+      ],
       videos: [ { url: "https://www.youtube.com/watch?v=1CfKujsA4Ak" } ],
       images: [
-        { src: "projectsimages/blossoms1.webp", alt: { en: "Grid of stills from 400 YouTube videos", es: "Cuadrícula de fotogramas de 400 videos de YouTube" } }
+        { src: "projectsimages/blossoms1.webp", alt: { en: "Grid of stills from 400 YouTube videos", es: "Cuadrícula de fotogramas de 400 videos de YouTube" } },
+        { src: "projectsimages/blossoms-archivo.webp", alt: { en: "Folder of screenshots collected from YouTube videos", es: "Carpeta de capturas recopiladas de videos de YouTube" }, caption: { en: "Research material: screenshots from the compiled videos", es: "Material de investigación: capturas de los videos compilados" } },
+        { src: "projectsimages/blossoms-bevy.webp", alt: { en: "BEVY collage with the text queer identity as a response to the technological", es: "Collage de BEVY con el texto queer identity as a response to the technological" } },
+        { src: "projectsimages/blossoms-flyer.webp", alt: { en: "Flyer of Dissident Bodies, Vol. 1 with the artists names on a transparent bag", es: "Flyer de Dissident Bodies, Vol. 1 con los nombres de los artistas sobre una bolsa transparente" }, caption: { en: "Flyer of Dissident Bodies, Vol. 1 at One Gee in Fog, Geneva (CH). Design: Diego Orihuela", es: "Flyer de Dissident Bodies, Vol. 1 en One Gee in Fog, Ginebra (CH). Diseño: Diego Orihuela" } }
       ],
       pieces: []
     },
@@ -691,13 +710,16 @@ const SITE = {
       },
       credits: {
         medium:    { en: "Installation. Acrylic plates, fungal cultures, paper, surgical tubes and water", es: "Instalación. Placas de acrílico, cultivos de hongos, papel, tubos quirúrgicos y agua" },
-        place:     { en: "Pontificia Universidad Católica del Perú, Lima (PE), 2019", es: "Pontificia Universidad Católica del Perú, Lima (PE), 2019" },
+        place:     { en: "Painting Specialty project, Pontificia Universidad Católica del Perú, Lima (PE), 2019", es: "Proyecto de la Especialidad de Pintura, Pontificia Universidad Católica del Perú, Lima (PE), 2019" },
         exhibited: { en: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022", es: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022" }
       },
       links: [],
       videos: [ { url: "https://vimeo.com/899276129" } ],
       images: [
-        { src: "projectsimages/orq-instalacion.webp", alt: { en: "Orquidarium, installation view", es: "Orquidarium, vista de la instalación" }, caption: { en: "From left to right: genealogy of acrylic plates and surgical tubes, reliquary with acrylic plates, reliquary with a paper orchid covered with agar and fungal cultures", es: "De izquierda a derecha: genealogía de placas de acrílico y tubos quirúrgicos, relicario con placas de acrílico y relicario con una orquídea de papel cubierta de agar y cultivos de hongos" } }
+        { src: "projectsimages/orq-instalacion.webp", alt: { en: "Orquidarium, installation view", es: "Orquidarium, vista de la instalación" }, caption: { en: "From left to right: genealogy of acrylic plates and surgical tubes, reliquary with acrylic plates, reliquary with a paper orchid covered with agar and fungal cultures", es: "De izquierda a derecha: genealogía de placas de acrílico y tubos quirúrgicos, relicario con placas de acrílico y relicario con una orquídea de papel cubierta de agar y cultivos de hongos" } },
+        { src: "projectsimages/orq-instalacion2.webp", alt: { en: "Orquidarium, second installation view", es: "Orquidarium, segunda vista de la instalación" } },
+        { src: "projectsimages/orq-reckless1.webp", alt: { en: "Orquidarium at Reckless Galería: reliquary in a wall niche among acrylic orchid plates", es: "Orquidarium en Reckless Galería: relicario en un nicho de la pared entre placas de acrílico con orquídeas" }, caption: { en: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022", es: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022" } },
+        { src: "projectsimages/orq-reckless2.webp", alt: { en: "Glass reliquary with the orchid sculpture at Reckless Galería", es: "Relicario de vidrio con la escultura de orquídea en Reckless Galería" } }
       ],
       pieces: [
         {
@@ -719,21 +741,21 @@ const SITE = {
         {
           title: { en: "Conservation: reliquary", es: "Conservación: relicario" },
           year: "2019",
-          medium: { en: "Glass reliquary, 65 × 27 × 27 cm", es: "Relicario de vidrio, 65 × 27 × 27 cm" },
+          medium: { en: "Glass and melamine furniture with every hybrid orchid in the genealogy, 125 × 48 × 48 cm", es: "Mueble de vidrio y melamina con cada orquídea híbrida de la genealogía, 125 × 48 × 48 cm" },
           text: {
-            en: "A reliquary that preserves three frozen species, ready to be acquired.",
-            es: "Un relicario que conserva tres especies congeladas, listas para ser adquiridas."
+            en: "The genealogy is accompanied by a reliquary that preserves three frozen species, ready to be acquired.",
+            es: "La genealogía va acompañada de un relicario que conserva tres especies congeladas, listas para ser adquiridas."
           },
           videos: [],
           images: [
-            { src: "projectsimages/orq-relicario.webp", alt: { en: "Glass reliquary", es: "Relicario de vidrio" } },
-            { src: "projectsimages/orquidarium1.webp", alt: { en: "Orquidarium, detail", es: "Orquidarium, detalle" } }
+            { src: "projectsimages/orq-mueble1.webp", alt: { en: "Glass and melamine reliquary with three hybrid orchids", es: "Relicario de vidrio y melamina con tres orquídeas híbridas" } },
+            { src: "projectsimages/orq-mueble2.webp", alt: { en: "Detail of the lit reliquary with acrylic orchids", es: "Detalle del relicario iluminado con orquídeas de acrílico" } }
           ]
         },
         {
           title: { en: "Contemplation: paper orchid with mold", es: "Contemplación: orquídea de papel con moho" },
           year: "2019",
-          medium: { en: "Aluminum wire and paper sculpture covered with potato dextrose agar and fungal cultures, 40 × 20 × 12 cm", es: "Escultura de alambre de aluminio y papel cubierta con agar papa dextrosa y cultivos de hongos, 40 × 20 × 12 cm" },
+          medium: { en: "Aluminum wire and paper sculpture covered with potato dextrose agar and fungal cultures (40 × 20 × 12 cm), in a glass reliquary (65 × 27 × 27 cm)", es: "Escultura de alambre de aluminio y papel cubierta con agar papa dextrosa y cultivos de hongos (40 × 20 × 12 cm), dentro de un relicario de vidrio (65 × 27 × 27 cm)" },
           text: {
             en: "The fungus Botrytis cinerea, an undesirable agent that makes orchids sick, is what forms the beauty of the orchid in this piece: another emancipatory vision in the face of human control.",
             es: "El hongo Botrytis cinerea, un agente indeseable que enferma a las orquídeas, es el que forma la belleza de la orquídea en esta pieza: otra visión emancipadora frente al control humano."
@@ -741,6 +763,11 @@ const SITE = {
           videos: [],
           images: [
             { src: "projectsimages/orq-escultura-moho.webp", alt: { en: "Paper orchid sculpture with mold", es: "Escultura de orquídea de papel con moho" } },
+            { src: "projectsimages/orq-relicario.webp", alt: { en: "Glass reliquary with the paper orchid", es: "Relicario de vidrio con la orquídea de papel" } },
+            { src: "projectsimages/orq-detalle2.webp", alt: { en: "Detail of the mold growing on the sculpture", es: "Detalle del moho creciendo sobre la escultura" }, caption: { en: "Process documentation: details", es: "Documentación de proceso: detalles" } },
+            { src: "projectsimages/orq-detalle1.webp", alt: { en: "Detail of the mold on the paper petals", es: "Detalle del moho sobre los pétalos de papel" } },
+            { src: "projectsimages/orq-petri.webp", alt: { en: "Eight Petri dishes with fungal cultures", es: "Ocho placas de Petri con cultivos de hongos" }, caption: { en: "Process documentation: fungal cultures from fruit mold in Petri dishes with potato dextrose agar", es: "Documentación de proceso: cultivos de hongos a partir del moho de frutas en placas de Petri con agar papa dextrosa" } },
+            { src: "projectsimages/orq-petri2.webp", alt: { en: "Petri dishes with fungal cultures on a white shelf", es: "Placas de Petri con cultivos de hongos sobre una repisa blanca" } },
             { src: "projectsimages/orq-dibujo-alambre.webp", alt: { en: "Aluminum wire structure of the sculpture", es: "Estructura de alambre de aluminio de la escultura" }, caption: { en: "Process documentation: aluminum structure", es: "Documentación de proceso: estructura de aluminio" } }
           ]
         }
@@ -752,17 +779,27 @@ const SITE = {
       year: "2019",
       category: "individual",
       title: { en: "Fragile", es: "Fragile" },
-      keywords: { en: "Scenography // Love // Fiction", es: "Escenografía // Amor // Ficción" },
+      keywords: { en: "Romantic love // Fiction // Scenography", es: "Amor romántico // Ficción // Escenografía" },
       long: {
-        en: "Fragile focuses on human interrelationships of a romantic nature and the fictions created from them, with an eagerness to tear apart appearances. Here, revealing the mythical aspect of love takes the form of three models of an intimate domestic space.",
-        es: "Fragile se centra en las relaciones humanas de carácter romántico y en las ficciones que se crean a partir de ellas, con el afán de desgarrar las apariencias. Aquí, revelar el aspecto mítico del amor toma la forma de tres maquetas de un espacio doméstico íntimo."
+        en: "Fragile focuses on human interrelationships of a romantic nature and the fictions created from them, with an eagerness to tear apart appearances. Here, revealing the mythical aspect of love takes the form of three models of an intimate domestic space.\n\nThe models are photographed with a play of light that suggests three moments of the day as a sequence. Each model sits inside a cardboard box marked “Fragile” and “Handle with care”. The staging is built with a deceptive realism: at first glance the photographs give the impression of a false reality, a fiction that is easy to destroy but solid enough to hold an emotional value.",
+        es: "Fragile se centra en las relaciones humanas de carácter romántico y en las ficciones que se crean a partir de ellas, con el afán de desgarrar las apariencias. Aquí, revelar el aspecto mítico del amor toma la forma de tres maquetas de un espacio doméstico íntimo.\n\nLas maquetas se fotografían con un juego de luz que sugiere tres momentos del día como una secuencia. Cada maqueta está dentro de una caja de cartón con las advertencias “Frágil” y “Manipular con cuidado”. La puesta en escena se construye con un realismo engañoso: a primera vista, las fotografías dan la impresión de una realidad falsa, una ficción fácil de destruir pero lo bastante sólida como para contener un valor emocional."
       },
-      credits: {},
+      credits: {
+        medium: { en: "Installation. Series of three photographs (120 × 70 cm) and three miniature models of bedrooms inside cardboard boxes (30 × 30 × 40 cm)", es: "Instalación. Serie de tres fotografías (120 × 70 cm) y tres maquetas de dormitorios dentro de cajas de cartón (30 × 30 × 40 cm)" },
+        place:  { en: "Painting Specialty project, Pontificia Universidad Católica del Perú, Lima (PE), 2019", es: "Proyecto de la Especialidad de Pintura, Pontificia Universidad Católica del Perú, Lima (PE), 2019" }
+      },
       links: [],
       videos: [],
       images: [
-        { src: "projectsimages/fragile1.webp", alt: { en: "Fragile, one of the three models of a domestic space", es: "Fragile, una de las tres maquetas de un espacio doméstico" } },
-        { src: "projectsimages/fragile2.webp", alt: { en: "Fragile, detail", es: "Fragile, detalle" } }
+        { src: "projectsimages/fragile1.webp", alt: { en: "Three photographs of the models above three closed cardboard boxes", es: "Tres fotografías de las maquetas sobre tres cajas de cartón cerradas" }, caption: { en: "Installation view, PUCP, 2019", es: "Vista de la instalación, PUCP, 2019" } },
+        { src: "projectsimages/fragile-caja.webp", alt: { en: "Open cardboard box with a bedroom model inside, in front of its photograph", es: "Caja de cartón abierta con la maqueta de un dormitorio dentro, frente a su fotografía" } },
+        { src: "projectsimages/fragile-cajas.webp", alt: { en: "Cardboard boxes marked fragile on a table", es: "Cajas de cartón marcadas como frágiles sobre una mesa" } },
+        { src: "projectsimages/fragile-foto3.webp", alt: { en: "Photograph of the bedroom model in morning light", es: "Fotografía de la maqueta del dormitorio con luz de mañana" }, caption: { en: "Photo enlargements on board, 120 × 70 cm", es: "Ampliaciones fotográficas sobre tablero, 120 × 70 cm" } },
+        { src: "projectsimages/fragile-foto2.webp", alt: { en: "Photograph of the bedroom model in warm afternoon light", es: "Fotografía de la maqueta del dormitorio con luz cálida de tarde" } },
+        { src: "projectsimages/fragile-foto1.webp", alt: { en: "Photograph of the bedroom model at night", es: "Fotografía de la maqueta del dormitorio de noche" } },
+        { src: "projectsimages/fragile-proceso.webp", alt: { en: "Unfolded walls and floor of a model with miniature furniture", es: "Paredes y piso desplegados de una maqueta con muebles en miniatura" }, caption: { en: "Process documentation: balsa wood sticks and paper. Making each detail by hand becomes an intimate and real approach to a fictitious and temporary space.", es: "Documentación de proceso: palitos de balsa y papel. Fabricar cada detalle a mano se vuelve una aproximación íntima y real a un espacio ficticio y temporal." } },
+        { src: "projectsimages/fragile2.webp", alt: { en: "Detail of the bed in the dark model", es: "Detalle de la cama en la maqueta a oscuras" }, caption: { en: "Additional photographs", es: "Fotografías adicionales" } },
+        { src: "projectsimages/fragile3.webp", alt: { en: "Detail of a chair and door in the dark model", es: "Detalle de una silla y una puerta en la maqueta a oscuras" } }
       ],
       pieces: []
     }
