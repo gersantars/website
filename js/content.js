@@ -256,6 +256,35 @@ const SITE = {
       ]
     },
     {
+      id: "anatomy-of-memory",
+      thumb: "projectsimages/thumbs/anatomy-of-memory.webp",   // miniatura de la tabla
+      year: "2026",
+      category: "collective",
+      title: { en: "Anatomy of Memory", es: "Anatomy of Memory" },
+      keywords: { en: "Memory // Taste // Landscape", es: "Memoria // Gusto // Paisaje" },
+      long: {
+        en: "This project seeks to propose a methodology to delve into the epistemological dimensions of what configures a memory through taste, touch and smell. How can we hold it as an attempt to embrace it? Who is a memory?\n\nThrough a deep mirroring mapping, we tried to delve into our memories to exchange our perceptions of the sea, soil, water, sun, mountains, food, movements and layers, turning individual perceptions into a collective approach to memory.",
+        es: "Este proyecto busca proponer una metodología para adentrarse en las dimensiones epistemológicas de aquello que configura un recuerdo a través del gusto, el tacto y el olfato. ¿Cómo sostenerlo como un intento de abrazarlo? ¿Quién es un recuerdo?\n\nA través de un mapeo profundo en espejo, intentamos adentrarnos en nuestras memorias para intercambiar nuestras percepciones del mar, el suelo, el agua, el sol, las montañas, la comida, los movimientos y las capas, llevando percepciones individuales hacia una aproximación colectiva a la memoria."
+      },
+      credits: {
+        medium:    { en: "Diagram and text installation", es: "Diagrama e instalación de textos" },
+        team:      { en: "Marta Matulić", es: "Marta Matulić" },
+        place:     { en: "Speculative Kitchens Workshop Residency, Metamedij, Pula (HR)", es: "Residencia Speculative Kitchens Workshop, Metamedij, Pula (HR)" },
+        exhibited: { en: "Speculative Kitchens, Galerija Novo, Pula (HR), 2026", es: "Speculative Kitchens, Galerija Novo, Pula (HR), 2026" }
+      },
+      links: [
+        { label: { en: "Metamedij: Speculative Kitchens", es: "Metamedij: Speculative Kitchens" }, url: "https://metamedia.hr/en/workshop-and-exhibition-of-speculative-design-speculative-kitchens/" }
+      ],
+      videos: [],
+      images: [
+        { src: "projectsimages/anatomy1.webp", alt: { en: "Anatomy of Memory at Galerija Novo: diagram on a pedestal and words along the arch", es: "Anatomy of Memory en Galerija Novo: diagrama sobre un pedestal y palabras a lo largo del arco" }, caption: { en: "Installation view, Galerija Novo, Pula (HR), 2026", es: "Vista de la instalación, Galerija Novo, Pula (HR), 2026" } },
+        { src: "projectsimages/anatomy-diagram.webp", alt: { en: "Anatomy of Memory diagram: water, soil, vegetation, sound, wind, taste and other categories compared side by side", es: "Diagrama de Anatomy of Memory: agua, suelo, vegetación, sonido, viento, gusto y otras categorías comparadas lado a lado" }, caption: { en: "Anatomy of Memory, mapping diagram", es: "Anatomy of Memory, diagrama de mapeo" } },
+        { src: "projectsimages/anatomy2.webp", alt: { en: "Visitors around the pedestal and the arch with words", es: "Visitantes alrededor del pedestal y el arco con palabras" } },
+        { src: "projectsimages/anatomy-poster.webp", alt: { en: "Speculative Kitchens exhibition poster on the gallery door", es: "Afiche de la exposición Speculative Kitchens en la puerta de la galería" } }
+      ],
+      pieces: []
+    },
+    {
       id: "open-disc-wormhole",
       thumb: "projectsimages/thumbs/open-disc-wormhole.webp",   // miniatura de la tabla
       year: "2025",
@@ -757,7 +786,7 @@ const SITE = {
       type: "publication",
       title: { en: "Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica", es: "Björk desmantela una TV: tecnología, obsolescencia y reformateo como praxis ecológica" },
       text: { en: "Essay with Diego Orihuela in the peer-reviewed journal Textos Arte, Vol. 10, Faculty of Art and Design, PUCP. Lima, Peru. ISSN 2305-9613.", es: "Ensayo con Diego Orihuela en la revista arbitrada Textos Arte, Vol. 10, Facultad de Arte y Diseño, PUCP. Lima, Perú. ISSN 2305-9613." },
-      link: "",
+      link: "https://repositorio.pucp.edu.pe/collections/699c42d3-5cac-4c41-972c-0223822ac7c2/search",
       image: ""
     },
     {
@@ -765,7 +794,7 @@ const SITE = {
       type: "publication",
       title: { en: "Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles", es: "Objetos Tecnofuturos: Materia, Producción y Tiempos Fósiles" },
       text: { en: "Essay in the edited volume Constelaciones: Interdisciplinary Congress of Art, Science and Technology, UTEC Press, August 2024. Lima, Peru. ISBN 978-612-48515-7-5.", es: "Ensayo en el libro Constelaciones: Congreso Interdisciplinario de Arte, Ciencia y Tecnología, UTEC Press, agosto de 2024. Lima, Perú. ISBN 978-612-48515-7-5." },
-      link: "",
+      link: "https://repositorio.utec.edu.pe/handle/20.500.12815/367",
       image: ""
     },
     {
@@ -773,7 +802,7 @@ const SITE = {
       type: "publication",
       title: { en: "Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico", es: "Objetos Tecnofuturos: espacios sensibles de resistencia frente al colapso tecnológico" },
       text: { en: "Essay in the edited volume 3 Laboratorio de Proyectos de Arte y Diseño, July 2023. Lima, Peru. ISBN 978-612-47401-8-3.", es: "Ensayo en el libro 3 Laboratorio de Proyectos de Arte y Diseño, julio de 2023. Lima, Perú. ISBN 978-612-47401-8-3." },
-      link: "",
+      link: "https://repositorio.pucp.edu.pe/items/48ec6f0d-9d58-40c7-af2b-6bedccec61fb",
       image: ""
     },
     {
@@ -783,6 +812,14 @@ const SITE = {
       text: { en: "Bachelor thesis, Pontificia Universidad Católica del Perú, August 2022. Lima, Peru.", es: "Tesis de bachillerato, Pontificia Universidad Católica del Perú, agosto de 2022. Lima, Perú." },
       link: "http://hdl.handle.net/20.500.12404/23079",
       image: ""
+    },
+    {
+      year: "2026",
+      type: "diagram",
+      title: { en: "Anatomy of Memory", es: "Anatomy of Memory" },
+      text: { en: "Mapping diagram with Marta Matulić, made during the Speculative Kitchens Workshop Residency (Metamedij, Pula), comparing two landscapes of memory through water, soil, vegetation, sound, wind, taste and more.", es: "Diagrama de mapeo con Marta Matulić, hecho durante la Residencia Speculative Kitchens Workshop (Metamedij, Pula), que compara dos paisajes de la memoria a través del agua, el suelo, la vegetación, el sonido, el viento, el gusto y más." },
+      link: "#p/anatomy-of-memory",
+      image: "projectsimages/anatomy-diagram.webp"
     },
     {
       year: "2026",
