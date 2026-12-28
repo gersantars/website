@@ -496,11 +496,6 @@ const SITE = {
             es: "Televisores analógicos instalados en el futuro Parque Industrial de Ancón (Ancón, Lima) y en la avenida Inca Garcilaso de la Vega, antigua avenida Wilson (Centro de Lima), a la espera del apagón analógico."
           },
           videos: [ { url: "https://vimeo.com/900020675" } ],
-          images: [
-            { src: "projectsimages/ot-intervencion-ancon.webp", alt: { en: "Television in the Ancón desert", es: "Televisor en el desierto de Ancón" }, caption: { en: "Ancón Future Industrial Park", es: "Futuro Parque Industrial de Ancón" } },
-            { src: "projectsimages/tecnofuturos4.webp", alt: { en: "Analog television in the future Ancón Industrial Park", es: "Televisor analógico en el futuro Parque Industrial de Ancón" } },
-            { src: "projectsimages/tecnofuturos5.webp", alt: { en: "Analog television on Inca Garcilaso de la Vega Avenue", es: "Televisor analógico en la avenida Inca Garcilaso de la Vega" }, caption: { en: "Inca Garcilaso de la Vega Avenue", es: "Avenida Inca Garcilaso de la Vega" } }
-          ]
         },
         {
           title: { en: "Diagrams", es: "Diagramas" },
@@ -531,9 +526,6 @@ const SITE = {
           images: [
             { src: "projectsimages/ot-carto5.webp", alt: { en: "Analog televisions on rubble", es: "Televisores analógicos sobre escombros" } },
             { src: "projectsimages/tecnofuturos2.webp", alt: { en: "Installation in the warehouse in Zapallal", es: "Instalación en el almacén de Zapallal" } },
-            { src: "projectsimages/ot-carto2.webp", alt: { en: "Televisions and stones on the warehouse floor", es: "Televisores y piedras en el piso del almacén" } },
-            { src: "projectsimages/ot-carto3.webp", alt: { en: "Televisions among paper reels", es: "Televisores entre bobinas de papel" } },
-            { src: "projectsimages/ot-carto4.webp", alt: { en: "Televisions and rubble by the warehouse door", es: "Televisores y escombros junto a la puerta del almacén" } },
             { src: "projectsimages/ot-carto1.webp", alt: { en: "Detail of televisions and cables", es: "Detalle de televisores y cables" } },
             { src: "projectsimages/ot-carto6.webp", alt: { en: "Television in front of the projection", es: "Televisor frente a la proyección" } }
           ]
