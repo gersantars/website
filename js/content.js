@@ -439,9 +439,7 @@ const SITE = {
             { src: "projectsimages/aleaciones-proc1.webp", alt: { en: "Black wire roots in a tray with blue crystals", es: "Raíces de alambre negro en una bandeja con cristales azules" } },
             { src: "projectsimages/aleaciones-proc3.webp", alt: { en: "Flowers covered with electroformed copper", es: "Flores cubiertas de cobre electroformado" } },
             { src: "projectsimages/aleaciones-proc4.webp", alt: { en: "Fern hanging over a container of blue solution", es: "Helecho colgando sobre un recipiente con solución azul" } },
-            { src: "projectsimages/aleaciones-papel1.webp", alt: { en: "Bowl of green pulp made from plant remains", es: "Bol con pulpa verde hecha de restos vegetales" }, caption: { en: "Handmade paper with plant remains and copper", es: "Papel artesanal con restos vegetales y cobre" } },
-            { src: "projectsimages/aleaciones-papel2.webp", alt: { en: "Sheet of handmade paper", es: "Hoja de papel artesanal" } },
-            { src: "projectsimages/aleaciones-papel3.webp", alt: { en: "Close-up of the handmade paper texture", es: "Primer plano de la textura del papel artesanal" } }
+            { src: "projectsimages/aleaciones-papel1.webp", alt: { en: "Bowl of green pulp made from plant remains", es: "Bol con pulpa verde hecha de restos vegetales" }, caption: { en: "Handmade paper with plant remains and copper", es: "Papel artesanal con restos vegetales y cobre" } }
           ]
         }
       ]
