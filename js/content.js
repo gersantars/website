@@ -438,7 +438,9 @@ const SITE = {
             { src: "projectsimages/aleaciones-proc1.webp", alt: { en: "Black wire roots in a tray with blue crystals", es: "Raíces de alambre negro en una bandeja con cristales azules" } },
             { src: "projectsimages/aleaciones-proc3.webp", alt: { en: "Flowers covered with electroformed copper", es: "Flores cubiertas de cobre electroformado" } },
             { src: "projectsimages/aleaciones-proc4.webp", alt: { en: "Fern hanging over a container of blue solution", es: "Helecho colgando sobre un recipiente con solución azul" } },
-            { src: "projectsimages/aleaciones-papel1.webp", alt: { en: "Bowl of green pulp made from plant remains", es: "Bol con pulpa verde hecha de restos vegetales" }, caption: { en: "Handmade paper with plant remains and copper", es: "Papel artesanal con restos vegetales y cobre" } }
+            { src: "projectsimages/aleaciones-papel1.webp", alt: { en: "Bowl of green pulp made from plant remains", es: "Bol con pulpa verde hecha de restos vegetales" }, caption: { en: "Handmade paper with plant remains and copper", es: "Papel artesanal con restos vegetales y cobre" } },
+            { src: "projectsimages/aleaciones-papel2.webp", alt: { en: "Sheet of handmade paper", es: "Hoja de papel artesanal" } },
+            { src: "projectsimages/aleaciones-papel3.webp", alt: { en: "Close-up of the handmade paper texture", es: "Primer plano de la textura del papel artesanal" } }
           ]
         }
       ]
@@ -496,6 +498,11 @@ const SITE = {
             es: "Televisores analógicos instalados en el futuro Parque Industrial de Ancón (Ancón, Lima) y en la avenida Inca Garcilaso de la Vega, antigua avenida Wilson (Centro de Lima), a la espera del apagón analógico."
           },
           videos: [ { url: "https://vimeo.com/900020675" } ],
+          images: [
+            { src: "projectsimages/ot-intervencion-ancon.webp", alt: { en: "Television in the Ancón desert", es: "Televisor en el desierto de Ancón" }, caption: { en: "Ancón Future Industrial Park", es: "Futuro Parque Industrial de Ancón" } },
+            { src: "projectsimages/tecnofuturos4.webp", alt: { en: "Analog television in the future Ancón Industrial Park", es: "Televisor analógico en el futuro Parque Industrial de Ancón" } },
+            { src: "projectsimages/tecnofuturos5.webp", alt: { en: "Analog television on Inca Garcilaso de la Vega Avenue", es: "Televisor analógico en la avenida Inca Garcilaso de la Vega" }, caption: { en: "Inca Garcilaso de la Vega Avenue", es: "Avenida Inca Garcilaso de la Vega" } }
+          ]
         },
         {
           title: { en: "Diagrams", es: "Diagramas" },
@@ -526,6 +533,9 @@ const SITE = {
           images: [
             { src: "projectsimages/ot-carto5.webp", alt: { en: "Analog televisions on rubble", es: "Televisores analógicos sobre escombros" } },
             { src: "projectsimages/tecnofuturos2.webp", alt: { en: "Installation in the warehouse in Zapallal", es: "Instalación en el almacén de Zapallal" } },
+            { src: "projectsimages/ot-carto2.webp", alt: { en: "Televisions and stones on the warehouse floor", es: "Televisores y piedras en el piso del almacén" } },
+            { src: "projectsimages/ot-carto3.webp", alt: { en: "Televisions among paper reels", es: "Televisores entre bobinas de papel" } },
+            { src: "projectsimages/ot-carto4.webp", alt: { en: "Televisions and rubble by the warehouse door", es: "Televisores y escombros junto a la puerta del almacén" } },
             { src: "projectsimages/ot-carto1.webp", alt: { en: "Detail of televisions and cables", es: "Detalle de televisores y cables" } },
             { src: "projectsimages/ot-carto6.webp", alt: { en: "Television in front of the projection", es: "Televisor frente a la proyección" } }
           ]
@@ -707,7 +717,8 @@ const SITE = {
       images: [
         { src: "projectsimages/orq-instalacion.webp", alt: { en: "Orquidarium, installation view", es: "Orquidarium, vista de la instalación" }, caption: { en: "From left to right: genealogy of acrylic plates and surgical tubes, reliquary with acrylic plates, reliquary with a paper orchid covered with agar and fungal cultures", es: "De izquierda a derecha: genealogía de placas de acrílico y tubos quirúrgicos, relicario con placas de acrílico y relicario con una orquídea de papel cubierta de agar y cultivos de hongos" } },
         { src: "projectsimages/orq-instalacion2.webp", alt: { en: "Orquidarium, second installation view", es: "Orquidarium, segunda vista de la instalación" } },
-        { src: "projectsimages/orq-reckless1.webp", alt: { en: "Orquidarium at Reckless Galería: reliquary in a wall niche among acrylic orchid plates", es: "Orquidarium en Reckless Galería: relicario en un nicho de la pared entre placas de acrílico con orquídeas" }, caption: { en: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022", es: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022" } }
+        { src: "projectsimages/orq-reckless1.webp", alt: { en: "Orquidarium at Reckless Galería: reliquary in a wall niche among acrylic orchid plates", es: "Orquidarium en Reckless Galería: relicario en un nicho de la pared entre placas de acrílico con orquídeas" }, caption: { en: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022", es: "(No) me importa: Desborde emocional, Reckless Galería, Lima (PE), 2022" } },
+        { src: "projectsimages/orq-reckless2.webp", alt: { en: "Glass reliquary with the orchid sculpture at Reckless Galería", es: "Relicario de vidrio con la escultura de orquídea en Reckless Galería" } }
       ],
       pieces: [
         {
@@ -754,7 +765,9 @@ const SITE = {
             { src: "projectsimages/orq-relicario.webp", alt: { en: "Glass reliquary with the paper orchid", es: "Relicario de vidrio con la orquídea de papel" } },
             { src: "projectsimages/orq-detalle2.webp", alt: { en: "Detail of the mold growing on the sculpture", es: "Detalle del moho creciendo sobre la escultura" }, caption: { en: "Process documentation: details", es: "Documentación de proceso: detalles" } },
             { src: "projectsimages/orq-detalle1.webp", alt: { en: "Detail of the mold on the paper petals", es: "Detalle del moho sobre los pétalos de papel" } },
-            { src: "projectsimages/orq-petri.webp", alt: { en: "Eight Petri dishes with fungal cultures", es: "Ocho placas de Petri con cultivos de hongos" }, caption: { en: "Process documentation: fungal cultures from fruit mold in Petri dishes with potato dextrose agar", es: "Documentación de proceso: cultivos de hongos a partir del moho de frutas en placas de Petri con agar papa dextrosa" } }
+            { src: "projectsimages/orq-petri.webp", alt: { en: "Eight Petri dishes with fungal cultures", es: "Ocho placas de Petri con cultivos de hongos" }, caption: { en: "Process documentation: fungal cultures from fruit mold in Petri dishes with potato dextrose agar", es: "Documentación de proceso: cultivos de hongos a partir del moho de frutas en placas de Petri con agar papa dextrosa" } },
+            { src: "projectsimages/orq-petri2.webp", alt: { en: "Petri dishes with fungal cultures on a white shelf", es: "Placas de Petri con cultivos de hongos sobre una repisa blanca" } },
+            { src: "projectsimages/orq-dibujo-alambre.webp", alt: { en: "Aluminum wire structure of the sculpture", es: "Estructura de alambre de aluminio de la escultura" }, caption: { en: "Process documentation: aluminum structure", es: "Documentación de proceso: estructura de aluminio" } }
           ]
         }
       ]

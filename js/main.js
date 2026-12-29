@@ -99,6 +99,7 @@ function renderAbout() {
   $("#cover-note").innerHTML = tx(cv0.caption)
     ? (cv0.link ? `<a href="${esc(cv0.link)}">${esc(tx(cv0.caption))}</a>` : esc(tx(cv0.caption)))
     : "";
+  $("#bar-name").textContent = SITE.name;
   $("#site-name").textContent = SITE.name;
   $("#site-place").textContent = tx(SITE.place);
   $("#bio-text").innerHTML = paras(SITE.bio[lang] || SITE.bio.en);

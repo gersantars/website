@@ -658,8 +658,26 @@ img { display: block; max-width: 100%; height: auto; }
   .table-row.has-thumb .col-meta { grid-area: meta; }
 }
 
-/* quitar el pie de imagen de la portada */
+/* quitar el pie de imagen de la portada (en celular se muestra solo el nombre, ver abajo) */
 .cover-caption { display: none; }
+
+/* NOMBRE
+   computadora: en la barra ABOUT, a la derecha
+   celular: abajo a la izquierda de la portada */
+.bar-name {
+  margin-left: auto;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .bar-name { display: none; }
+  .cover-caption { display: flex; }
+  .cover-note { display: none; }
+  .cover-name { font-size: 1.6rem; font-weight: 700; line-height: 1.15; }
+  .cover-name span { display: block; margin: 6px 0 0; font-size: 0.95rem; font-weight: 400; opacity: 0.85; }
+}
 
 /* links de contacto en amarillo lima */
 .contact-items a { color: var(--lime); }
